@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUBJREF · Subject Reference Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/SUBJREF 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>SUBJREF</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">SUBJECT REFERENCE DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">SUBJREF</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-54</td><td class="name"><a href="#field-1">TITLE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-4</td><td class="name"><a href="#field-2">COUNTRY, STATE, PROVINCE OR DISTRICT</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-54</td><td class="name"><a href="#field-3">PLACE NAME</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-54</td><td class="name"><a href="#field-4">GEOGRAPHIC REFERENCE</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-6</td><td class="name"><a href="#field-5">GEODETIC DATUM</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">8-14</td><td class="name"><a href="#field-6">STARTING DATE</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">8-14</td><td class="name"><a href="#field-7">ENDING DATE</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">SUBJREF<span class="slash">/</span>(TITLE)<span class="slash">/</span>UK<span class="slash">/</span>-<span class="slash">/</span>UPS:N20450002245522<span class="slash">/</span>WGE<span class="slash">/</span>021330ZMAY1999</span>
+<span class="row"><span class="slash">/</span>041330ZMAY1999<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>TITLE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-54</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">TITLE</span><p class="sub-desc">DESCRIPTION (TITLE) OF THE SUBJECT WHICH IS REPORTED IN THE MESSAGE, FOR EXAMPLE: <code>"(FREE TEXT, 1-54X)"</code>. See table <a href="../ffirn/1356-1.0.html#fudn-1"><b>1356/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>COUNTRY, STATE, PROVINCE OR DISTRICT</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-4</span></header><p class="field-summary">THE COUNTRY, STATE, PROVINCE OR DISTRICT TO WHICH THE SUBJECT REFERS.</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">GEOGRAPHICAL ENTITY</span><p class="sub-desc">ENTER THE GEOGRAPHIC ENTITY (COUNTRY) TO WHICH THE SUBJECT REFERS, FOR EXAMPLE: <code>"UK"</code>. See table <a href="../ffirn/1026-1.0.html#fudn-1"><b>1026/1</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">STATE PROVINCE DISTRICT</span><p class="sub-desc">ENTER THE REGIONAL ENTITY (STATE/PROVINCE/DISTRICT) TO WHICH THE SUBJECT REFERS, FOR EXAMPLE: <code>"IT05"</code>. See table <a href="../ffirn/1711-1.0.html#fudn-2"><b>1711/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>PLACE NAME</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-54</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">PLACE NAME, EXTENDED</span><p class="sub-desc">NAME OF THE PLACE, INSTALLATION OR FACILITY TO WHICH THE SUBJECT REFERS, FOR EXAMPLE: <code>"SALAPARUTA-A45"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-261"><b>1022/261</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>GEOGRAPHIC REFERENCE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-54</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION, WHICH IS REFERENCE FOR THE SUBJECT.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-4c"><span class="sub-id">4C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-4d"><span class="sub-id">4D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-4e"><span class="sub-id">4E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-4f"><span class="sub-id">4F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-4g"><span class="sub-id">4G</span><span class="sub-name">BEARING AND DISTANCE FROM REFERENCE POINT <span class="code">BAR</span></span><p class="sub-desc">ENTER <code>"BAR:"</code> FOLLOWED BY THE BEARING AND DISTANCE FROM REFERENCE POINT, FOR EXAMPLE: <code>"BAR:087.5T-SEMACH-99.5FT"</code>. See table <a href="../ffirn/2157-1.0.html"><b>2157</b></a> which is a composite</p></div><div class="subfield" id="field-4h"><span class="sub-id">4H</span><span class="sub-name">TRUE BEARING AND DISTANCE IN NM FROM REFERENCE POINT <span class="code">TBRN</span></span><p class="sub-desc">ENTER <code>"TBRN:"</code> FOLLOWED BY A LOCATION EXPRESSED AS A TRUE BEARING AND DISTANCE IN NAUTICAL MILES FROM A SPECIFIED REFERENCE POINT, FOR EXAMPLE: "TBRN:205-PORTLAND BILL LT-34.5". See table <a href="../ffirn/2016-1.0.html"><b>2016</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>GEODETIC DATUM</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-6</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">GEODETIC DATUM</span><p class="sub-desc">IF REQUIRED, GEODETIC DATUM, FOR EXAMPLE: <code>"WGE"</code>. See table <a href="../ffirn/1195-1.0.html#fudn-1"><b>1195/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>STARTING DATE</h3><span class="field-meta"><span class="chip chip-m">M</span> 8-14</span></header><p class="field-summary">THE STARTING DATE TO ENABLE THE PROCESSING OF THE MESSAGE.</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">START DATE, YYYYMMDD</span><p class="sub-desc">START DATE [YYYYMMDD] OF A TIME PERIOD, TO WHICH THE SUBJECT IN THE REPORT IS RELATED, FOR EXAMPLE: <code>"19980223"</code>. See table <a href="../ffirn/2053-1.0.html"><b>2053</b></a> which is a composite</p></div><div class="subfield" id="field-6b"><span class="sub-id">6B</span><span class="sub-name">START DATE-TIME, YYYYMMDDHHMM</span><p class="sub-desc">START DATE-TIME [YYYYMMDDHHMM] OF A TIME PERIOD, TO WHICH THE SUBJECT IN THE REPORT IS RELATED, FOR EXAMPLE: <code>"199802230900"</code>. See table <a href="../ffirn/2416-1.0.html"><b>2416</b></a> which is a composite</p></div><div class="subfield" id="field-6c"><span class="sub-id">6C</span><span class="sub-name">DTG OF START</span><p class="sub-desc">START DATE-TIME GROUP [DATE, HOUR, MINUTES, TIME ZONE, MONTH NAME, 4-DIGIT YEAR] OF A TIME PERIOD, TO WHICH THE SUBJECT IN THE REPORT IS RELATED, FOR EXAMPLE: <code>"230900ZFEB1998"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>ENDING DATE</h3><span class="field-meta"><span class="chip chip-m">M</span> 8-14</span></header><p class="field-summary">THE ENDING DATE TO ENABLE THE PROCESSING OF THE SUBJECT.</p><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">END DATE, YYYYMMDD</span><p class="sub-desc">END DATE [YYYYMMDD] OF A TIME PERIOD, TO WHICH THE SUBJECT IN THE REPORT IS RELATED, FOR EXAMPLE: <code>"19980223"</code>. See table <a href="../ffirn/2053-1.0.html"><b>2053</b></a> which is a composite</p></div><div class="subfield" id="field-7b"><span class="sub-id">7B</span><span class="sub-name">END DATE-TIME, YYYYMMDDHHMM</span><p class="sub-desc">END DATE-TIME [YYYYMMDDHHMM] OF A TIME PERIOD, TO WHICH THE SUBJECT IN THE REPORT IS RELATED, FOR EXAMPLE: <code>"199802271200"</code>. See table <a href="../ffirn/2416-1.0.html"><b>2416</b></a> which is a composite</p></div><div class="subfield" id="field-7c"><span class="sub-id">7C</span><span class="sub-name">DTG OF STOP</span><p class="sub-desc">END DATE-TIME GROUP [DATE, HOUR, MINUTES, TIME ZONE, MONTH NAME, 4-DIGIT YEAR] OF A TIME PERIOD, TO WHICH THE SUBJECT IN THE REPORT IS RELATED, FOR EXAMPLE: <code>"271200ZFEB1998"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>CIINTREP</td><td class="code">J112</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>CISUPINTREP</td><td class="code">J115</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>INTREP</td><td class="code">J110</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUPINTREP</td><td class="code">J114</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/SUBJREF%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

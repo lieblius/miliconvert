@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TARCHAR · Target Characteristics, Root</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/TARCHAR 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>TARCHAR</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">TARGET CHARACTERISTICS, ROOT</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">TARCHAR</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-1">TARGET OPERATIONAL STATUS</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-3</td><td class="name"><a href="#field-2">TARGET CONDITION</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-4</td><td class="name"><a href="#field-3">TARGET CONDITION AVAILABILITY</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-4">VERTICAL ORIENTATION, DEGREES</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-68</td><td class="name"><a href="#field-5">REMARKS</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">12-12</td><td class="name"><a href="#field-6">IMAGERY KEY</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">TARCHAR<span class="slash">/</span>RD1<span class="slash">/</span>RDY<span class="slash">/</span>DMG4<span class="slash">/</span>88<span class="slash">/</span>REMARKS(LITERAL)<span class="slash">/</span>I-PM-GE47-FB302<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>TARGET OPERATIONAL STATUS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">TARGET OPERATIONAL STATUS</span><p class="sub-desc">ENTER A CODE DESCRIBING THE OPERATIONAL STATUS OF THE TARGET, FOR EXAMPLE: <code>"RD1"</code>. See table <a href="../ffirn/1236-1.0.html#fudn-41"><b>1236/41</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>TARGET CONDITION</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-3</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">TARGET CONDITION</span><p class="sub-desc">ENTER A CODE DESCRIBING THE CONDITION THE TARGET IS IN, FOR EXAMPLE: <code>"RDY"</code>. See table <a href="../ffirn/1690-1.0.html#fudn-7"><b>1690/7</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>TARGET CONDITION AVAILABILITY</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-4</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">TARGET CONDITION AVAILABILITY</span><p class="sub-desc">ENTER A CODE GIVING THE REASON WHY THE TARGET IS IN THE CONDITION DESCRIBED, FOR EXAMPLE: <code>"DMG4"</code>. See table <a href="../ffirn/1868-1.0.html#fudn-4"><b>1868/4</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>VERTICAL ORIENTATION, DEGREES</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">VERTICAL ORIENTATION, DEGREES</span><p class="sub-desc">ENTER THE ANGLE FROM THE VERTICAL (O THROUGH 90 DEGREES) AT WHICH THE SUBJECT SURFACE EXISTS, FOR EXAMPLE: <code>"88"</code>. See table <a href="../ffirn/1883-1.0.html#fudn-2"><b>1883/2</b></a> a range [0 through 90]</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>REMARKS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-68</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">REMARKS</span><p class="sub-desc">ENTER ANY OTHER DATA (LITERAL UP TO 68 CHARACTERS) WHICH IS NOT ALREADY COVERED IN THE PREVIOUS FIELD. See table <a href="../ffirn/1357-1.0.html#fudn-28"><b>1357/28</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>IMAGERY KEY</h3><span class="field-meta"><span class="chip chip-o">O</span> 12-12</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">IMAGERY KEY</span><p class="sub-desc">ENTER AN IMAGERY KEY, FOR EXAMPLE: <code>"I-PM-GE47-FB302"</code>. See table <a href="../ffirn/2585-1.0.html"><b>2585</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>TARGETINTREC</td><td class="code">J148</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/TARCHAR%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

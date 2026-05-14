@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FACSCD · Forward Air Controller Aircraft Schedule</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/FACSCD 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>FACSCD</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">FORWARD AIR CONTROLLER AIRCRAFT SCHEDULE</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">FACSCD</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-1">NUMBER OF AIRCRAFT</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-10</td><td class="name"><a href="#field-2">AIRCRAFT TYPE</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-14</td><td class="name"><a href="#field-3">DTG ON STATION</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-38</td><td class="name"><a href="#field-4">PRIMARY ORDNANCE</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-38</td><td class="name"><a href="#field-5">SECONDARY CONFIGURATION LOAD</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-12</td><td class="name"><a href="#field-6">AIRCRAFT CALL SIGN</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-8</td><td class="name"><a href="#field-7">MISSION NUMBER</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">FACSCD<span class="slash">/</span>4<span class="slash">/</span>ACTYP:FA18<span class="slash">/</span>TIME:231415ZDEC2003<span class="slash">/</span>AC01<span class="slash">/</span>AC02<span class="slash">/</span>HAMMER 51<span class="slash">/</span>4010A<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>NUMBER OF AIRCRAFT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">NUMBER OF AIRCRAFT, 1-99</span><p class="sub-desc">ENTER THE NUMBER OF AIRCRAFT PARTICIPATING IN THE PARTICULAR MISSION, FOR EXAMPLE: <code>"4"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-322"><b>1044/322</b></a> a range [1 through 99]</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>AIRCRAFT TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-10</span></header><p class="field-summary">PROVIDES THE TYPE OF ATTACK AIRCRAFT BY AIRCRAFT BY TYPE, MODEL, CODE OR CATEGORY (ABBREVIATED).</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">AIRCRAFT BY TYPE, MODEL OR CODE <span class="code">ACTYP</span></span><p class="sub-desc">ENTER <code>"ACTYP:"</code> FOLLOWED BY THE TYPE AND MODEL NUMBER OF THE AIRCRAFT, FOR EXAMPLE: <code>"ACTYP:FA18"</code>. See table <a href="../ffirn/1015-1.0.html#fudn-20"><b>1015/20</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">AIRCRAFT TYPE AND MODEL, OTHER <span class="code">OTHAC</span></span><p class="sub-desc">ENTER <code>"OTHAC:"</code> FOLLOWED BY THE TYPE AND/OR MODEL NUMBER OF THE AIRCRAFT NOT CONTAINED IN THE AIRCRAFT CODES LIST, FOR EXAMPLE: <code>"OTHAC:F119A"</code>. See table <a href="../ffirn/1015-1.0.html#fudn-18"><b>1015/18</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2c"><span class="sub-id">2C</span><span class="sub-name">AIRCRAFT CATEGORY, ABBREVIATED <span class="code">CT</span></span><p class="sub-desc">ENTER <code>"CT:"</code> FOLLOWED BY THE IDENTIFIER OF THE GENERIC CATEGORY OF THE AIRCRAFT, FOR EXAMPLE: <code>"CT:F"</code>. See table <a href="../ffirn/1549-1.0.html#fudn-2"><b>1549/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>DTG ON STATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-14</span></header><p class="field-summary">PROVIDES THE DATE-TIME OR THE DAY-TIME ON STATION, OR ALTERNATIVELY THE AIRCRAFT ALERT STATUS AS A CODE OR AS A TIME IN HOURS OR MINUTES.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">DTG ON STATION <span class="code">TIME</span></span><p class="sub-desc">ENTER <code>"TIME:"</code> FOLLOWED BY THE DTG ON STATION, FOR EXAMPLE <code>"TIME:231415ZDEC2003"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">DAY-TIME ON STATION <span class="code">DTOS</span></span><p class="sub-desc">ENTER <code>"DTOS:"</code> FOLLOWED BY THE DAY-TIME TO BE ON STATION, FOR EXAMPLE: <code>"DTOS:201235Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div><div class="subfield" id="field-3c"><span class="sub-id">3C</span><span class="sub-name">AIRCRAFT ALERT CODE <span class="code">AS</span></span><p class="sub-desc">ENTER <code>"AS:"</code> FOLLOWED BY THE AIRCRAFT ALERT CODE, FOR EXAMPLE: <code>"AS:RED"</code>. See table <a href="../ffirn/1798-1.0.html#fudn-2"><b>1798/2</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-3d"><span class="sub-id">3D</span><span class="sub-name">AIRCRAFT ALERT STATUS, HOURS <span class="code">ASH</span></span><p class="sub-desc">ENTER <code>"ASH:"</code> FOLLOWED BY THE AIRCRAFT ALERT STATUS IN HOURS, FOR EXAMPLE <code>"ASH:12H"</code>. See table <a href="../ffirn/2139-1.0.html"><b>2139</b></a> which is a composite</p></div><div class="subfield" id="field-3e"><span class="sub-id">3E</span><span class="sub-name">AIRCRAFT ALERT STATUS, MINUTES <span class="code">ASM</span></span><p class="sub-desc">ENTER <code>"ASM:"</code> FOLLOWED BY THE AIRCRAFT ALERT STATUS IN MINUTES, FOR EXAMPLE <code>"ASM:30M"</code>. See table <a href="../ffirn/2142-1.0.html"><b>2142</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>PRIMARY ORDNANCE</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-38</span></header><p class="field-summary">IF USED, PROVIDES THE PRIMARY ORDNANCE LOAD ON THE ATTACK AIRCRAFT.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">PRIMARY CONFIGURATION LOAD</span><p class="sub-desc">ENTER THE PRIMARY CONFIGURATION FOR THE AIRCRAFT, FOR EXAMPLE: <code>"AC01"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-258"><b>1012/258</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>SECONDARY CONFIGURATION LOAD</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-38</span></header><p class="field-summary">IF USED, PROVIDES THE SECONDARY ORDNANCE LOAD ON THE ATTACK AIRCRAFT.</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">SECONDARY CONFIGURATION LOAD</span><p class="sub-desc">ENTER THE SECONDARY CONFIGURATION FOR THE AIRCRAFT, FOR EXAMPLE: <code>"AC02"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-259"><b>1012/259</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>AIRCRAFT CALL SIGN</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-12</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">ATTACK AIRCRAFT CALL SIGN</span><p class="sub-desc">ENTER THE CALL SIGN OF THE ATTACK AIRCRAFT SCHEDULED TO RENDEZVOUS WITH A FORWARD AIR CONTROLLER, FOR EXAMPLE: <code>"HAMMER 51"</code>. See table <a href="../ffirn/1129-1.0.html#fudn-37"><b>1129/37</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>MISSION NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-8</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">MISSION NUMBER</span><p class="sub-desc">ENTER THE MISSION NUMBER ASSIGNED TO THE SPECIFIC MISSION TO BE CONTROLLED, FOR EXAMPLE: <code>"4010A"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-69"><b>1012/69</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>ALTERNATIVE B (AIRCRAFT TYPE AND MODEL, OTHER) MAY ONLY BE USED IF THE AIRCRAFT IS NOT IN THE LIST OF AIRCRAFT TYPES.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>AIRSUPREQ</td><td class="code">F091</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/FACSCD%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

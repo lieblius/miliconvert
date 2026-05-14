@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SECRCC · Secondary Recompression Chamber</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/SECRCC 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>SECRCC</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">SECONDARY RECOMPRESSION CHAMBER</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">SECRCC</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-12</td><td class="name"><a href="#field-1">RECOMPRESSION CHAMBER TYPE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-15</td><td class="name"><a href="#field-2">RECOMPRESSION CHAMBER GAS COMPOSITION</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-3">RECOMPRESSION CHAMBER PATIENT CAPACITY</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-54</td><td class="name"><a href="#field-4">LOCATION</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-5">NOTICE AND PREPARATION TIME IN HOURS</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-6">OXYGEN PERCENTAGE</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-7">NITROGEN PERCENTAGE</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-8">HELIUM PERCENTAGE</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">SECRCC<span class="slash">/</span>ONE COMP<span class="slash">/</span>HENITROX<span class="slash">/</span>12<span class="slash">/</span>NAME:ALPHA II<span class="slash">/</span>22<span class="slash">/</span>55<span class="slash">/</span>5<span class="slash">/</span>12<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>RECOMPRESSION CHAMBER TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-12</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">RECOMPRESSION CHAMBER TYPE</span><p class="sub-desc">ENTER TYPE OF RECOMPRESSION CHAMBER, FOR EXAMPLE: <code>"ONE COMP"</code>. See table <a href="../ffirn/1622-1.0.html#fudn-1"><b>1622/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>RECOMPRESSION CHAMBER GAS COMPOSITION</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-15</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">RECOMPRESSION CHAMBER GAS COMPOSITION</span><p class="sub-desc">ENTER RECOMPRESSION CHAMBER GAS COMPOSITION, FOR EXAMPLE: <code>"HENITROX"</code>. See table <a href="../ffirn/1605-1.0.html#fudn-1"><b>1605/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>RECOMPRESSION CHAMBER PATIENT CAPACITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">RECOMPRESSION CHAMBER PATIENT CAPACITY</span><p class="sub-desc">ENTER PATIENT CAPACITY [1-50] OF THE RECOMPRESSION CHAMBER, FOR EXAMPLE: <code>"12"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-229"><b>1044/229</b></a> a range [1 through 50]</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>LOCATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-54</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OF RECOMPRESSION CHAMBER.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-4c"><span class="sub-id">4C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-4d"><span class="sub-id">4D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-4e"><span class="sub-id">4E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-4f"><span class="sub-id">4F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-4g"><span class="sub-id">4G</span><span class="sub-name">GEOGRAPHIC POSITION, GEOREF, CENTIMINUTE <span class="code">GEO</span></span><p class="sub-desc">ENTER <code>"GEO:"</code> FOLLOWED BY THE GEOGRAPHIC POSITION, GEOREF, CENTIMINUTE, FOR EXAMPLE: <code>"GEO:ABA12121212"</code>. See table <a href="../ffirn/2018-1.0.html"><b>2018</b></a> which is a composite</p></div><div class="subfield" id="field-4h"><span class="sub-id">4H</span><span class="sub-name">PLACE NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER <code>"NAME:"</code> FOLLOWED BY THE PLACE NAME, FOR EXAMPLE: "NAME:ALPHA II". See table <a href="../ffirn/1022-1.0.html#fudn-170"><b>1022/170</b></a> which is an instructive entry</p></div><div class="subfield" id="field-4i"><span class="sub-id">4I</span><span class="sub-name">BEARING AND DISTANCE FROM REFERENCE POINT <span class="code">BAR</span></span><p class="sub-desc">ENTER <code>"BAR:"</code> FOLLOWED BY THE BEARING, REFERENCE POINT NAME AND DISTANCE FROM REFERENCE POINT, FOR EXAMPLE: <code>"BAR:165.3M-BRAVO-17.83M"</code>. See table <a href="../ffirn/2157-1.0.html"><b>2157</b></a> which is a composite</p></div><div class="subfield" id="field-4j"><span class="sub-id">4J</span><span class="sub-name">SHIP NAME <span class="code">SHIP</span></span><p class="sub-desc">ENTER <code>"SHIP:"</code> FOLLOWED BY THE SHIP NAME, FOR EXAMPLE: <code>"SHIP:RUDOLF DIESEL"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-49"><b>1022/49</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>NOTICE AND PREPARATION TIME IN HOURS</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">NOTICE AND PREPARATION TIME IN HOURS</span><p class="sub-desc">ENTER TIME TO MAN AND PREPARE FOR OPERATION GIVEN IN HOURS [00-99], FOR EXAMPLE: <code>"22"</code>. See table <a href="../ffirn/1047-1.0.html#fudn-23"><b>1047/23</b></a> a range [00 through 99]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>OXYGEN PERCENTAGE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">OXYGEN PERCENTAGE</span><p class="sub-desc">ENTER THE PERCENTAGE [0-100] OF OXYGEN IN THE GASMIXTURE, FOR EXAMPLE: <code>"55"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-33"><b>1064/33</b></a> a range [0 through 100]</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>NITROGEN PERCENTAGE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">NITROGEN PERCENTAGE</span><p class="sub-desc">ENTER THE PERCENTAGE [0-99] OF NITROGEN IN THE GAS MIXTURE, FOR EXAMPLE: <code>"5"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-32"><b>1064/32</b></a> a range [0 through 99]</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>HELIUM PERCENTAGE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">HELIUM PERCENTAGE</span><p class="sub-desc">ENTER THE PERCENTAGE [0-99] OF HELIUM IN THE GAS MIXTURE, FOR EXAMPLE: <code>"12"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-19"><b>1064/19</b></a> a range [0 through 99]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK DIVE</td><td class="code">N018</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/SECRCC%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

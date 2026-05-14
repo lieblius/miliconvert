@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ELATAK · Airborne Electronic Attack</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/ELATAK 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>ELATAK</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">AIRBORNE ELECTRONIC ATTACK</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">ELATAK</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="sep">/</span><a class="slot" href="#field-12">12</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">12-22</td><td class="name"><a href="#field-1">AIRCRAFT LOCATION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-2">AIRCRAFT ALTITUDE</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-4</td><td class="name"><a href="#field-3">AIRCRAFT HEADING</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">12-22</td><td class="name"><a href="#field-4">TARGET POSITION</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-4</td><td class="name"><a href="#field-5">TARGET HEADING</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-6">JAM ON DTG</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-7">JAM OFF DTG</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-30</td><td class="name"><a href="#field-8">DESCRIPTION OF SIGNALS JAMMED</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-1</td><td class="name"><a href="#field-9">FREQENCY BAND</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-8</td><td class="name"><a href="#field-10">FREQUENCY JAMMED DESIGNATOR</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-9</td><td class="name"><a href="#field-11">JAMMING TECHNIQUE</a></td></tr>
+<tr><td class="num">12</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-4</td><td class="name"><a href="#field-12">ELECTRONIC ATTACK CONFIDENCE LEVEL</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">ELATAK<span class="slash">/</span>4520.3500N-02126.1500E<span class="slash">/</span>185<span class="slash">/</span>120T<span class="slash">/</span>4521.1500N-02126.7000E<span class="slash">/</span>300T</span>
+<span class="row"><span class="slash">/</span>122155ZSEP2006<span class="slash">/</span>130600ZSEP2006<span class="slash">/</span>CW BROADCAST<span class="slash">/</span>F<span class="slash">/</span>TA121<span class="slash">/</span>INTERFER<span class="slash">/</span>2<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>AIRCRAFT LOCATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 12-22</span></header><p class="field-summary">THE GEOGRAPHICAL POSITION OF THE REPORTING AIRCRAFT.</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>AIRCRAFT ALTITUDE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><p class="field-summary">PROVIDES THE ALTITUDE OF THE REPORTING AIRCRAFT.</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">REPORTING AIRCRAFT ALTITUDE IN HUNDREDS OF FEET</span><p class="sub-desc">ENTER THE ALTITUDE OF THE REPORTING AIRCRAFT IN HUNDREDS OF FEET, FOR EXAMPLE: <code>"185"</code>. See table <a href="../ffirn/1255-1.0.html#fudn-18"><b>1255/18</b></a> a range [000 through 999]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>AIRCRAFT HEADING</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-4</span></header><p class="field-summary">PROVIDES THE REPORTING AIRSCRAFT HEADING.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">REPORTING AIRCRAFT HEADING IN DEGREES</span><p class="sub-desc">ENTER THE HEADING OF THE REPORTING AIRCRAFT IN DEGRRES, WITH THE INDICATION IF TRUE, MAGNETIC, GRID OR RELATIVE, FOR EXAMPLE: <code>"120T"</code>. See table <a href="../ffirn/2065-1.0.html"><b>2065</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>TARGET POSITION</h3><span class="field-meta"><span class="chip chip-o">O</span> 12-22</span></header><p class="field-summary">THE GEOGRAPHICAL POSITION OF THE MISSION TARGET.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>TARGET HEADING</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-4</span></header><p class="field-summary">PROVIDES THE APPROXIMATE DIRECTION OF MOVEMENT OF THE MOBILE TARGET.</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">MOBILE TARGET HEADING IN DEGREES</span><p class="sub-desc">ENTER THE HEADING OF THE MOBILE TARGET IN DEGREES, WITH THE INDICATION IF TRUE, MAGNETIC, GRID OR RELATIVE, FOR EXAMPLE: <code>"300T"</code>. See table <a href="../ffirn/2065-1.0.html"><b>2065</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>JAM ON DTG</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><p class="field-summary">PROVIDES THE DATE-TIME GROUP JAMMING OPERATIONS BEGAN.</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">JAM ON DTG <span class="code">ON</span></span><p class="sub-desc">ENTER <code>"ON:"</code> FOLLOWED BY THE DATE-TIME GROUP JAMMING OPERATIONS BEGAN, FOR EXAMPLE: <code>"ON:122155ZSEP2001"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>JAM OFF DTG</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><p class="field-summary">PROVIDES THE DATE-TIME GROUP JAMMING OPERATIONS ENDED.</p><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">JAM OFF DTG <span class="code">OFF</span></span><p class="sub-desc">ENTER <code>"OFF:"</code>, FOLLOWED BY THE DATE-TIME GROUP JAMMING OPERATIONS ENDED, FOR EXAMPLE: <code>"OFF:130625ZSEP2001"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>DESCRIPTION OF SIGNALS JAMMED</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-30</span></header><p class="field-summary">IF USED, PROVIDES A PLAIN LANGUAGE DESCRIPTION OF THE JAMMED SIGNALS.</p><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">DESCRIPTION OF SIGNALS JAMMED</span><p class="sub-desc">ENTER A PLAIN LANGUAGE DESCRIPTION OF THE JAMMED SIGNALS, FOR EXAMPLE: <code>"CW BROADCAST"</code>. See table <a href="../ffirn/1363-1.0.html#fudn-27"><b>1363/27</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>FREQENCY BAND</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-1</span></header><p class="field-summary">IF USED, PROVIDES THE ALPHABETIC IDENTIFIER FOR THE FREQUENCY BAND OF THE JAMMED SIGNALS.</p><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">ALPHABETIC IDENTIFIER, FREQENCY BAND</span><p class="sub-desc">ENTER THE ALPHABETIC IDENTIFIER FOR THE FREQUENCY BAND OF THE JAMMED SIGNALS, FOR EXAMPLE: <code>"F"</code>. See table <a href="../ffirn/1264-1.0.html#fudn-2"><b>1264/2</b></a> which is an alphanumeric range</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>FREQUENCY JAMMED DESIGNATOR</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-8</span></header><p class="field-summary">IF USED, PROVIDES THE DESIGNATOR FOR THE FREQUENCY BAND OF THE JAMMED SIGNALS.</p><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">FREQUENCY JAMMED DESIGNATOR</span><p class="sub-desc">ENTER THE FREQUENCY DESIGNATOR OF THE JAMMED SIGNAL, FOR EXAMPLE: <code>"TA121"</code>. See table <a href="../ffirn/1396-1.0.html#fudn-5"><b>1396/5</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>JAMMING TECHNIQUE</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-9</span></header><p class="field-summary">IF USED, PROVIDES THE SPECIFIC TECHNIQUE OF JAMMING USED AGAINST THE JAMMED SIGNALS.</p><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">JAMMING TECHNIQUE</span><p class="sub-desc">ENTER THE SPECIFIC TECHNIQUE OF JAMMING USED AGAINST THE JAMMED SIGNALS, FOR EXAMPLE: <code>"INTERFER"</code>. See table <a href="../ffirn/1643-1.0.html#fudn-5"><b>1643/5</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-12"><header><span class="num">12</span><h3>ELECTRONIC ATTACK CONFIDENCE LEVEL</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-4</span></header><p class="field-summary">IF USED, PROVIDES THE LEVEL OF CONFIDENCE OF THE INFORMATION CONCERNING THE ELECTRONIC ATTACK.</p><div class="subfield" id="field-12a"><span class="sub-id">12A</span><span class="sub-name">ELECTRONIC ATTACK CONFIDENCE LEVEL</span><p class="sub-desc">ENTER THE LEVEL OF CONFIDENCE OF THE INFORMATION CONCERNING THE ELECTRONIC ATTACK., FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1123-1.0.html#fudn-11"><b>1123/11</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>PROVIDES INFORMATION CONCERNING AN ELECTRONIC WARFARE ATTACK CARRIED ON USING AIRBORNE EQUIPMENT.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>MISREP</td><td class="code">F031</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/ELATAK%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

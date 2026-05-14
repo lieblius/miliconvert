@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IMREFDAT · Imagery Reference Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/IMREFDAT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>IMREFDAT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">IMAGERY REFERENCE DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">IMREFDAT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="sep">/</span><a class="slot" href="#field-12">12</a><span class="sep">/</span><a class="slot" href="#field-13">13</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-1">SENSOR AND IMAGE TYPE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-3</td><td class="name"><a href="#field-2">SENSOR POSITION</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-14</td><td class="name"><a href="#field-3">IMAGE NUMBER</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-4">IMAGE QUALIFIER</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-6</td><td class="name"><a href="#field-5">IMAGERY SCALE</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-6">PERCENT OF COVERAGE</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-7">MAJOR WEATHER CONDITION</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-8">ENVIRONMENTAL EFFECTS ON IMAGES</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">8-8</td><td class="name"><a href="#field-9">IMAGERY MISSION DATE, YEAR-MONTH-DAY</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-8</td><td class="name"><a href="#field-10">MISSION NUMBER</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-11">PROJECT, REPORT OR MESSAGE IDENTIFIER</a></td></tr>
+<tr><td class="num">12</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-1</td><td class="name"><a href="#field-12">COVERAGE</a></td></tr>
+<tr><td class="num">13</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-1</td><td class="name"><a href="#field-13">IMAGE QUALITY</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">IMREFDAT<span class="slash">/</span>OD<span class="slash">/</span>VV<span class="slash">/</span>A1094-1511<span class="slash">/</span>B<span class="slash">/</span>LARGE<span class="slash">/</span>50<span class="slash">/</span>CL<span class="slash">/</span>SH<span class="slash">/</span>19971022<span class="slash">/</span>AB 012<span class="slash">/</span>AB<span class="slash">/</span>V<span class="slash">/</span>F<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>SENSOR AND IMAGE TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">SENSOR AND IMAGE TYPE</span><p class="sub-desc">ENTER THE IMAGERY SENSOR TYPE [1A] FOLLOWED BY THE IMAGE TYPE [1A], FOR EXAMPLE: <code>"OD"</code>. See table <a href="../ffirn/2409-1.0.html"><b>2409</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>SENSOR POSITION</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-3</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">SENSOR POSITION</span><p class="sub-desc">IF USED, ENTER SENSOR POSITION, FOR EXAMPLE: <code>"VV"</code>. See table <a href="../ffirn/1677-1.0.html#fudn-3"><b>1677/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>IMAGE NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-14</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">IMAGE NUMBER</span><p class="sub-desc">IF USED, ENTER IMAGE NUMBER[LITERAL], FOR EXAMPLE: <code>"A1094-1511"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-238"><b>1012/238</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>IMAGE QUALIFIER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">IMAGE QUALIFIER</span><p class="sub-desc">IF USED, ENTER IMAGE QUALIFIER, FOR EXAMPLE: <code>"B"</code>. See table <a href="../ffirn/1677-1.0.html#fudn-6"><b>1677/6</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>IMAGERY SCALE</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-6</span></header><p class="field-summary">IF USED, ENTER THE IMAGERY PRINT SCALE SPECIFIED AS A NUMERICAL VALUE (1 THROUGH 99000) OR BY AN ALPHABETIC CODE.</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">IMAGERY SCALE</span><p class="sub-desc">IF USED, ENTER THE IMAGERY SCALE SPECIFIED BY AN ALPHABETIC CODE, FOR EXAMPLE: <code>"LARGE"</code>. See table <a href="../ffirn/1079-1.0.html#fudn-3"><b>1079/3</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-5b"><span class="sub-id">5B</span><span class="sub-name">IMAGERY SCALE NUMERIC</span><p class="sub-desc">IF USED, ENTER THE IMAGERY PRINT SCALE SPECIFIED AS A NUMERICAL VALUE (1 THROUGH 99000), FOR EXAMPLE: <code>"2500"</code>. See table <a href="../ffirn/1079-1.0.html#fudn-5"><b>1079/5</b></a> a range [1 through 99000]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>PERCENT OF COVERAGE</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">PERCENT OF COVERAGE</span><p class="sub-desc">IF USED, ENTER PERCENT OF TARGET COVERAGE [0-100], FOR EXAMPLE: <code>"50"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-44"><b>1064/44</b></a> a range [0 through 100]</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>MAJOR WEATHER CONDITION</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">MAJOR WEATHER CONDITION</span><p class="sub-desc">IF USED, ENTER MAJOR WEATHER CONDITION CODE EFFECTING IMAGE QUALITY, FOR EXAMPLE: <code>"CL"</code>. See table <a href="../ffirn/1386-1.0.html#fudn-9"><b>1386/9</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>ENVIRONMENTAL EFFECTS ON IMAGES</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">ENVIRONMENTAL EFFECTS ON IMAGES</span><p class="sub-desc">IF USED, ENTER ENVIRONMENTAL EFFECTS WHICH INFLUENCE THE QUALITY OF IMAGES, FOR EXAMPLE: <code>"SH"</code>. See table <a href="../ffirn/1730-1.0.html#fudn-2"><b>1730/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>IMAGERY MISSION DATE, YEAR-MONTH-DAY</h3><span class="field-meta"><span class="chip chip-o">O</span> 8-8</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">IMAGERY MISSION DATE, YYYYMMDD</span><p class="sub-desc">IF USED, ENTER DATE OF IMAGERY MISSION AS YEAR (4N), MONTH [01-12], AND DAY [01-31], FOR EXAMPLE: <code>"19971022"</code>. See table <a href="../ffirn/2053-1.0.html"><b>2053</b></a> which is a composite</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>MISSION NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-8</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">MISSION NUMBER</span><p class="sub-desc">ENTER THE MISSION NUMBER, FOR EXAMPLE: <code>"AB 012"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-69"><b>1012/69</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>PROJECT, REPORT OR MESSAGE IDENTIFIER</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">PROJECT, REPORT OR MESSAGE IDENTIFIER</span><p class="sub-desc">IF USED, ENTER PROJECT, REPORT OR MESSAGE IDENTIFIER [AA-ZZ], FOR EXAMPLE: <code>"AB"</code>. See table <a href="../ffirn/1102-1.0.html#fudn-12"><b>1102/12</b></a> which is an alphanumeric range</p></div></article>
+<article class="field" id="field-12"><header><span class="num">12</span><h3>COVERAGE</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-1</span></header><p class="field-summary">IF USED, SPECIFY COVERAGE OF THE IMAGE IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-12a"><span class="sub-id">12A</span><span class="sub-name">ANGLE OF IMAGERY COVERAGE</span><p class="sub-desc">CODE WHICH SPECIFIES THE ANGLE OF IMAGERY COVERAGE, FOR EXAMPLE: <code>"V"</code>. See table <a href="../ffirn/1433-1.0.html#fudn-2"><b>1433/2</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-12b"><span class="sub-id">12B</span><span class="sub-name">IMAGERY COVERAGE EXTENT AND MODE</span><p class="sub-desc">CODE WHICH SPECIFIES IMAGERY COVERAGE EXTENT AND MODE, FOR EXAMPLE: <code>"F"</code>. See table <a href="../ffirn/1677-1.0.html#fudn-4"><b>1677/4</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-13"><header><span class="num">13</span><h3>IMAGE QUALITY</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-1</span></header><div class="subfield" id="field-13a"><span class="sub-id">13A</span><span class="sub-name">IMAGE QUALITY</span><p class="sub-desc">IF USED, ENTER IMAGE QUALITY, FOR EXAMPLE: <code>"F"</code>. See table <a href="../ffirn/1675-1.0.html#fudn-2"><b>1675/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>RECEXREP</td><td class="code">J103</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/IMREFDAT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

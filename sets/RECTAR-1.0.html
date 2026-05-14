@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RECTAR · Reconnaissance Tactical Analysis Report</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/RECTAR 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>RECTAR</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">RECONNAISSANCE TACTICAL ANALYSIS REPORT</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">RECTAR</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">5-7</td><td class="name"><a href="#field-1">TYPE OF ELECTRO-OPTICAL EQUIPMENT USED</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-2">NUMBER OF TARGETS TASKED</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-3">NUMBER OF TARGETS IMAGED</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-4">NUMBER OF TARGETS OF OPPORTUNITY</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-5">NUMBER OF TARGETS OF OPPORTUNITY IMAGED</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-6">NUMBER OF TARGETS RETASKED IN-FLIGHT</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-7">NUMBER OF RETASKED IN-FLIGHT TARGETS IMAGED</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-1</td><td class="name"><a href="#field-8">DIGITAL PHOTO TRANSMISSION ATTEMPTED</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">1-1</td><td class="name"><a href="#field-9">DIGITAL PHOTO TRANSMISSION SUCCESSFUL</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">RECTAR<span class="slash">/</span>CLSTRNG<span class="slash">/</span>12<span class="slash">/</span>11<span class="slash">/</span>2<span class="slash">/</span>1<span class="slash">/</span>3<span class="slash">/</span>2<span class="slash">/</span>Y<span class="slash">/</span>Y<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>TYPE OF ELECTRO-OPTICAL EQUIPMENT USED</h3><span class="field-meta"><span class="chip chip-m">M</span> 5-7</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">TYPE OF ELECTRO-OPTICAL EQUIPMENT USED</span><p class="sub-desc">ENTER THE TYPE OF ELECTRO-OPTICAL EQUIPMENT USED TO GATHER THE REQUIRED TACTICAL DATA, FOR EXAMPLE: <code>"CLSTRNG"</code>. See table <a href="../ffirn/1135-1.0.html#fudn-27"><b>1135/27</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>NUMBER OF TARGETS TASKED</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">NUMBER OF TARGETS TASKED</span><p class="sub-desc">ENTER THE NUMBER OF TARGETS TASKED TO BE IDENTIFIED, FOR EXAMPLE: <code>"12"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-343"><b>1044/343</b></a> a range [0 through 99]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>NUMBER OF TARGETS IMAGED</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">NUMBER OF TARGETS IMAGED</span><p class="sub-desc">ENTER THE NUMBER OF TARGETS TASKED TO BE IMAGED, FOR EXAMPLE: <code>"11"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-344"><b>1044/344</b></a> a range [0 through 99]</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>NUMBER OF TARGETS OF OPPORTUNITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">NUMBER OF TARGETS OF OPPORTUNITY</span><p class="sub-desc">ENTER THE NUMBER OF TARGETS OF OPP0ORTUNITY THAT WERE IDENTIFIED, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-345"><b>1044/345</b></a> a range [0 through 99]</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>NUMBER OF TARGETS OF OPPORTUNITY IMAGED</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">NUMBER OF TARGETS OF OPPORTUNITY IMAGED</span><p class="sub-desc">ENTER THE NUMBER OF TARGETS OF OPPORTUNITY IN A MISSION THAT WERE IMAGED, FOR EXAMPLE: <code>"1"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-346"><b>1044/346</b></a> a range [0 through 99]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>NUMBER OF TARGETS RETASKED IN-FLIGHT</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">NUMBER OF TARGETS RETASKED IN-FLIGHT</span><p class="sub-desc">ENTER THE NUMBER OF IN-FLIGHT TARGETS THAT WERE TASKED MORE THAN ONCE, FOR EXAMPLE: <code>"3"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-347"><b>1044/347</b></a> a range [0 through 99]</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>NUMBER OF RETASKED IN-FLIGHT TARGETS IMAGED</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">NUMBER OF RETASKED IN-FLIGHT TARGETS IMAGED</span><p class="sub-desc">ENTER THE NUMBER OF RETASKED IN-FLIGHT TARGETS IMAGED, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-348"><b>1044/348</b></a> a range [0 through 99]</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>DIGITAL PHOTO TRANSMISSION ATTEMPTED</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-1</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">DIGITAL PHOTO TRANSMISSION ATTEMPTED</span><p class="sub-desc">ENTER THE CODE TO INDICATE IF DIGITAL TRANSMISSION WAS ATTEMPTED, FOR EXAMPLE: <code>"Y"</code>. See table <a href="../ffirn/1359-1.0.html#fudn-24"><b>1359/24</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>DIGITAL PHOTO TRANSMISSION SUCCESSFUL</h3><span class="field-meta"><span class="chip chip-c">C</span> 1-1</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">DIGITAL PHOTO TRANSMISSION SUCCESSFUL</span><p class="sub-desc">ENTER THE CODE TO INDICATE IF DIGITAL TRANSMISSION WAS SUCCESSFUL, FOR EXAMPLE: <code>"Y"</code>. See table <a href="../ffirn/1359-1.0.html#fudn-25"><b>1359/25</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F9 RP ([^]F8 EQ /Y/)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>FIELD 9 IN SET ^ (RECTAR) IS REQUIRED IF FIELD 8 IN SET ^ (RECTAR) EQUALS /Y/, OTHERWISE IT IS PROHIBITED.</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>PURPLE</td><td class="code">N024</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/RECTAR%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

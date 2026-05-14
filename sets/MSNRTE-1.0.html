@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MSNRTE · Mission Routing</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/MSNRTE 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>MSNRTE</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">MISSION ROUTING</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">MSNRTE</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-1">RELATED ROUTE NAME</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">10-10</td><td class="name"><a href="#field-2">DAY-TIME AND MONTH OF ROUTE ENTRY</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-10</td><td class="name"><a href="#field-3">ENTRY POINT NAME</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">10-10</td><td class="name"><a href="#field-4">DAY-TIME OF ROUTE EXIT</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-10</td><td class="name"><a href="#field-5">EXIT POINT NAME</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-4</td><td class="name"><a href="#field-6">TRUE AIRSPEED IN KNOTS</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-3</td><td class="name"><a href="#field-7">ALTITUDE IN HUNDREDS OF FEET</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">MSNRTE<span class="slash">/</span>BLUE 23<span class="slash">/</span>141325ZFEB<span class="slash">/</span>ALFA<span class="slash">/</span>141500ZFEB<span class="slash">/</span>CHARLIE<span class="slash">/</span>370<span class="slash">/</span>100<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>RELATED ROUTE NAME</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">RELATED ROUTE NAME</span><p class="sub-desc">ENTER THE NAME/IDENTIFIER OF THE MINIMUM RISK ROUTE (MRR), INSTRUMENT ROUTE (IR), VISUAL ROUTE (VR), ETC. TO BE FLOWN, FOR EXAMPLE: <code>"BLUE 23"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-301"><b>1022/301</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>DAY-TIME AND MONTH OF ROUTE ENTRY</h3><span class="field-meta"><span class="chip chip-m">M</span> 10-10</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DAY-TIME AND MONTH OF ROUTE ENTRY</span><p class="sub-desc">ENTER THE DAY-TIME AND MONTH OF ROUTE ENTRY, FOR EXAMPLE: <code>"141325ZFEB"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>ENTRY POINT NAME</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-10</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">ENTRY POINT NAME</span><p class="sub-desc">ENTER THE NAME/IDENTIFIER OF THE ENTRY POINT FOR THE ROUTE, FOR EXAMPLE: <code>"ALFA"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-240"><b>1022/240</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>DAY-TIME OF ROUTE EXIT</h3><span class="field-meta"><span class="chip chip-o">O</span> 10-10</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">DAY-TIME AND MONTH OF ROUTE EXIT</span><p class="sub-desc">ENTER THE DAY-TIME OF THE ROUTE EXIT, FOR EXAMPLE: <code>"141500ZFEB"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>EXIT POINT NAME</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-10</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">EXIT POINT NAME</span><p class="sub-desc">ENTER THE NAME/IDENTIFIER OF THE EXIT POINT FOR THE ROUTE, FOR EXAMPLE: <code>"CHARLIE"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-233"><b>1022/233</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>TRUE AIRSPEED IN KNOTS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-4</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">TRUE AIRSPEED IN KNOTS</span><p class="sub-desc">ENTER THE TRUE AIRSPEED IN KNOTS TO BE MAINTAINED, FOR EXAMPLE: <code>"370"</code>. See table <a href="../ffirn/1061-1.0.html#fudn-14"><b>1061/14</b></a> a range [0 through 9999]</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>ALTITUDE IN HUNDREDS OF FEET</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-3</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">ALTITUDE, HUNDREDS OF FEET</span><p class="sub-desc">ENTER THE ALTITUDE IN HUNDREDS OF FEET ABOVE MEAN SEA LEVEL (MSL) OF THE AIRBORNE OBJECT, LEVEL, OR POINT, FOR EXAMPLE:<code>"100"</code>. See table <a href="../ffirn/1255-1.0.html#fudn-14"><b>1255/14</b></a> a range [000 through 999]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>ATO</td><td class="code">F058</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/MSNRTE%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

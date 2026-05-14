@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LOSSES · Results Of Contact</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/LOSSES 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>LOSSES</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">RESULTS OF CONTACT</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">LOSSES</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-1">STAGE OF CONFIRMATION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">5-8</td><td class="name"><a href="#field-2">ENGAGEMENT RESULT</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-3">CARGO/PERSONNEL ASSETS AFFECTED</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-5</td><td class="name"><a href="#field-4">CONTEXT QUANTITY, 0-99999</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-7</td><td class="name"><a href="#field-5">EQUIPMENT CATEGORY</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-20</td><td class="name"><a href="#field-6">EQUIPMENT DESIGNATOR</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">LOSSES<span class="slash">/</span>ESTD<span class="slash">/</span>DESTR<span class="slash">/</span>MAT<span class="slash">/</span>5<span class="slash">/</span>MBT<span class="slash">/</span>T80<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>STAGE OF CONFIRMATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">STAGE OF CONFIRMATION</span><p class="sub-desc">INDICATES WHETNER THE LOSSES ARE CONFIRMED OR ESTIMATED, FOR EXAMPLE: <code>"ESTD"</code>. IGNORE THE CODES FOR ALL OTHER ALLOWABLE ENTRIES FOR THIS FIELD. See table <a href="../ffirn/1268-1.0.html#fudn-1"><b>1268/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>ENGAGEMENT RESULT</h3><span class="field-meta"><span class="chip chip-m">M</span> 5-8</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">ENGAGEMENT RESULT</span><p class="sub-desc">INDICATE THE REASON FOR THE LOSSES, FOR EXAMPLE: <code>"DESTR"</code>. See table <a href="../ffirn/1088-1.0.html#fudn-4"><b>1088/4</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>CARGO/PERSONNEL ASSETS AFFECTED</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">CARGO PERSONNEL ASSETS AFFECTED</span><p class="sub-desc">IDENTIFIES WHETHER THE LOSSES WERE PERSONNEL OR MATERIAL, FOR EXAMPLE: <code>"MAT"</code>. See table <a href="../ffirn/1173-1.0.html#fudn-5"><b>1173/5</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>CONTEXT QUANTITY, 0-99999</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-5</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">CONTEXT QUANTITY, 0-99999</span><p class="sub-desc">INDICATES THE QUANTITY OF THE LOSS, FOR EXAMPLE: <code>"5"</code>. See table <a href="../ffirn/1023-1.0.html#fudn-4"><b>1023/4</b></a> a range [0 through 99999]</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>EQUIPMENT CATEGORY</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-7</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">EQUIPMENT CATEGORY</span><p class="sub-desc">INDICATES EQUIPMENT CATEGORY, FOR EXAMPLE: <code>"MBT"</code>. See table <a href="../ffirn/1135-1.0.html#fudn-28"><b>1135/28</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>EQUIPMENT DESIGNATOR</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-20</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">EQUIPMENT DESIGNATOR</span><p class="sub-desc">IF USED, PROVIDES THE EQUIPMENT DESIGNATOR, FOR EXAMPLE: <code>"T80"</code>. See table <a href="../ffirn/1135-1.0.html#fudn-3"><b>1135/3</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>ENEMY CONTACT REP</td><td class="code">A023</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/LOSSES%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

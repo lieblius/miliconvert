@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAFEZONE · Safety Zone</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/SAFEZONE 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>SAFEZONE</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">SAFETY ZONE</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">SAFEZONE</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-1">SAFETY ZONE REFERENCE IDENTIFIER</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-2">SAFETY ZONE DISTANCE IN METERS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">SAFEZONE<span class="slash">/</span>A<span class="slash">/</span>600<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>SAFETY ZONE REFERENCE IDENTIFIER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">SAFETY ZONE REFERENCE IDENTIFIER</span><p class="sub-desc">ENTER THE SAFETY ZONE CODE (TABLE 1), FOR EXAMPLE: 'A'. See table <a href="../ffirn/1246-1.0.html#fudn-31"><b>1246/31</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>SAFETY ZONE DISTANCE IN METERS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">SAFETY ZONE DISTANCE IN METERS</span><p class="sub-desc">ENTER THE SAFETY ZONE SIZE (0 THROUGH 999) IN METRES, FOR EXAMPLE: '600'. See table <a href="../ffirn/1657-1.0.html#fudn-4"><b>1657/4</b></a> a range [0 through 999]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>SCATMINORD</td><td class="code">A050</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SCATMINREC</td><td class="code">A052</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SCATMINREQ</td><td class="code">A051</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SCATMINWARN</td><td class="code">A049</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/SAFEZONE%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

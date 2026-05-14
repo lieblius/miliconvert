@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1369 · Set Format Identifier</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1369 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1369</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">SET FORMAT IDENTIFIER</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">A UNIQUE GROUP OF CHARACTERS ASSIGNED TO EACH SET FORMAT AS A KEY TO THE STRUCTURE AND INFORMATION CONTENT OF THAT FORMAT. NOTE 1: LINEAR AND FREE TEXT SET FORMAT IDENTIFIERS COMPRISE THREE TO EIGHT ALPHABETIC CHARACTERS. NOTE 2: COLUMNAR SET FORMAT IDENTIFIERSCOMPRISE ONE NUMERIC CHARACTER FOLLOWED BY TWO TO SEVEN ALPHABETIC CHARACTERS.</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (2)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">DELETED SET IDENTIFIER</a></td><td class="code">3-8</td><td>Instructive</td><td>INDICATES THE SET TO BE DELETED FROM A SPECIFIC MESSAGE.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-3">3</a></td><td><a href="#fudn-3">AMENDMENT SET IDENTIFIER</a></td><td class="code">3-8</td><td>Instructive</td><td>THE SET FORMAT IDENTIFIER OF THE SET FORMAT BEING TARGETED FOR AMENDMENT.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1369/2 - DELETED SET IDENTIFIER (3-8)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>DELETED SET IDENTIFIER</th><th>Instructive - Allowable Entries (3-8)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Numeric (0-9)</td><td rowspan="2">ALLOWABLE ENTRY IS ANY OF THE AGREED SET IDENTIFIERS.</td></tr><tr><td>Regular Expression</td><td>[A-Z0-9]{3,8}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-3"><summary><span class="fudn-title">Table 1369/3 - AMENDMENT SET IDENTIFIER (3-8)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>AMENDMENT SET IDENTIFIER</th><th>Instructive - Allowable Entries (3-8)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Numeric (0-9)</td><td rowspan="2">ALLOWABLE ENTRY IS ANY OF THE AGREED SET IDENTIFIERS.</td></tr><tr><td>Regular Expression</td><td>[A-Z0-9]{3,8}</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>2</td><td>AFTERSET</td><td>1.0</td><td>In Service</td></tr><tr><td>2</td><td>DELSET</td><td>1.0</td><td>In Service</td></tr><tr><td>3</td><td>SETAMEND</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">3 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">2</td><td>AFTERSET</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">2</td><td>DELSET</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">3</td><td>SETAMEND</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><ul><li>ADATP-3, CHANGE 4</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1369%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

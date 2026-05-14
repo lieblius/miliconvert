@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WPNALERT · Own Force Weapon Alert State</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/WPNALERT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>WPNALERT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">OWN FORCE WEAPON ALERT STATE</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">WPNALERT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-1">MARITIME THREAT WARNING LEVEL</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-2">WEAPONS TYPE</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-11</td><td class="name"><a href="#field-3">ALERT STATUS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">WPNALERT<span class="slash">/</span>RED<span class="slash">/</span>ASW:BASSET<span class="slash">/</span>READY<span class="term">//</span></span>
+<span class="row">WPNALERT<span class="slash">/</span>YELLOW<span class="slash">/</span>AAW:MR GUN<span class="slash">/</span>5MIN<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>MARITIME THREAT WARNING LEVEL</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">MARITIME THREAT WARNING LEVEL</span><p class="sub-desc">ENTER THE THREAT WARNING, FOR EXAMPLE: <code>"RED"</code>. See table <a href="../ffirn/1197-1.0.html#fudn-1"><b>1197/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>WEAPONS TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><p class="field-summary">THE WEAPONS TYPE DESCRIBED AS ONE OF THE FOLLOWING:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">ANTI-AIR WARFARE (AAW) WEAPON CATEGORY <span class="code">AAW</span></span><p class="sub-desc">ENTER <code>"AAW:"</code> FOLLOWED BY THE AAW WEAPON TYPE, FOR EXAMPLE: "AAW:MR GUN" See table <a href="../ffirn/1407-1.0.html#fudn-34"><b>1407/34</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">ANTI-SUBMARINE WARFARE (ASW) WEAPON CATEGORY <span class="code">ASW</span></span><p class="sub-desc">ENTER <code>"ASW:"</code> FOLLOWED BY THE ASW WEAPON TYPE, FOR EXAMPLE: <code>"ASW:BASSET"</code> See table <a href="../ffirn/1407-1.0.html#fudn-35"><b>1407/35</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2c"><span class="sub-id">2C</span><span class="sub-name">ANTI-SURFACE WARFARE (ASUW) WEAPON CATEGORY <span class="code">ASUW</span></span><p class="sub-desc">ENTER <code>"ASUW:"</code> FOLLOWED BY THE ASUW WEAPON TYPE, FOR EXAMPLE: <code>"ASUW:SSM"</code> See table <a href="../ffirn/1407-1.0.html#fudn-36"><b>1407/36</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2d"><span class="sub-id">2D</span><span class="sub-name">MARITIME WEAPON SYSTEMS <span class="code">WPN</span></span><p class="sub-desc">ENTER <code>"WPN:"</code> FOLLOWED BY THE WEAPON TYPE, FOR EXAMPLE: "WPN:40MM L60 TWIN" See table <a href="../ffirn/1407-1.0.html#fudn-54"><b>1407/54</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2e"><span class="sub-id">2E</span><span class="sub-name">WEAPON TYPE, GENERIC <span class="code">GEN</span></span><p class="sub-desc">ENTER <code>"GEN:"</code> FOLLOWED BY THE WEAPON TYPE, FOR EXAMPLE: <code>"GEN:HARPOON"</code>. See table <a href="../ffirn/1407-1.0.html#fudn-1"><b>1407/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>ALERT STATUS</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-11</span></header><p class="field-summary">ENTER THE ALERT STATUS IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">ALERT STATUS</span><p class="sub-desc">ENTER THE ALERT STATUS FOR THE WEAPON IN FIELD 1, FOR EXAMPLE: <code>"5MIN"</code>. See table <a href="../ffirn/2161-1.0.html"><b>2161</b></a> which is a composite</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">TIME, NON-DISCRETE INDICATOR</span><p class="sub-desc">ENTER THE IDENTIFIER THAT INDICATES THE ALERT STATUS IS ESTABLISHED BY OTHER MEANS, FOR EXAMPLE: <code>"READY"</code>. See table <a href="../ffirn/1084-1.0.html#fudn-3"><b>1084/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>ATP-1</li></ul></dd>
+      <dt>Sponsor</dt><dd>MARITIME OPERATIONS WORKING GROUP (MAROPSWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK AAW</td><td class="code">N065</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OPTASK ASUW</td><td class="code">N010</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OPTASK ASW</td><td class="code">N069</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/WPNALERT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

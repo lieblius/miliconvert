@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1121 · Emitter Designation</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1121 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1121</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">EMITTER DESIGNATION</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">THE NICKNAME/NOMENCLATURE ASSIGNED TO OR ASSOCIATED WITH A PARTICULAREMITTER.</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (6)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-1">1</a></td><td><a href="#fudn-1">EMITTER DESIGNATION</a></td><td class="code">1-24</td><td>Instructive</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">EMITTER EVALUATION</a></td><td class="code">1-15</td><td>Instructive</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-3">3</a></td><td><a href="#fudn-3">EMITTER NATO NICKNAME</a></td><td class="code">7-23</td><td>Instructive</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-4">4</a></td><td><a href="#fudn-4">STANDARD EMITTER DESIGNATION</a></td><td class="code">1-15</td><td>Instructive</td><td>THE NICKNAME ASSIGNED TO, OR ASSOCIATED WITH, A PARTICULAR EMITTER.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-5">5</a></td><td><a href="#fudn-5">EMITTER CATEGORY</a></td><td class="code">3-6</td><td>Individual</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-7">7</a></td><td><a href="#fudn-7">EMITTER IDENTITY CATEGORY</a></td><td class="code">2-2</td><td>Alphanumeric</td><td>A TWO DIGIT NUMBER (OCTAL) WHICH REPRESENTS THE FIRST PART OF THE EMITTER SPOT NUMBER AND INDICATES THE EMITTER OPERATING ENVIRONMENT.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-1"><summary><span class="fudn-title">Table 1121/1 - EMITTER DESIGNATION (1-24)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>EMITTER DESIGNATION</th><th>Instructive - Allowable Entries (1-24)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special</td><td rowspan="2">REFER TO MC-161.</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9]{1,24}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1121/2 - EMITTER EVALUATION (1-15)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>EMITTER EVALUATION</th><th>Instructive - Allowable Entries (1-15)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special</td><td rowspan="2">REFER TO MC-161.</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9]{1,15}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-3"><summary><span class="fudn-title">Table 1121/3 - EMITTER NATO NICKNAME (7-23)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>EMITTER NATO NICKNAME</th><th>Instructive - Allowable Entries (7-23)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank</td><td rowspan="2">REFER TO MC-161.</td></tr><tr><td>Regular Expression</td><td>[A-Z ]{7,23}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-4"><summary><span class="fudn-title">Table 1121/4 - STANDARD EMITTER DESIGNATION (1-15)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>STANDARD EMITTER DESIGNATION</th><th>Instructive - Allowable Entries (1-15)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special</td><td rowspan="2">REFER TO MC-161.</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9]{1,15}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-5"><summary><span class="fudn-title">Table 1121/5 - EMITTER CATEGORY (3-6)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>EMITTER CATEGORY (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>THREAT EMITTER</td><td>THREAT</td><td>None</td></tr><tr><td>TARGET EMITTER</td><td>TARGET</td><td>None</td></tr><tr><td>CONTACT OF INTEREST</td><td>COI</td><td>CONTACT OF INTEREST</td></tr><tr><td>CRITICAL CONTACT OF INTEREST</td><td>CCOI</td><td>CRITICAL CONTACT OF INTEREST</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-7"><summary><span class="fudn-title">Table 1121/7 - EMITTER IDENTITY CATEGORY (2-2)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th colspan="2">EMITTER IDENTITY CATEGORY</th><th colspan="2">Range - Alphanumeric (2-2)</th><th>Explanation</th></tr></thead><tbody><tr><td>First Value</td><td>Second Value</td><td>Last Value</td><td>Omit</td><td rowspan="3">ID/CAT NUMBERS ARE PART OF THE EMITTER SPOT NUMBER AND ASSIGNED TO EACH EMITTER CONTAINED IN THE NATO EMITTER DATA BASE (NEDB). THE NUMBERING SYSTEM AND ALLOCATION OF AN ID/CAT NUMBER IS DETAILED IN THE NEDB STANDARD AND PROCEDURES.</td></tr><tr><td>00</td><td>01</td><td>17</td><td>8, 9</td></tr><tr><td colspan="2">Regular Expression</td><td colspan="2">([0][0-7]|[1][0-7])</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>1</td><td>EIS</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>EMLIST</td><td>1.0</td><td>In Service</td></tr><tr><td>2</td><td>EIS</td><td>1.0</td><td>In Service</td></tr><tr><td>2</td><td>ESM</td><td>1.0</td><td>In Service</td></tr><tr><td>2</td><td>EWSPT</td><td>1.0</td><td>In Service</td></tr><tr><td>3</td><td>EMLIST</td><td>1.0</td><td>In Service</td></tr><tr><td>4</td><td>EMITTER</td><td>1.0</td><td>In Service</td></tr><tr><td>5</td><td>EMLIST</td><td>1.0</td><td>In Service</td></tr><tr><td>5</td><td>TARGETOI</td><td>1.0</td><td>In Service</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FFIRN</th><th>FUDN</th><th>Field Format Name</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>2384</td><td>7</td><td>EMITTER SPOT NUMBER</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">9 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">1</td><td>EIS</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>EMLIST</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">2</td><td>EIS</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">2</td><td>ESM</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">2</td><td>EWSPT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">3</td><td>EMLIST</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">4</td><td>EMITTER</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">5</td><td>EMLIST</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">5</td><td>TARGETOI</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><ul><li>MC-161</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1121%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

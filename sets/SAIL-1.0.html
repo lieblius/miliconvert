@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAIL · Sailing Information</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/SAIL 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>SAIL</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">SAILING INFORMATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">SAIL</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-10</td><td class="name"><a href="#field-1">TIME OF ARRIVAL</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-35</td><td class="name"><a href="#field-2">POSITION</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">7-10</td><td class="name"><a href="#field-3">TIME OF DEPARTURE</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">SAIL<span class="slash">/</span>170930Z<span class="slash">/</span>NAME:YERES<span class="slash">/</span>190800Z<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>TIME OF ARRIVAL</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-10</span></header><p class="field-summary">PROVIDES THE TIME OF ARRIVAL IN ONE OF THE TWO FOLLOWING WAYS:</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">DAY-TIME OF ARRIVAL</span><p class="sub-desc">ENTER THE DAY-TIME OF ARRIVAL, FOR EXAMPLE: <code>"221545Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">DAY-TIME AND MONTH OF ARRIVAL</span><p class="sub-desc">ENTER THE DAY-TIME AND MONTH OF ARRIVAL, FOR EXAMPLE: <code>"221545ZJUN"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>POSITION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-35</span></header><p class="field-summary">THE GEOGRAPHICAL LOCATION.</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-2c"><span class="sub-id">2C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-2d"><span class="sub-id">2D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-2e"><span class="sub-id">2E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-2f"><span class="sub-id">2F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-2g"><span class="sub-id">2G</span><span class="sub-name">PLACE NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER <code>"NAME:"</code> FOLLOWED BY THE PLACE NAME, FOR EXAMPLE: <code>"NAME:YERES"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-170"><b>1022/170</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2h"><span class="sub-id">2H</span><span class="sub-name">TRUE BEARING AND DISTANCE FROM REF POINT <span class="code">TBR</span></span><p class="sub-desc">ENTER <code>"TBR:"</code> FOLLOWED BY THE TRUE BEARING AND DISTANCE FROM REF POINT, FOR EXAMPLE: <code>"TBR:191.1T-AAA-87.4NM"</code>. See table <a href="../ffirn/2047-1.0.html"><b>2047</b></a> which is a composite</p></div><div class="subfield" id="field-2i"><span class="sub-id">2I</span><span class="sub-name">Q-ROUTE POSITION <span class="code">QPOS</span></span><p class="sub-desc">ENTER <code>"QPOS:"</code> FOLLOWED BY THE Q-ROUTE POSITION, FOR EXAMPLE: <code>"QPOS:171Z87.4MS645"</code>. See table <a href="../ffirn/2203-1.0.html"><b>2203</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>TIME OF DEPARTURE</h3><span class="field-meta"><span class="chip chip-o">O</span> 7-10</span></header><p class="field-summary">ENTER ONE OF THE FOLLOWING:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">DAY-TIME OF DEPARTURE</span><p class="sub-desc">ENTER THE DAY-TIME OF DEPARTURE, FOR EXAMPLE: <code>"241545Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">DAY-TIME AND MONTH OF DEPARTURE</span><p class="sub-desc">ENTER THE DAY-TIME AND MONTH OF DEPARTURE, FOR EXAMPLE: <code>"241545ZJUN"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>MOVEREP</td><td class="code">N064</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>NAVSITREP</td><td class="code">N055</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>NAVSITSUM</td><td class="code">N057</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OPTASK MINING</td><td class="code">N013</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/SAIL%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1162 · Cloud Base Height</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1162 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1162</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">CLOUD BASE HEIGHT</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">THE HEIGHT OF THE BASE OF THE LOWEST CLOUD ABOVE THE MET STATION ALTITUDE OR MEAN DATUM PLANE (MDP).</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (3)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-1">1</a></td><td><a href="#fudn-1">CLOUD BASE HEIGHT</a></td><td class="code">3-3</td><td>Individual</td><td>THE HEIGHT, IN TENS OF METRES, OF THE BASE OF THE LOWEST CLOUD ABOVE THE MET STATION ALTITUDE OR MEAN DATUM PLANE (MDP). USED FOR TARGET ACQUISITION MET DATA.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">LOW CLOUD BASE HEIGHT</a></td><td class="code">1-1</td><td>Individual</td><td>DATA ITEMS TAKEN FROM ATP-27, ATP-34 SUPPLEMENT 1 AND ATP-47 ANNEX J.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-3">3</a></td><td><a href="#fudn-3">CLOUD BASE HEIGHT CALCULATED</a></td><td class="code">3-3</td><td>Alphanumeric</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-1"><summary><span class="fudn-title">Table 1162/1 - CLOUD BASE HEIGHT (3-3)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>CLOUD BASE HEIGHT (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>SKY OBSCURED BY FOG</td><td>000</td><td>None</td></tr><tr><td>VISUALLY ESTIMATED ABOVE 1600 METRES</td><td>166</td><td>None</td></tr><tr><td>SKY CLEAR</td><td>199</td><td>None</td></tr><tr><td>ESTIMATED BY SEARCHLIGHT OR LASER TO BE ABOVE 1600 METRES</td><td>466</td><td>None</td></tr><tr><td>SEARCHLIGHT OR LASER OBSERVATION UNRELIABLE</td><td>477</td><td>None</td></tr><tr><td>NO CLOUDS DETECTED BY SEARCHLIGHT OR LASER</td><td>499</td><td>None</td></tr><tr><td>BALLOON LOSS ABOVE 1600 METRES</td><td>666</td><td>None</td></tr><tr><td>BALLOON OBSERVATION UNRELIABLE</td><td>677</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1162/2 - LOW CLOUD BASE HEIGHT (1-1)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>LOW CLOUD BASE HEIGHT (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>NO LOW CLOUDS</td><td>0</td><td>None</td></tr><tr><td>500 FEET OR LESS</td><td>1</td><td>None</td></tr><tr><td>1000 FEET</td><td>2</td><td>None</td></tr><tr><td>1500 FEET</td><td>3</td><td>None</td></tr><tr><td>2000 FEET</td><td>4</td><td>None</td></tr><tr><td>2500 FEET</td><td>5</td><td>None</td></tr><tr><td>3000 FEET</td><td>6</td><td>None</td></tr><tr><td>3500 FEET</td><td>7</td><td>None</td></tr><tr><td>4000 FEET</td><td>8</td><td>None</td></tr><tr><td>NOT OBSERVED</td><td>9</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-3"><summary><span class="fudn-title">Table 1162/3 - CLOUD BASE HEIGHT CALCULATED (3-3)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th colspan="2">CLOUD BASE HEIGHT CALCULATED</th><th colspan="2">Range - Alphanumeric (3-3)</th><th>Explanation</th></tr></thead><tbody><tr><td>First Value</td><td>Second Value</td><td>Last Value</td><td>Omit</td><td rowspan="5">001-160: VISUAL ESTIMATE OF BASE OF LOWEST CLOUD, IN TENS OF METRES. 301-460: SUBTRACT 300 FROM THE CODE TO OBTAIN THE HEIGHT, IN TENS OF METRES, OF THE BASE OF THE LOWEST CLOUD OBSERVED BY SEARCHLIGHT OR LASER. 501-660: SUBTRACT 500 FROM THE CODE TO OBTAIN THE HEIGHT, IN TENS OF METRES, OF THE BASE OF THE LOWEST CLOUD IN WHICH A BALLOON WAS LOST.</td></tr><tr><td>001</td><td>002</td><td>160</td><td></td></tr><tr><td>301</td><td>302</td><td>460</td><td></td></tr><tr><td>501</td><td>502</td><td>660</td><td></td></tr><tr><td colspan="2">Regular Expression</td><td colspan="2">(([0][0][1-9]|[0][1-9][0-9]|[1][6][0]|[1][0-5][0-9]))|(([3][0][1-9]|[3][1-9][0-9]|[4][6][0]|[4][0-5][0-9]))|(([5][0][1-9]|[5][1-9][0-9]|[6][6][0]|[6][0-5][0-9]))</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>1</td><td>CBMRI</td><td>1.0</td><td>In Service</td></tr><tr><td>2</td><td>TARWI</td><td>1.0</td><td>In Service</td></tr><tr><td>3</td><td>CBMRI</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">3 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">1</td><td>CBMRI</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">2</td><td>TARWI</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">3</td><td>CBMRI</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><ul><li>ATP-1, ATP-27, ATP-34, ATP-47, ANNEX J, STANAG 4140</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1162%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

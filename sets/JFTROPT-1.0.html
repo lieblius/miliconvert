@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JFTROPT · Fighter-To-Fighter Option</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/JFTROPT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>JFTROPT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">FIGHTER-TO-FIGHTER OPTION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">JFTROPT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-1">FIGHTER-TO-FIGHTER NPG NUMBER</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-2">NETWORK PARTICIPATION GROUP OPTION NUMBER</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-3">NETWORK PARTICIPATION GROUP (NPG) SEQUENCE NUMBER</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-4">FIGHTER-TO-FIGHTER NET NUMBER</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-30</td><td class="name"><a href="#field-5">EVENT</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">JFTROPT<span class="slash">/</span>20<span class="slash">/</span>1<span class="slash">/</span>27<span class="slash">/</span>-<span class="slash">/</span>EVENT 1AC<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>FIGHTER-TO-FIGHTER NPG NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">FIGHTER-TO-FIGHTER NPG NUMBER</span><p class="sub-desc">ENTER THE NETWORK PARTICIPATION GROUP (NPG) OPTION NUMBER, FOR EXAMPLE: <code>"20"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-172"><b>1012/172</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>NETWORK PARTICIPATION GROUP OPTION NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">NETWORK PARTICIPATION GROUP OPTION NUMBER</span><p class="sub-desc">ENTER THE NETWORK PARTICIPATION GROUP SEQUENCE NUMBER, FOR EXAMPLE: <code>"1"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-152"><b>1012/152</b></a> a range [1 through 31]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>NETWORK PARTICIPATION GROUP (NPG) SEQUENCE NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">NETWORK PARTICIPATION GROUP (NPG) SEQUENCE NUMBER</span><p class="sub-desc">ENTER THE NETWORK PARTICIPATION GROUP SEQUENCE NUMBER, FOR EXAMPLE: <code>"27"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-166"><b>1012/166</b></a> a range [1 through 127]</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>FIGHTER-TO-FIGHTER NET NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">FIGHTER-TO-FIGHTER NET NUMBER</span><p class="sub-desc">ENTER THE NUMBER FOR THE FIGHTER-TO-FIGHTER NET, FOR EXAMPLE: <code>"27"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-676"><b>1012/676</b></a> a range [0 through 126]</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>EVENT</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-30</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">EVENT</span><p class="sub-desc">ENTER AN ACTION OR THING THAT OCCURS IN A PARTICULAR PLACE AT A SPECIFIED TIME, FOR EXAMPLE: <code>"EVENT 1AC"</code>. See table <a href="../ffirn/1224-1.0.html#fudn-1"><b>1224/1</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK LINK</td><td class="code">N017</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/JFTROPT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

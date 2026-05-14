@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TMDVAR · Link 16 Theatre Missile Defence</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/TMDVAR 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>TMDVAR</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">LINK 16 THEATRE MISSILE DEFENCE</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">TMDVAR</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-1">TRACK QUALITY DELTA TIME IN SECONDS</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">1-2</td><td class="name"><a href="#field-2">TRACK QUALITY LOST TRACK SUBTRACTION PARAMETER</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">TMDVAR<span class="slash">/</span>6<span class="slash">/</span>5<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>TRACK QUALITY DELTA TIME IN SECONDS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">TRACK QUALITY DELTA TIME IN SECONDS</span><p class="sub-desc">ENTER THE TIME FACTOR IN SECONDS THAT VARIES THE DEPENDENCE OF THE COMPUTED TRACK QUALITY ON THE VELOCITY ERRORS OF THE REPORTED BALLISTIC MISSILE TRACK, FOR EXAMPLE: <code>"6"</code>. See table <a href="../ffirn/1073-1.0.html#fudn-12"><b>1073/12</b></a> a range [0 through 24]</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>TRACK QUALITY LOST TRACK SUBTRACTION PARAMETER</h3><span class="field-meta"><span class="chip chip-c">C</span> 1-2</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">TRACK QUALITY LOST TRACK SUBTRACTION PARAMETER</span><p class="sub-desc">ENTER THE TRACK QUALITY VALUE USED TO DECIDE WHETHER A UNIT SHOULD TAKE OVER REPORTING RESPONSIBILITY (R2) FROM A REPORTING UNIT THAT HAS LOST THE TRACK, FOR EXAMPLE: <code>"5"</code>. See table <a href="../ffirn/1593-1.0.html#fudn-13"><b>1593/13</b></a> a range [1 through 15]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F2 R ([^]F1 !@)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>FIELD 2 IN SET ^ (TMDVAR) IS REQUIRED IF FIELD 1 IN SET ^ (TMDVAR) DOES NOT OCCUR.</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK LINK</td><td class="code">N017</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/TMDVAR%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

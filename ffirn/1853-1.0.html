@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1853 · Reportable Item Quantities</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1853 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1853</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">REPORTABLE ITEM QUANTITIES</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">THE QUANTITY OF A STOCK ITEM/REPORTABLE ITEM.</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (8)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">REQUIRED TOTAL</a></td><td class="code">1-16</td><td>Decimal</td><td>ENTER THE TOTAL QUANTITY OF AN ITEM REQUIRED TO BE HELD ON-HAND AND IN RESERVE BY A FORMATION/UNIT TO MEET THE NATO ASSIGNED TASK IN ACCORDANCE WITH FORCE STANDARDS OR ESTABLISHED MISSION REQUIREMENTS. QUANTITIES AS DECLARED BY NATIONS IN THE DPQ REPLY, WHEN APPLICABLE, OR AS DECLARED FOR NATIONAL UNITS IN PLANS/OPERATIONS. ENTER THE CONTEXT QUANTITY (0-99999999), FOR EXAMPLE &quot;150&quot;.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-3">3</a></td><td><a href="#fudn-3">REQUIRED ON HAND</a></td><td class="code">1-16</td><td>Decimal</td><td>ENTER THE QUANTITY OF AN ITEM REQUIRED TO BE HELD ON-HAND BY A FORMATION/UNIT (NOT INCLUDING ITEMS IN RESERVE) IN ACCORDANCE WITH FORCE STANDARDS/TASK REQUIREMENTS. ENTER THE CONTEXT QUANTITY (0-99999999), FOR EXAMPLE &quot;110&quot;.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-4">4</a></td><td><a href="#fudn-4">TOTAL DUE IN</a></td><td class="code">1-16</td><td>Decimal</td><td>ENTER THE QUANTITY OF ITEMS EXPECTED TO BE RECEIVED BY FORMATION/UNIT BEFORE THE NEXT REPORTING PERIOD: ENTER THE CONTEXT QUANTITY (0-99999999), FOR EXAMPLE &quot;20&quot;.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-5">5</a></td><td><a href="#fudn-5">TOTAL DUE OUT</a></td><td class="code">1-16</td><td>Decimal</td><td>ENTER THE QUANTITY OF ITEMS EXPECTED TO BE TRANSFERRED/DELIVERED OUT OF THE FORMATION/UNIT BEFORE THE NEXT REPORTING PERIOD (NOT CONSUMPTION): ENTER THE CONTEXT QUANTITY (0-99999999), FOR EXAMPLE &quot;5&quot;.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-6">6</a></td><td><a href="#fudn-6">ACTUAL ON HAND</a></td><td class="code">1-16</td><td>Decimal</td><td>ENTER THE QUANTITY OF ITEMS PHYSICALLY HELD ON HAND BY FORMATION/UNIT (FOR NATIONAL REPLIES: ON-HAND HOLDINGS PLUS RESERVES) AS FOLLOWS: ENTER THE CONTEXT QUANTITY (0-99999999), FOR EXAMPLE &quot;85&quot;.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-10">10</a></td><td><a href="#fudn-10">INITIAL INVENTORY</a></td><td class="code">1-4</td><td>Integer</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-11">11</a></td><td><a href="#fudn-11">QUANTITY EXPENDED IN LAST 24 HOURS</a></td><td class="code">1-4</td><td>Integer</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-12">12</a></td><td><a href="#fudn-12">REMAINING INVENTORY</a></td><td class="code">1-4</td><td>Integer</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1853/2 - REQUIRED TOTAL (1-16)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th colspan="2">REQUIRED TOTAL</th><th colspan="2">Range - Decimal (1-16)</th><th>Explanation</th></tr></thead><tbody><tr><td>MIN Places</td><td>MAX Places</td><td>MIN Value</td><td>MAX Value</td><td rowspan="2">THE VALUES ARE THE INTEGERS 0 THROUGH 99999999, AND DECIMAL POINT VALUES. THE DECIMAL POINT VALUES CONSIST OF ALL THE VALUES IN THE RANGE OF .0000001 THROUGH 999999.9, INCREMENTED BY: .0000001 IN THE RANGE OF .0000001 THROUGH .9999999; .000001 IN THE RANGE OF .000001 THROUGH 9.999999; .00001 IN THE RANGE OF .00001 THROUGH 99.99999; .0001 IN THE RANGE OF .0001 THROUGH 999.9999; .001 IN THE RANGE OF .001 THROUGH 9999.999; .01 IN THE RANGE OF .01 THROUGH 99999.99; .1 IN THE RANGE OF .1 THROUGH 999999.9.</td></tr><tr><td>0</td><td>7</td><td>0</td><td>99999999.0000000</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-3"><summary><span class="fudn-title">Table 1853/3 - REQUIRED ON HAND (1-16)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th colspan="2">REQUIRED ON HAND</th><th colspan="2">Range - Decimal (1-16)</th><th>Explanation</th></tr></thead><tbody><tr><td>MIN Places</td><td>MAX Places</td><td>MIN Value</td><td>MAX Value</td><td rowspan="2">THE VALUES ARE THE INTEGERS 0 THROUGH 99999999, AND DECIMAL POINT VALUES. THE DECIMAL POINT VALUES CONSIST OF ALL THE VALUES IN THE RANGE OF .0000001 THROUGH 999999.9, INCREMENTED BY: .0000001 IN THE RANGE OF .0000001 THROUGH .9999999; .000001 IN THE RANGE OF .000001 THROUGH 9.999999; .00001 IN THE RANGE OF .00001 THROUGH 99.99999; .0001 IN THE RANGE OF .0001 THROUGH 999.9999; .001 IN THE RANGE OF .001 THROUGH 9999.999; .01 IN THE RANGE OF .01 THROUGH 99999.99; .1 IN THE RANGE OF .1 THROUGH 999999.9.</td></tr><tr><td>0</td><td>7</td><td>0</td><td>99999999.0000000</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-4"><summary><span class="fudn-title">Table 1853/4 - TOTAL DUE IN (1-16)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th colspan="2">TOTAL DUE IN</th><th colspan="2">Range - Decimal (1-16)</th><th>Explanation</th></tr></thead><tbody><tr><td>MIN Places</td><td>MAX Places</td><td>MIN Value</td><td>MAX Value</td><td rowspan="2">THE VALUES ARE THE INTEGERS 0 THROUGH 99999999, AND DECIMAL POINT VALUES. THE DECIMAL POINT VALUES CONSIST OF ALL THE VALUES IN THE RANGE OF .0000001 THROUGH 999999.9, INCREMENTED BY: .0000001 IN THE RANGE OF .0000001 THROUGH .9999999; .000001 IN THE RANGE OF .0000001 THROUGH 9.999999; .00001 IN THE RANGE OF .0000001 THROUGH 99.99999; .0001 IN THE RANGE OF .0000001 THROUGH 999.9999; .001 IN THE RANGE OF .0000001 THROUGH 9999.999; .01 IN THE RANGE OF .0000001 THROUGH 99999.99; .1 IN THE RANGE OF .0000001 THROUGH 999999.9.</td></tr><tr><td>0</td><td>7</td><td>0</td><td>99999999.0000000</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-5"><summary><span class="fudn-title">Table 1853/5 - TOTAL DUE OUT (1-16)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th colspan="2">TOTAL DUE OUT</th><th colspan="2">Range - Decimal (1-16)</th><th>Explanation</th></tr></thead><tbody><tr><td>MIN Places</td><td>MAX Places</td><td>MIN Value</td><td>MAX Value</td><td rowspan="2">THE VALUES ARE THE INTEGERS 0 THROUGH 99999999, AND DECIMAL POINT VALUES. THE DECIMAL POINT VALUES CONSIST OF ALL THE VALUES IN THE RANGE OF .0000001 THROUGH 999999.9, INCREMENTED BY: .0000001 IN THE RANGE OF .0000001 THROUGH .9999999; .000001 IN THE RANGE OF .000001 THROUGH 9.999999; .00001 IN THE RANGE OF .00001 THROUGH 99.99999; .0001 IN THE RANGE OF .0001 THROUGH 999.9999; .001 IN THE RANGE OF .001 THROUGH 9999.999; .01 IN THE RANGE OF .01 THROUGH 99999.99; .1 IN THE RANGE OF .1 THROUGH 999999.9.</td></tr><tr><td>0</td><td>7</td><td>0</td><td>99999999.0000000</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-6"><summary><span class="fudn-title">Table 1853/6 - ACTUAL ON HAND (1-16)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th colspan="2">ACTUAL ON HAND</th><th colspan="2">Range - Decimal (1-16)</th><th>Explanation</th></tr></thead><tbody><tr><td>MIN Places</td><td>MAX Places</td><td>MIN Value</td><td>MAX Value</td><td rowspan="2">THE VALUES ARE THE INTEGERS 0 THROUGH 99999999, AND DECIMAL POINT VALUES. THE DECIMAL POINT VALUES CONSIST OF ALL THE VALUES IN THE RANGE OF .0000001 THROUGH 999999.9, INCREMENTED BY: .0000001 IN THE RANGE OF .0000001 THROUGH .9999999; .000001 IN THE RANGE OF .0000001 THROUGH 9.999999; .00001 IN THE RANGE OF .0000001 THROUGH 99.99999; .0001 IN THE RANGE OF .0000001 THROUGH 999.9999; .001 IN THE RANGE OF .0000001 THROUGH 9999.999; .01 IN THE RANGE OF .0000001 THROUGH 99999.99; .1 IN THE RANGE OF .0000001 THROUGH 999999.9.</td></tr><tr><td>0</td><td>7</td><td>0</td><td>99999999.0000000</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-10"><summary><span class="fudn-title">Table 1853/10 - INITIAL INVENTORY (1-4)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>INITIAL INVENTORY</th><th colspan="2">Range - Integer (1-4)</th><th>Explanation</th></tr></thead><tbody><tr><td></td><td>MIN Value</td><td>MAX Value</td><td rowspan="2">None</td></tr><tr><td></td><td>0</td><td>9999</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-11"><summary><span class="fudn-title">Table 1853/11 - QUANTITY EXPENDED IN LAST 24 HOURS (1-4)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>QUANTITY EXPENDED IN LAST 24 HOURS</th><th colspan="2">Range - Integer (1-4)</th><th>Explanation</th></tr></thead><tbody><tr><td></td><td>MIN Value</td><td>MAX Value</td><td rowspan="2">None</td></tr><tr><td></td><td>0</td><td>9999</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-12"><summary><span class="fudn-title">Table 1853/12 - REMAINING INVENTORY (1-4)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>REMAINING INVENTORY</th><th colspan="2">Range - Integer (1-4)</th><th>Explanation</th></tr></thead><tbody><tr><td></td><td>MIN Value</td><td>MAX Value</td><td rowspan="2">None</td></tr><tr><td></td><td>0</td><td>9999</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>2</td><td>RPTITEM</td><td>1.0</td><td>In Service</td></tr><tr><td>3</td><td>RPTITEM</td><td>1.0</td><td>In Service</td></tr><tr><td>4</td><td>RPTITEM</td><td>1.0</td><td>In Service</td></tr><tr><td>5</td><td>RPTITEM</td><td>1.0</td><td>In Service</td></tr><tr><td>6</td><td>RPTITEM</td><td>1.0</td><td>In Service</td></tr><tr><td>10</td><td>AMMOSTAT</td><td>1.0</td><td>In Service</td></tr><tr><td>10</td><td>SONOSTAT</td><td>1.0</td><td>In Service</td></tr><tr><td>11</td><td>AMMOSTAT</td><td>1.0</td><td>In Service</td></tr><tr><td>11</td><td>SONOSTAT</td><td>1.0</td><td>In Service</td></tr><tr><td>12</td><td>AMMOSTAT</td><td>1.0</td><td>In Service</td></tr><tr><td>12</td><td>SONOSTAT</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">11 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">2</td><td>RPTITEM</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">3</td><td>RPTITEM</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">4</td><td>RPTITEM</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">5</td><td>RPTITEM</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">6</td><td>RPTITEM</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">10</td><td>AMMOSTAT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">10</td><td>SONOSTAT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">11</td><td>AMMOSTAT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">11</td><td>SONOSTAT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">12</td><td>AMMOSTAT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">12</td><td>SONOSTAT</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><span class="muted">None</span></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1853%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

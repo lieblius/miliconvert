@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COLMARK · Colour And Markings</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/COLMARK 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>COLMARK</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">COLOUR AND MARKINGS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">COLMARK</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-4</td><td class="name"><a href="#field-1">PORTION OF ORDNANCE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-68</td><td class="name"><a href="#field-2">ORDNANCE MARKINGS</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-3">COLOUR</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">COLMARK<span class="slash">/</span>NOSE<span class="slash">/</span>LITERAL ENTRY FOR MARKINGS<span class="slash">/</span>BLACK<span class="slash">/</span>BODY</span>
+<span class="row"><span class="slash">/</span>LITERAL ENTRY FOR MARKINGS<span class="slash">/</span>SILVER<span class="slash">/</span>TAVA<span class="slash">/</span>LITERAL ENTRY FOR MARKINGS</span>
+<span class="row"><span class="slash">/</span>SILVER<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>PORTION OF ORDNANCE</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-4</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">PORTION OF ORDNANCE</span><p class="sub-desc">ENTER THE SPECIFIC PART OF THE ORDNANCE WHERE MARKING IS LOCATED, FOR EXAMPLE: <code>"NOSE"</code>. See table <a href="../ffirn/1203-1.0.html#fudn-3"><b>1203/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>ORDNANCE MARKINGS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-68</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">ORDNANCE MARKINGS</span><p class="sub-desc">MAKE A LITERAL ENTRY DESCRIBING THE MARKINGS THAT ARE TO BE FOUND ON THE ORDNANCE. See table <a href="../ffirn/1645-1.0.html#fudn-3"><b>1645/3</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>COLOUR</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">COLOUR</span><p class="sub-desc">ENTER THE DOMINENT COLOUR OF THE SPECIFIC PART OF THE ORDNANCE. See table <a href="../ffirn/1138-1.0.html#fudn-1"><b>1138/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]FG,Z @= 3 [^]FG,1F1 A /NOSE/ [^]FG,2F1 A /BODY/ [^]FG,3F1 A /TAVA/</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>-</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>IDENTIFIES COLOUR OF AND MARKINGS ON NOSE, BODY, TAIL AND VANES OF THE ORDNANCE.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>COMTECHREP - TYPE B</td><td class="code">J087</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/COLMARK%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

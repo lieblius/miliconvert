@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RELPO · Relative To Own Position</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/RELPO 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>RELPO</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">RELATIVE TO OWN POSITION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">RELPO</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-4</td><td class="name"><a href="#field-1">BEARING, DEGREES TRUE, MAGNETIC, GRID, OR RELATIVE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-8</td><td class="name"><a href="#field-2">DISTANCE, YD, KYD, M, KM, OR NM</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-3">UNIT</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">10-10</td><td class="name"><a href="#field-4">DAY-TIME AND MONTH</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-22</td><td class="name"><a href="#field-5">STATION</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-4</td><td class="name"><a href="#field-6">COURSE, DEGREES TRUE OR MAGNETIC</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-7</td><td class="name"><a href="#field-7">SPEED, KNOTS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">RELPO<span class="slash">/</span>270T<span class="slash">/</span>60NM<span class="slash">/</span>FORRESTAL<span class="slash">/</span>201050ZJUN<span class="slash">/</span>4520.3500N-02126.1500E<span class="slash">/</span>035T</span>
+<span class="row"><span class="slash">/</span>16KTS<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>BEARING, DEGREES TRUE, MAGNETIC, GRID, OR RELATIVE</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-4</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">BEARING, DEGREES TRUE, MAGNETIC, GRID, OR RELATIVE</span><p class="sub-desc">ENTER THE ANGULAR DISPLACEMENT FROM TRUE, RELATIVE, MAGNETIC OR GRID NORTH OF A LINE EXTENDING FROM ONE POINT TO ANOTHER AND QUALIFIED AS SUCH, FOR EXAMPLE: <code>"270T"</code>. See table <a href="../ffirn/2254-1.0.html"><b>2254</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>DISTANCE, YD, KYD, M, KM, OR NM</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-8</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DISTANCE, YD, KYD, M, KM, OR NM</span><p class="sub-desc">ENTER THE LINEAR DISTANCE EXPRESSED AS ONE TO FIVE NUMBERS, DECIMAL PERMITTED, PLUS UNIT OF MEASUREMENT, FOR EXAMPLE: <code>"44KYD"</code>. See table <a href="../ffirn/2268-1.0.html"><b>2268</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>UNIT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">UNIT</span><p class="sub-desc">ENTER, AS A LITERAL, THE NAME, DESIGNATOR OR IDENTIFICATION OF A UNIT, FOR EXAMPLE: FORRESTAL". See table <a href="../ffirn/1022-1.0.html#fudn-57"><b>1022/57</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>DAY-TIME AND MONTH</h3><span class="field-meta"><span class="chip chip-m">M</span> 10-10</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">DAY-TIME AND MONTH</span><p class="sub-desc">ENTER THE DATE-TIME MONTH, FOR EXAMPLE: <code>"201050ZMAR"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>STATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-22</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OF THE STATION.</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-5b"><span class="sub-id">5B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-5c"><span class="sub-id">5C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-5d"><span class="sub-id">5D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-5e"><span class="sub-id">5E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-5f"><span class="sub-id">5F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>COURSE, DEGREES TRUE OR MAGNETIC</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-4</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">COURSE, DEGREES TRUE OR MAGNETIC</span><p class="sub-desc">ENTER THE DIRECTION OF TRAVEL OF THE UNIT IDENTIFIED IN FIELD 3 IN DEGREES TRUE OR MAGNETIC, FOR EXAMPLE: <code>"035T"</code>. See table <a href="../ffirn/2259-1.0.html"><b>2259</b></a> which is a composite</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>SPEED, KNOTS</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-7</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">SPEED, KNOTS</span><p class="sub-desc">ENTER THE SPEED OF THE UNIT IDENTIFIED IN FIELD 3 IN KNOTS, DECIMAL PERMITTED, FOR EXAMPLE: <code>"16KTS"</code>. See table <a href="../ffirn/2265-1.0.html"><b>2265</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>LOCATOR</td><td class="code">N025</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/RELPO%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

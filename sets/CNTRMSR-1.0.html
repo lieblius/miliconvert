@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNTRMSR · Countermeasures Information</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/CNTRMSR 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>CNTRMSR</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">COUNTERMEASURES INFORMATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">CNTRMSR</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-9</td><td class="name"><a href="#field-1">FRIENDLY COUNTERMEASURES EMPLOYED</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-2">COUNTERMEASURES EMPLOYED, CHAFF</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-3">COUNTERMEASURES EMPLOYED, ELECTRONIC ATTACK</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-4">COUNTERMEASURES EMPLOYED, FLARES</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">1-25</td><td class="name"><a href="#field-5">FLARE PROGRAM EMPLOYED</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-6">COUNTERMEASURES EMPLOYED, SELF PROTECTION JAMMING</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-25</td><td class="name"><a href="#field-7">COUNTERMEASURES EMPLOYED, OTHER</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-38</td><td class="name"><a href="#field-8">DESCRIPTION OF FRIENDLY COUNTERTACTICS</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-9">COUNTERMEASURES EFFECTIVE</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-10">BATTLE DAMAGE RECEIVED INDICATOR</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">CNTRMSR<span class="slash">/</span>BEAM<span class="slash">/</span>CHAFF:YES<span class="slash">/</span>EA:YES<span class="slash">/</span>FLARE:YES</span>
+<span class="row"><span class="slash">/</span>FP:POPUP AG SEQ. CHAFF-FLARE<span class="slash">/</span>SPJ:YES<span class="slash">/</span>OTH:RANGE GATE PULL-OFF</span>
+<span class="row"><span class="slash">/</span>CNTRTAC:HIGH G OUT OF PLANE MANOEUVRE<span class="slash">/</span>EFF:NO<span class="slash">/</span>DAMAGE:YES<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>FRIENDLY COUNTERMEASURES EMPLOYED</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-9</span></header><p class="field-summary">PROVIDES THE TYPE OF COUNTERMEASURES USED BY THE MISSION AIRCRAFT DURING ENEMY ENGAGEMENT.</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">FRIENDLY COUNTERMEASURES EMPLOYED</span><p class="sub-desc">ENTER THE TYPE OF COUNTERMEASURES USED BY THE MISSION AIRCRAFT DURING ENEMY ENGAGEMENT, FOR EXAMPLE <code>"BEAM"</code>. See table <a href="../ffirn/1643-1.0.html#fudn-7"><b>1643/7</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>COUNTERMEASURES EMPLOYED, CHAFF</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><p class="field-summary">PROVIDES AN INDICATOR OF AN AFFIRMATIVE OR A NEGATIVE CONDITION FOR CHAFF EMPLOYED.</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">COUNTERMEASURES EMPLOYED, CHAFF <span class="code">CHAFF</span></span><p class="sub-desc">ENTER <code>"CHAFF:"</code> FOLLOWED BY AN INDICATOR OF AN AFFIRMATIVE OR A NEGATIVE CONDITION FOR CHAFF EMPLOYED, FOR EXAMPLE <code>"CHAFF:YES"</code>. See table <a href="../ffirn/1027-1.0.html#fudn-116"><b>1027/116</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>COUNTERMEASURES EMPLOYED, ELECTRONIC ATTACK</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><p class="field-summary">PROVIDES AN INDICATOR OF AN AFFIRMATIVE OR A NEGATIVE CONDITION FOR ELECTRONIC ATTACK EMPLOYED.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">COUNTERMEASURES EMPLOYED, ELECTRONIC ATTACK <span class="code">EA</span></span><p class="sub-desc">ENTER <code>"EA:"</code> FOLLOWED BY AN INDICATOR OF AN AFFIRMATIVE OR A NEGATIVE CONDITION FOR ELECTRONIC ATTACK EMPLOYED, FOR EXAMPLE: <code>"EA:YES"</code>. See table <a href="../ffirn/1027-1.0.html#fudn-117"><b>1027/117</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>COUNTERMEASURES EMPLOYED, FLARES</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><p class="field-summary">PROVIDES AN INDICATOR OF AN AFFIRMATIVE OR A NEGATIVE CONDITION FOR FLARES EMPLOYED.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">COUNTERMEASURES EMPLOYED, FLARES <span class="code">FLARE</span></span><p class="sub-desc">ENTER <code>"FLARE:"</code>, FOLLOWED BY AN INDICATOR OF AN AFFIRMATIVE OR A NEGATIVE CONDITION FOR FLARES EMPLOYED, FOR EXAMPLE <code>"FLARE:YES"</code>. See table <a href="../ffirn/1027-1.0.html#fudn-118"><b>1027/118</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>FLARE PROGRAM EMPLOYED</h3><span class="field-meta"><span class="chip chip-c">C</span> 1-25</span></header><p class="field-summary">PROVIDES THE TYPE OF FLARE PROGRAM SETTING USED DURING ENEMY ENGAGEMENT. CAN ONLY BE USED IF FLARES WERE EMPLOYED.</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">FLARE PROGRAM EMPLOYED <span class="code">FP</span></span><p class="sub-desc">ENTER <code>"FP:"</code>, FOLLOWED BY THE TYPE OF FLARE PROGRAM SETTING USED DURING ENEMY ENGAGEMENT, FOR EXAMPLE <code>"FP:POPUP AG SEQ. CHAFF-FLARE"</code>. See table <a href="../ffirn/1643-1.0.html#fudn-8"><b>1643/8</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>COUNTERMEASURES EMPLOYED, SELF PROTECTION JAMMING</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><p class="field-summary">PROVIDES AN INDICATOR OF AN AFFIRMATIVE OR A NEGATIVE CONDITION FOR SELF PROTECTION JAMMING EMPLOYED.</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">COUNTERMEASURES EMPLOYED, SELF PROTECTION JAMMING <span class="code">SPJ</span></span><p class="sub-desc">ENTER <code>"SPJ:"</code> FOLLOWED BY AN INDICATOR OF AN AFFIRMATIVE OR A NEGATIVE CONDITION FOR SELF PROTECTION JAMMING EMPLOYED, FOR EXAMPLE <code>"SPJ:YES"</code>. See table <a href="../ffirn/1027-1.0.html#fudn-119"><b>1027/119</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>COUNTERMEASURES EMPLOYED, OTHER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-25</span></header><p class="field-summary">PROVIDES THE TYPE OF OTHER COUNTERMEASURES USED DURING ENEMY ENGAGEMENT.</p><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">COUNTERMEASURES EMPLOYED, OTHER <span class="code">OTH</span></span><p class="sub-desc">ENTER <code>"OTH:"</code>, FOLLOWED BY THE TYPE OF OTHER COUNTERMEASURES USED DURING ENEMY ENGAGEMENT, FOR EXAMPLE: <code>"OTH:RANGE GATE PULL-OFF"</code>. See table <a href="../ffirn/1643-1.0.html#fudn-9"><b>1643/9</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>DESCRIPTION OF FRIENDLY COUNTERTACTICS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-38</span></header><p class="field-summary">IF USED, PROVIDES A DESCRIPTION OF THE COUNTERTACTICS OR COUNTERMEASURES USED DURING ENGAGEMENT.</p><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">DESCRIPTION OF FRIENDLY COUNTERTACTICS <span class="code">CNTRTAC</span></span><p class="sub-desc">ENTER <code>"CNTRTAC:"</code>, FOLLWED BY A DESCRIPTION OF THE COUNTERTACTICS USED DURING ENGAGEMENT, FOR EXAMPLE "CNTRTAC:HIGH G OUT OF PLANE MANOEUVRE". See table <a href="../ffirn/1363-1.0.html#fudn-29"><b>1363/29</b></a> which is an instructive entry</p></div><div class="subfield" id="field-8b"><span class="sub-id">8B</span><span class="sub-name">DESCRIPTION OF COUNTERMEASURES TAKEN <span class="code">CNTRMES</span></span><p class="sub-desc">ENTER <code>"CNTRMES:"</code>, FOLLOWED BY A DESCRIPTION OF THE COUNTERMEASURES USED DURING THE ENGAGEMENT, FOR EXAMPLE <code>"CNTRMES:IR DFCM"</code>. See table <a href="../ffirn/1363-1.0.html#fudn-30"><b>1363/30</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>COUNTERMEASURES EFFECTIVE</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><p class="field-summary">PROVIDES AN INDICATOR OF AN AFFIRMATIVE OR A NEGATIVE CONDITION WHETHER COUNTERMEASURES TAKEN WERE EFFECTIVE.</p><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">COUNTERMEASURES EFFECTIVE</span><p class="sub-desc">ENTER AN INDICATOR OF AN AFFIRMATIVE OR A NEGATIVE CONDITION WHETHER COUNTERMEASURES TAKEN WERE EFFECTIVE, FOR EXAMPLE <code>"NO"</code>. See table <a href="../ffirn/1027-1.0.html#fudn-120"><b>1027/120</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>BATTLE DAMAGE RECEIVED INDICATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><p class="field-summary">PROVIDES AN INDICATOR AS TO WHETHER FRIENDLY AIRCRAFT RECEIVED BATTLE DAMAGE DURING ENEMY ENGAGEMENT.</p><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">BATTLE DAMAGE RECEIVED INDICATOR <span class="code">DAMAGE</span></span><p class="sub-desc">ENTER <code>"DAMAGE:"</code>, FOLLOWED BY AN INDICATOR AS TO WHETHER FRIENDLY AIRCRAFT RECEIVED BATTLE DAMAGE DURING ENEMY ENGAGEMENT, FOR EXAMPLE <code>"DAMAGE:YES"</code>. See table <a href="../ffirn/1027-1.0.html#fudn-53"><b>1027/53</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F5 RP ([^]F4 EQ /YES/)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>-</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>MISREP</td><td class="code">F031</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/CNTRMSR%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

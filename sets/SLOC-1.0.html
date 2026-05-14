@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SLOC · Rectangular Search Area</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/SLOC 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>SLOC</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">RECTANGULAR SEARCH AREA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">SLOC</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">16-16</td><td class="name"><a href="#field-1">FIRST POINT</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">16-16</td><td class="name"><a href="#field-2">SECOND POINT</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-4</td><td class="name"><a href="#field-3">SEARCH ZONE WIDTH IN METRES, 10-9999</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">SLOC<span class="slash">/</span>32N1234562345678<span class="slash">/</span>32N2345673456789<span class="slash">/</span>300<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>FIRST POINT</h3><span class="field-meta"><span class="chip chip-m">M</span> 16-16</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM)</span><p class="sub-desc">SPECIFIES THE UTM COORDINATE OF THE FIRST POINT OF THE RECTANGLES AXIS, FOR EXAMPLE: <code>"32N2439753974562"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>SECOND POINT</h3><span class="field-meta"><span class="chip chip-m">M</span> 16-16</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM)</span><p class="sub-desc">SPECIFIES THE UTM COORDINATE OF THE SECOND POINT OF THE RECTANGLES AXIS, FOR EXAMPLE: <code>"32N2345673456789"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>SEARCH ZONE WIDTH IN METRES, 10-9999</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-4</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">SEARCH ZONE WIDTH IN METRES, 10-9999</span><p class="sub-desc">TWO (2) TO FOUR (4) DIGITS (10-9999) USED TO SPECIFY THE SEARCH ZONE WIDTH, CENTRED ON THE THRUST LINE CREATED BY FIELDS 1 AND 2 ABOVE, FOR EXAMPLE: <code>"300"</code>. See table <a href="../ffirn/1658-1.0.html#fudn-13"><b>1658/13</b></a> a range [10 through 9999]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>ATI.TIR</td><td class="code">A059</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/SLOC%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

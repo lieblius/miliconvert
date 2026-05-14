@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUBMHN · Submarine Moving Haven</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/SUBMHN 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>SUBMHN</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">SUBMARINE MOVING HAVEN</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">SUBMHN</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-14</td><td class="name"><a href="#field-1">HAVEN IDENTIFIER</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-13</td><td class="name"><a href="#field-2">SIZE OF SUBMARINE HAVEN</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">5-8</td><td class="name"><a href="#field-3">SPEED OF ADVANCE</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-7</td><td class="name"><a href="#field-4">TYPE OF TRACK</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">SUBMHN<span class="slash">/</span>ALFA<span class="slash">/</span>20X30X5NM0<span class="slash">/</span>6KTS6<span class="slash">/</span>DR<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>HAVEN IDENTIFIER</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-14</span></header><p class="field-summary">IDENTIFY THE SUBMARINE HAVEN PHONETIC IDENTIFIERS (ALTERNATIVES A-C) OR AS DUAL TRACK IDENTIFIERS (ALT D AND E).</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">PHONETIC ALPHABETIC OR NUMERIC IDENTIFIER</span><p class="sub-desc">THE AREA DESIGNATOR GIVEN AS A PHONETIC LETTER OR A NUMBER, FOR EXAMPLE: <code>"ALFA"</code> OR <code>"THREE"</code>. See table <a href="../ffirn/1128-1.0.html#fudn-7"><b>1128/7</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">PHONETIC ALPHABETIC-NUMERIC IDENTIFIER</span><p class="sub-desc">THE AREA DESIGNATOR GIVEN AS A PHONETIC ALPHABETIC-NUMERIC COMBINATION, FOR EXAMPLE: <code>"ALFA ONE"</code>. See table <a href="../ffirn/2406-1.0.html"><b>2406</b></a> which is a composite</p></div><div class="subfield" id="field-1c"><span class="sub-id">1C</span><span class="sub-name">PHONETIC IDENTIFIER</span><p class="sub-desc">THE AREA DESIGNATOR GIVEN AS A PHONETIC NUMERIC-ALPHABETIC COMBINATION, FOR EXAMPLE: <code>"ONE ALFA"</code>. See table <a href="../ffirn/2407-1.0.html"><b>2407</b></a> which is a composite</p></div><div class="subfield" id="field-1d"><span class="sub-id">1D</span><span class="sub-name">DUAL SUBMARINE TRACK IDENTIFIERS</span><p class="sub-desc">THAT PART OF THE SUBMARINE TRACK FOR WHICH THE MOVING HAVEN IS APPLICABLE, POINT TO POINT ROUTING IS TO BE USED FOR THIS ALTERNATIVE. THE START AND END POINTS OF THE TRACK ON WHICH THE HAVEN IS CONSTRUCTED ARE TO BE LISTED AND SEPARATED BY A HYPHEN, FOR EXAMPLE: <code>"OC-OD"</code>. See table <a href="../ffirn/2198-1.0.html"><b>2198</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>SIZE OF SUBMARINE HAVEN</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-13</span></header><p class="field-summary">SPECIFY THE SIZE OF THE MOVING SUBMARINE HAVEN AS FOLLOWS:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">RECTANGULAR MOVING HAVEN DIMENSIONS, NM, VERIFIED</span><p class="sub-desc">LENGTH AND WIDTH OF A RECTANGLE IN RELATION TO THE SUBMARINE'S POSITION AND INTENDED MOVEMENT (PIM) VERIFIED: THE FIRST NUMBER OF THE MOVING HAVEN IS LENGTH AHEAD OF THE SUBMARINES POSITION, THE SECOND NUMBER IS THE LENGTH ASTERN OF THE POSITION, AND THE THIRD NUMBER IS THE WIDTH EITHER SIDE OF THE SUBMARINE TRACK; NUMBERS ARE SEPARATED BY A LETTER <code>"X"</code> AND THE LAST NUMBER FOLLOWED BY <code>"NM"</code>, FOR EXAMPLE: <code>"20X30X5NM0"</code>. See table <a href="../ffirn/2199-1.0.html"><b>2199</b></a> which is a composite</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">NON-DISCRETE INDICATOR, AS REQUIRED</span><p class="sub-desc">ENTER THE WORDS <code>"AS REQD"</code>, WHEN THE MOVEMENT IS SPECIFIED ELSEWHERE (E.G OPORD WPP OR NOI), IN WHICH CASE THE SET SHOULD BE FOLLOWED BY AN AMPN SET SPECIFYING THE REFERENCE DOCUMENT OR MESSAGE. <code>"AS REQD"</code> MAY ALSO BE USED FOR RELATIVELY SHORT TRANSITS IN CONFINED COASTAL WATERS, FOR EXAMPLE: <code>"AS REQD"</code>. See table <a href="../ffirn/1084-1.0.html#fudn-2"><b>1084/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>SPEED OF ADVANCE</h3><span class="field-meta"><span class="chip chip-m">M</span> 5-8</span></header><p class="field-summary">ENTER THE SPEED OF ADVANCE IN THE FOLLOWING WAY:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">SPEED OF ADVANCE (SOA), KNOTS, VERIFIED</span><p class="sub-desc">SPECIFY THE SPEED OF ADVANCE (SOA) FOR THIS PART OF THE MOVEMENT IN KNOTS VERIFIED, FOR EXAMPLE: <code>"6KTS6"</code>. See table <a href="../ffirn/2332-1.0.html"><b>2332</b></a> which is a composite</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">NON-DISCRETE INDICATOR, AS REQUIRED</span><p class="sub-desc">ENTER THE WORDS <code>"AS REQD"</code> AS USED IN FIELD 2, FOR EXAMPLE: <code>"AS REQD"</code>. See table <a href="../ffirn/1084-1.0.html#fudn-2"><b>1084/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>TYPE OF TRACK</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-7</span></header><p class="field-summary">SPECIFY THE TYPE OF TRACK TO BE FOLLOWED DURING THIS PART OF THE MOVEMENT. ENTER ONE OF THE FOLLOWING DESCRIPTIONS:</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">SUBMARINE TRACK TYPE</span><p class="sub-desc">ENTER THE SUBMARINE TRACK TYPE, FOR EXAMPLE: <code>"DR"</code>. See table <a href="../ffirn/1372-1.0.html#fudn-2"><b>1372/2</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">NON-DISCRETE INDICATOR, AS REQUIRED</span><p class="sub-desc">ENTER THE WORDS <code>"AS REQD"</code> MAY BE USED AS IN FIELDS 2 AND 3, FOR EXAMPLE: <code>"AS REQD"</code>. See table <a href="../ffirn/1084-1.0.html#fudn-2"><b>1084/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>1. THE TIME IN THE PRECEDING SUBTRK OR SUBTRKST SET INDICATES WHEN THE HAVEN IS EFFECTIVE.2. A SUBMHN SET CAN BE PRECEDED BY MORE THAN ONE SUBTRK SET, IN WHICH CASE THE SECOND AND SUBSEQUENT POSITIONS ARE IMMEDIATE (VIA) POSITIONS ALONG THE TRACK OF THE HAVEN, WHERE THE SIZE, SPEED OF ADVANCE AND MODE OF OPERATION DO NOT CHANGE.3. DO NOT USE MORE THAN ONE SUBMHN SET WITHIN THE SUBTRKST SEGMENT.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>SUBNOTE</td><td class="code">N006</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUBNOTE CHANGE</td><td class="code">N061</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUBNOTE CHANGE REQ</td><td class="code">N062</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUBNOTE REQ</td><td class="code">N060</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/SUBMHN%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

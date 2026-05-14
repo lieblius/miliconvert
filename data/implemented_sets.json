@@ -1,0 +1,68 @@
+{
+  "by_message": {
+    "ACO": [
+      "1TRACK",
+      "ACMID",
+      "ACMSTAT",
+      "ACOID",
+      "AMPN",
+      "AORBIT",
+      "APERIOD",
+      "APOINT",
+      "CIRCLE",
+      "CONTAUTH",
+      "CORRIDOR",
+      "DECL",
+      "EFFLEVEL",
+      "EXER",
+      "GENTEXT",
+      "GEODATUM",
+      "GEOLINE",
+      "MSGID",
+      "NARR",
+      "PERIOD",
+      "POLYGON"
+    ],
+    "ATO": [
+      "5REFUEL",
+      "7CONTROL",
+      "9PKGDAT",
+      "AIRDROP",
+      "AIRMOVE",
+      "AKNLDG",
+      "AMSNDAT",
+      "AMSNLOC",
+      "ARINFO",
+      "ASACSDAT",
+      "ASUPTBY",
+      "ASUPTFOR",
+      "CONTROLA",
+      "ESCDATA",
+      "EXER",
+      "GTGTLOC",
+      "LANDSTS",
+      "MSGID",
+      "MSNACFT",
+      "MTGTLOC",
+      "NAVFLTOP",
+      "PKGCMD",
+      "REF",
+      "REFTSK",
+      "REQNO",
+      "ROUTE",
+      "SVCTASK",
+      "TASKUNIT",
+      "TIMEFRAM",
+      "TSKCNTRY"
+    ],
+    "USMTF": [
+      "AMPN"
+    ]
+  },
+  "tabular": [
+    "1TRACK",
+    "5REFUEL",
+    "7CONTROL",
+    "9PKGDAT"
+  ]
+}

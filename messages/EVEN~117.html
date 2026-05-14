@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EVENTINTREC · Event Intelligence Record</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/EVEN~117.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>EVENTINTREC</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">J107</span></div>
+    </div>
+    <p class="subtitle">EVENT INTELLIGENCE RECORD</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE EVENTINTREC IS USED TO CREATE OR UPDATE AN EVENT RECORD BASED ON THE DATA STRUCTURES CONTAINED IN AINTP-3. THIS ENABLES THE EXCHANGE OF INDIVIDUAL DATA RECORDS BETWEEN NATIONS AND FORMATIONS MAINTAINING DATA AND DATA BASES TO THE STANDARDS CONTAINED IN AINTP-3.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">11 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/EVENTID-1.0.html">EVENTID</a></td><td>6</td><td>EVENT IDENTIFICATION</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ADMINDAT-1.0.html">ADMINDAT</a></td><td>7</td><td>ADMINISTRATION DATA</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/EVTIMEZ-1.0.html">EVTIMEZ</a></td><td>8</td><td>EVENT TIME FRAME</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/ADMINDAT-1.0.html">ADMINDAT</a></td><td>9</td><td>ADMINISTRATION DATA</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/EVTCLASS-1.0.html">EVTCLASS</a></td><td>16</td><td>EVENT CLASSIFICATION</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/ADMINDAT-1.0.html">ADMINDAT</a></td><td>17</td><td>ADMINISTRATION DATA</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">ALTERNATE EVENT INFORMATION SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/EVTALTID-1.0.html">EVTALTID</a></td><td>10</td><td>EVENT ALTERNATE IDENTIFICATION</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ADMINDAT-1.0.html">ADMINDAT</a></td><td>11</td><td>ADMINISTRATION DATA</td></tr></tbody></table></div></details><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[2.1]</span><span class="seg-name">EVENT GEOGRAPHICAL INFORMATION SEGMENT</span><span class="seg-modality">CONDITIONAL</span><span class="seg-card">MAY NOT be repeated</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>2.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/HEADING-1.0.html">HEADING</a></td><td>12</td><td>EVENT LOCATION</td></tr><tr><td>2.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GEOLOCDT-1.0.html">GEOLOCDT</a></td><td>13</td><td>GEOGRAPHIC LOCATION DATA</td></tr><tr><td>2.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/EVLOCADD-1.0.html">EVLOCADD</a></td><td>14</td><td>EVENT LOCATION ADDITIONAL INFORMATION</td></tr><tr><td>2.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ADMINDAT-1.0.html">ADMINDAT</a></td><td>15</td><td>ADMINISTRATION DATA</td></tr></tbody></table></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>J107</dd>
+      <dt>Related documents</dt><dd><ul><li>AINTP-3 (A)</li><li>STANAG 1059</li><li>STANAG 2077</li><li>STANAG 2433</li><li>STANAG 2441</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (JSB) JOINT INTELLIGENCE WORKING GROUP (JINTWG)</dd>
+      <dt>Notes</dt><dd>THE MESSAGE CREATES A NEW RECORD OR PROVIDES AN UPDATE TO AN EXISTING ONE DEPENDING ON THE ENTRY IN FIELD 7 OF SET 3 (MSGID), WHICH MUST EITHER READ &quot;NEW&quot; OR &quot;UPD&quot; FOR THIS MESSAGE. SINCE THE FIELD IS OPERATIONALLY DETERMINED, IT IS POSSIBLE TO LEAVE THE FIELD BLANK OR ENTER A &quot;-&quot; FOR NO DATA. IT HAS TO BE UNDERSTOOD THAT, IN THIS CASE, THE MESSAGE WILL BE ASSUMED TO BE A NEW ONE, REQUIRING THE USE SPECIFIC SETS, THROUGH STRUCTURED LANGUAGE STATEMENTS.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/EVEN~117.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

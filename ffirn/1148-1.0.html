@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1148 · Radiation Status Indicator</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1148 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1148</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">RADIATION STATUS INDICATOR</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">RADIATION STATUS INDICATOR.</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (3)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">RADIATION EXPOSURE STATUS</a></td><td class="code">1-1</td><td>Individual</td><td>THE RADIATION EXPOSURE STATE (RES) OF A FRIENDLY UNIT BASED ON ITS PREVIOUS EXPOSURE HISTORY.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-3">3</a></td><td><a href="#fudn-3">RADIATION STATUS INDICATOR, LETTER</a></td><td class="code">1-1</td><td>Individual</td><td>AN INDICATION OF WHEN EMITTERS MAY BE OPERATED IN THE MARITIME ENVIRONMENT, AS DETAILED IN ATP-1 VOL. 1 TABLE 5-2.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-4">4</a></td><td><a href="#fudn-4">RADIATION STATUS INDICATOR DISTANCE</a></td><td class="code">2-4</td><td>Alphanumeric</td><td>AN INDICATION OF WHEN EMITTERS MAY BE OPERATED IN THE MARITIME ENVIRONMENT, WHEN CLEAR OF NEAREST FRIENDLY UNIT OR POSITION DESIGNATED. DISTANCE TO BE SPECIFIED IN MILES. I.A.W ATP-1 VOL 1 PARAGRAPH 5310 &quot;CONSTRUCTION OF EMCON PLANS&quot;.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1148/2 - RADIATION EXPOSURE STATUS (1-1)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>RADIATION EXPOSURE STATUS (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>NO EXPOSURE</td><td>0</td><td>None</td></tr><tr><td>GREATER THAN 0 BUT LESS THAN OR EQUAL TO 70 RADS</td><td>1</td><td>None</td></tr><tr><td>GREATER THAN 70 BUT LESS THAN OR EQUAL TO 150 RADS</td><td>2</td><td>None</td></tr><tr><td>GREATER THAN 150 RADS</td><td>3</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-3"><summary><span class="fudn-title">Table 1148/3 - RADIATION STATUS INDICATOR, LETTER (1-1)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>RADIATION STATUS INDICATOR, LETTER (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>AIRCRAFT</td><td>A</td><td>MAY BE OPERATED IF ESSENTIAL FOR SAFE OPERATION OF AIRCRAFT.</td></tr><tr><td>NIGHT</td><td>B</td><td>BETWEEN SUNSET AND SUNRISE.</td></tr><tr><td>DAY</td><td>C</td><td>BETWEEN SUNRISE AND SUNSET.</td></tr><tr><td>ESSENTIAL TRANSMISSION</td><td>E</td><td>ESSENTIAL TRANSMISSIONS MAY BE MADE WITHOUT SEEKING OTC/CWC PERMISSION.</td></tr><tr><td>GUARD</td><td>G</td><td>TO BE OPERATED OR GUARDED (COMMS) BY UNIT DESIGNATED ON BEHALF OF OTHER UNITS.</td></tr><tr><td>SILENCE</td><td>S</td><td>NO EMISSIONS WITHOUT PERMISSION OF THE OTC/CWC OR IN ACCORDANCE WITH STANDARD OCCASIONS FOR BREAKING SILENCE.</td></tr><tr><td>REDUCED OUTPUT</td><td>T</td><td>OUTPUT LEVEL REDUCED TO THE MINIMUM REQUIRED FOR SAFETY OR TO OBTAIN REQUIRED OPERATIONAL RESULTS.</td></tr><tr><td>TRANSMITTER PERMITTED</td><td>U</td><td>TRANSMISSIONS MAY BE MADE.</td></tr><tr><td>SPECIFIC EMISSIONS</td><td>X</td><td>THE OTC/CWC MUST SPECIFY WHEN THE EMITTER MAY BE USED.</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-4"><summary><span class="fudn-title">Table 1148/4 - RADIATION STATUS INDICATOR DISTANCE (2-4)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th colspan="2">RADIATION STATUS INDICATOR DISTANCE</th><th colspan="2">Range - Alphanumeric (2-4)</th><th>Explanation</th></tr></thead><tbody><tr><td>First Value</td><td>Second Value</td><td>Last Value</td><td>Omit</td><td rowspan="5">DISTANCE INDICATOR FOLLOWED BY DISTANCE IN NAUTICAL MILES. EMISSIONS PERMITTED WHEN CLEAR OF NEAREST FRIENDLY UNIT OR POSITION DESIGNATED.</td></tr><tr><td>D1</td><td>D2</td><td>D9</td><td></td></tr><tr><td>D10</td><td>D11</td><td>D99</td><td></td></tr><tr><td>D100</td><td>D101</td><td>D999</td><td></td></tr><tr><td colspan="2">Regular Expression</td><td colspan="2">([D](([1-9])))|([D](([9][0-9]|[2-8][0-9]|[1][0-9])))|([D](([9][0-9][0-9]|[2-8][0-9][0-9]|[1][0][0-9]|[1][1-9][0-9])))</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>2</td><td>NRS</td><td>1.0</td><td>In Service</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FFIRN</th><th>FUDN</th><th>Field Format Name</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>2093</td><td>3</td><td>EQUIPMENT INDEX AND RADIATION STATUS INDICATOR</td><td>1.0</td><td>In Service</td></tr><tr><td>2787</td><td>4</td><td>EQUIPMENT INDEX AND DISTANCE RSI</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">1 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">2</td><td>NRS</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><ul><li>ATP-1, VOL I</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1148%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

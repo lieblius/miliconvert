@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1SURPDEF · Surplus Or Critical Deficiency Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/1SURPDEF 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>1SURPDEF</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">SURPLUS OR CRITICAL DEFICIENCY DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">1SURPDEF</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-1">SURPLUS OR DEFICIENCY</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-2">CLASS OF SUPPLY</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-3">ITEM IDENTIFYING NUMBER</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-12</td><td class="name"><a href="#field-4">SHORT TITLE</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-9</td><td class="name"><a href="#field-5">QUANTITY</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">1-4</td><td class="name"><a href="#field-6">ALLOWANCE</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-7">DATA ENTRY</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">1SURPDEF<span class="slash">/</span>SURP<span class="slash">/</span>04<span class="slash">/</span>01<span class="slash">/</span>ABC12345 <span class="slash">/</span>PAPER <span class="slash">/</span> 1234GRS<span class="slash">/</span> 40<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>SURPLUS OR DEFICIENCY</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">SURPLUS OR DEFICIENCY</span><p class="sub-desc">INDICATE WHETHER THE FOLLOWING INFORMATION IS A DEFICIENCY OR A SURPLUS: <code>"DEF"</code> OR <code>"SURP"</code>. See table <a href="../ffirn/1130-1.0.html#fudn-51"><b>1130/51</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>CLASS OF SUPPLY</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">CLASS OF SUPPLY</span><p class="sub-desc">ENTER THE CLASSSIFICATION CATEGORY OF SUPPLY, FOR EXAMPLE: <code>"03"</code>. See table <a href="../ffirn/1231-1.0.html#fudn-1"><b>1231/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>ITEM IDENTIFYING NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><p class="field-summary">IDENTIFY AN ITEM BY REPORTABLE ITEM CODE OR STOCK NUMBER.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">REPORTABLE ITEM CODE (RIC)</span><p class="sub-desc">ENTER THE LITERAL ITEM CODE FROM THE NATO LAND FORCES REPORTABLE ITEM LIST (LFRIL), FOR EXAMPLE: <code>"AK1234"</code>. See table <a href="../ffirn/1281-1.0.html#fudn-1"><b>1281/1</b></a> which is an instructive entry</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">STOCK NUMBER <span class="code">STO</span></span><p class="sub-desc">ENTER THE STOCK NUMBER FOR THE ITEM REPORTED, FOR EXAMPLE <code>"STOCK:1234AB5C6789"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-73"><b>1012/73</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>SHORT TITLE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-12</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">SHORT TITLE</span><p class="sub-desc">ENTER THE LITERAL SHORT TITLE OF THE ITEM INDICATED IN FIELD 1, FOR EXAMPLE: <code>"AM-HOW-105"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-87"><b>1022/87</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>QUANTITY</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-9</span></header><p class="field-summary">LIST THE QUANTITY OF THE REPORTED ITEM.</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">STOCK ITEM QUANTITY AND UNIT OF MEASUREMENT</span><p class="sub-desc">ENTER THE QUANTITY [0-99999] OF THE ITEM BEING REPORTED FOLLOWED BY THE UNIT OF MEASUREMENT, FOR EXAMPLE: <code>"1500RDS"</code>. See table <a href="../ffirn/2401-1.0.html"><b>2401</b></a> which is a composite</p></div><div class="subfield" id="field-5b"><span class="sub-id">5B</span><span class="sub-name">QUANTITY ON HAND <span class="code">QOH</span></span><p class="sub-desc">ENTER THE QUANTITY OF AND ITEM THAT IS COUNTED (WITHOUT REFERENCE TO A UNIT OF MEASUREMENT SUCH AS RADIOS), FOR EXAMPLE: <code>"99"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-110"><b>1044/110</b></a> a range [0 through 999999]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>ALLOWANCE</h3><span class="field-meta"><span class="chip chip-c">C</span> 1-4</span></header><p class="field-summary">ENTER THE ONE OF THE FOLLOWING:</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">DAYS OF SUPPLY</span><p class="sub-desc">ENTER THE NUMBER OF DAYS OF SUPPLY [0-9999] OF THE ITEM INDICATED IN FIELD 1, FOR EXAMPLE: <code>"22"</code>. See table <a href="../ffirn/1055-1.0.html#fudn-2"><b>1055/2</b></a> a range [0 through 9999]</p></div><div class="subfield" id="field-6b"><span class="sub-id">6B</span><span class="sub-name">ROUNDS PER WEAPON <span class="code">RW</span></span><p class="sub-desc">ENTER THE NUMBER OF ROUNDS PER WEAPON, FOR EXAMPLE <code>"RW:398"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-356"><b>1044/356</b></a> a range [0 through 9999]</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>DATA ENTRY</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">DATA ENTRY</span><p class="sub-desc">ENTER A TWO DIGIT NUMBER (01 THROUGH 99) THAT WILL ALLOW THE REPORTED DEFICIENCY OR SURPLUS TO BE TIED TO ADDITIONAL INFORMATION GIVEN IN THE FOLLOWING GENTEXT SETS. FOR EXAMPLE <code>"01"</code> See table <a href="../ffirn/1348-1.0.html#fudn-1"><b>1348/1</b></a> a range [01 through 99]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]FG,AFS6 R ([^]FG,AFS5 !@)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>SIGNIFICANT FIELD 6 IN CORRESPONDING [A] FIELD GROUP IN SET ^ (1SURPDEF) IS REQUIRED IF SIGNIFICANT FIELD 5 IN CORRESPONDING [A] FIELD GROUP IN SET ^ (1SURPDEF) DOES NOT OCCUR.</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>LOGSITLAND</td><td class="code">A010</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/1SURPDEF%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

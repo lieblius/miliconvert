@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CIRCFLTR · Circular Filter</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/CIRCFLTR 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>CIRCFLTR</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">CIRCULAR FILTER</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">CIRCFLTR</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-1">CIRCLE FILTER CENTRE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-2">RADIUS IN NAUTICAL MILES</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-3">RADIUS OF INNER ANNULUS IN NAUTICAL MILES</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">CIRCFLT<span class="slash">/</span>4520.3500N-02126.1500E<span class="slash">/</span>50<span class="slash">/</span>30<span class="term">//</span></span>
+<span class="row">CIRCFLT<span class="slash">/</span>UTM:32N2985945585243<span class="slash">/</span>40<span class="slash">/</span>10<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>CIRCLE FILTER CENTRE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><p class="field-summary">THE GEOGRAPHICAL POSITION OF THE CENTRE OF THE CIRCLE FILTER AREA.</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"PLACE:"</code> FOLLOWED BY THE NAME OF THE PLACE, FOR EXAMPLE: <code>"PLACE:POINT A"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-1c"><span class="sub-id">1C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-1d"><span class="sub-id">1D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-1e"><span class="sub-id">1E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-1f"><span class="sub-id">1F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-1g"><span class="sub-id">1G</span><span class="sub-name">PLACE NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER <code>"NAME:"</code> FOLLOWED BY THE NAME OF THE PLACE, FOR EXAMPLE: <code>"NAME:POINT A"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-170"><b>1022/170</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1h"><span class="sub-id">1H</span><span class="sub-name">TRUE BEARING AND DISTANCE IN NM FROM REF PT (ABBREV) <span class="code">TBR</span></span><p class="sub-desc">ENTER <code>"TBR:"</code> FOLLOWED BY THE TRUE BEARING AND DISTANCE IN NM FROM REFERENCE POINT, FOR EXAMPLE: <code>"TBR:050EDNT15"</code>. See table <a href="../ffirn/2431-1.0.html"><b>2431</b></a> which is a composite</p></div><div class="subfield" id="field-1i"><span class="sub-id">1I</span><span class="sub-name">Q-ROUTE POSITION <span class="code">QPOSN</span></span><p class="sub-desc">ENTER <code>"QPOSN:"</code> FOLLOWED BY THE Q ROUTE POSITION, FOR EXAMPLE: <code>"QPOSN:123Q450PS300"</code>. See table <a href="../ffirn/2203-1.0.html"><b>2203</b></a> which is a composite</p></div><div class="subfield" id="field-1j"><span class="sub-id">1J</span><span class="sub-name">UNIT <span class="code">UNIT</span></span><p class="sub-desc">ENTER <code>"UNIT:"</code> FOLLOWED BY THE UNIT NAME AS A LITERAL, FOR EXAMPLE: <code>"UNIT:COLBERT"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-57"><b>1022/57</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>RADIUS IN NAUTICAL MILES</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">RADIUS IN NAUTICAL MILES</span><p class="sub-desc">ENTER THE RADIUS IN NAUTICAL MILES, FOR EXAMPLE: <code>"50"</code>. See table <a href="../ffirn/1580-1.0.html#fudn-6"><b>1580/6</b></a> a range [1 through 999]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>RADIUS OF INNER ANNULUS IN NAUTICAL MILES</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">RADIUS OF INNER ANNULUS IN NAUTICAL MILES</span><p class="sub-desc">ENTER THE RADIUS OF THE INNER ANNULUS IN NAUTICAL MILES, FOR EXAMPLE: <code>"30"</code>. See table <a href="../ffirn/1580-1.0.html#fudn-14"><b>1580/14</b></a> a range [1 through 999]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK LINK</td><td class="code">N017</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/CIRCFLTR%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

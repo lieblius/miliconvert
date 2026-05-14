@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1CGODETL · Cargo Details</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/1CGODETL 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>1CGODETL</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">CARGO DETAILS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">1CGODETL</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-1">LINE REFERENCE NUMBER</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-10</td><td class="name"><a href="#field-2">CONSIGNEE ALTERNATIVES</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-3">LOAD TYPE</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">1-4</td><td class="name"><a href="#field-4">NUMBER OF PIECES OF CARGO</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-5</td><td class="name"><a href="#field-5">CARGO WEIGHT IN METRIC TONS</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-5</td><td class="name"><a href="#field-6">CARGO VOLUME IN CUBIC METRES</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-5</td><td class="name"><a href="#field-7">CARGO WEIGHT IN LONG TONS</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-5</td><td class="name"><a href="#field-8">CARGO VOLUME IN MEASUREMENT TONS</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-6</td><td class="name"><a href="#field-9">CARGO CONTAINER TYPE</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-5</td><td class="name"><a href="#field-10">BARGE NUMBER</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">1CGODETL</span>
+<span class="row"><span class="slash">/</span>LN<span class="slash">/</span>CONSIGNEE <span class="slash">/</span>TYPE <span class="slash">/</span>QTY <span class="slash">/</span>MTONS<span class="slash">/</span>CUBE <span class="slash">/</span>LTONS<span class="slash">/</span>MEATN<span class="slash">/</span>CONTNR<span class="slash">/</span>BARNO</span>
+<span class="row"><span class="slash">/</span>01<span class="slash">/</span>A <span class="slash">/</span>AMMO <span class="slash">/</span> 15<span class="slash">/</span> 875<span class="slash">/</span> 3205<span class="slash">/</span> 862<span class="slash">/</span> 2830<span class="slash">/</span>SEAVAN<span class="slash">/</span>12345</span>
+<span class="row"><span class="slash">/</span>02<span class="slash">/</span>RLC <span class="slash">/</span>AMMO <span class="slash">/</span> 15<span class="slash">/</span> 875<span class="slash">/</span> 3205<span class="slash">/</span> 862<span class="slash">/</span> 2830<span class="slash">/</span>SEAVAN<span class="slash">/</span>12345<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>LINE REFERENCE NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">LINE REFERENCE NUMBER</span><p class="sub-desc">ENTER THE LINE REFERENCE NUMBER, FOR EXAMPLE: <code>"4"</code>. See table <a href="../ffirn/1348-1.0.html#fudn-3"><b>1348/3</b></a> a range [01 through 99]</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>CONSIGNEE ALTERNATIVES</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-10</span></header><p class="field-summary">ENTER ONE OF THE FOLLOWING:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">CONSIGNEE, ARMED SERVICE</span><p class="sub-desc">ENTER THE MILITARY SERVICE TO WHICH CARGO IS CONSIGNED, FOR EXAMPLE: <code>"A"</code>. See table <a href="../ffirn/1107-1.0.html#fudn-3"><b>1107/3</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">CONSIGNEE</span><p class="sub-desc">ENTER THE LITERAL DESIGNATION OF THE AGENT, ACTIVITY, OR ORGANISATION TO WHICH THE CARGO IS CONSIGNED, FOR EXAMPLE: <code>"RLC"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-178"><b>1022/178</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>LOAD TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">LOAD TYPE</span><p class="sub-desc">ENTER THE LOAD TYPE, FOR EXAMPLE: <code>"AMMO"</code>. See table <a href="../ffirn/1173-1.0.html#fudn-1"><b>1173/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>NUMBER OF PIECES OF CARGO</h3><span class="field-meta"><span class="chip chip-c">C</span> 1-4</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">NUMBER OF PIECES OF CARGO</span><p class="sub-desc">ENTER THE NUMBE ROF PIECES OF CARGO LOADED ON TO THE VESSEL, FOR EXAMPLE: <code>"15"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-272"><b>1044/272</b></a> a range [1 through 9999]</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>CARGO WEIGHT IN METRIC TONS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-5</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">CARGO WEIGHT IN METRIC TONS</span><p class="sub-desc">ENTER THE WEIGHT OF THE CARGO MEASURED IN METRIC TONS, FOR EXAMPLE: <code>"875"</code>. See table <a href="../ffirn/1050-1.0.html#fudn-6"><b>1050/6</b></a> a range [1 through 99999]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>CARGO VOLUME IN CUBIC METRES</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-5</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">CARGO VOLUME IN CUBIC METRES</span><p class="sub-desc">ENTER THE VOLUME OF CARGO MEASURED IN CUBIC METRES, FOR EXAMPLE: <code>"3205"</code>. See table <a href="../ffirn/1063-1.0.html#fudn-6"><b>1063/6</b></a> a range [1 through 99999]</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>CARGO WEIGHT IN LONG TONS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-5</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">CARGO WEIGHT IN LONG TONS</span><p class="sub-desc">ENTER THE WEIGHT OF THE CARGO MEASURED IN LONG TONS, FOR EXAMPLE: <code>"862"</code>. See table <a href="../ffirn/1167-1.0.html#fudn-2"><b>1167/2</b></a> a range [1 through 99999]</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>CARGO VOLUME IN MEASUREMENT TONS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-5</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">CARGO VOLUME IN MEASUREMENT TONS</span><p class="sub-desc">ENTER THE VOLUME OF THE CARGO MEASURED IN MEASUREMENT TONS, FOR EXAMPLE: <code>"2830"</code>. See table <a href="../ffirn/1168-1.0.html#fudn-2"><b>1168/2</b></a> a range [1 through 99999]</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>CARGO CONTAINER TYPE</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-6</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">CARGO CONTAINER TYPE</span><p class="sub-desc">ENTER THE TYPE OF CARGO CONTAINER, FOR EXAMPLE: <code>"SEAVAN"</code>. See table <a href="../ffirn/1190-1.0.html#fudn-2"><b>1190/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>BARGE NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-5</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">BARGE NUMBER</span><p class="sub-desc">ENTER THE IDENTIFICATION OR SERIAL NUMBER ASSIGNED TO THE CARGO BARGE, FOR EXAMPLE: <code>"12345"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-138"><b>1012/138</b></a> a range [1 through 99999]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]FG,AFS4 R ((([^]FG,AFS3 EQ /ACFT/ | /BOATS/ | /CTR/ | /VEH/ | /VEHT/ | /VEHW/)) | (([^]FG,AFS9 @) | ([^]FG,AFS10 @)))</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>SIGNIFICANT FIELD 4 IN CORRESPONDING [A] FIELD GROUP IN SET ^ (1CGODETL) IS REQUIRED IF ((SIGNIFICANT FIELD 3 IN CORRESPONDING [A] FIELD GROUP IN SET ^ (1CGODETL) EQUALS /ACFT/ OR SIGNIFICANT FIELD 3 IN CORRESPONDING [A] FIELD GROUP IN SET ^ (1CGODETL) EQUALS /BOATS/ OR SIGNIFICANT FIELD 3 IN CORRESPONDING [A] FIELD GROUP IN SET ^ (1CGODETL) EQUALS /CTR/ OR SIGNIFICANT FIELD 3 IN CORRESPONDING [A] FIELD GROUP IN SET ^ (1CGODETL) EQUALS /VEH/ OR SIGNIFICANT FIELD 3 IN CORRESPONDING [A] FIELD GROUP IN SET ^ (1CGODETL) EQUALS /VEHT/ OR SIGNIFICANT FIELD 3 IN CORRESPONDING [A] FIELD GROUP IN SET ^ (1CGODETL) EQUALS /VEHW/)) OR (SIGNIFICANT FIELD 9 IN CORRESPONDING [A] FIELD GROUP IN SET ^ (1CGODETL) OCCURS OR SIGNIFICANT FIELD 10 IN CORRESPONDING [A] FIELD GROUP IN SET ^ (1CGODETL) OCCURS).</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>SEE THE RELEVANT MESSAGE MAP STUCTURED LANGUAGE SECTION FOR FIELD 4 CONDITIONALITY STATEMENT.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>CARGOTRAFFIC</td><td class="code">A001</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/1CGODETL%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

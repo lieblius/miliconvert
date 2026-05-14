@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EFDT · Effective Date-Time-Month</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/EFDT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>EFDT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">EFFECTIVE DATE-TIME-MONTH</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">EFDT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-11</td><td class="name"><a href="#field-1">DATE-TIME</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">3-3</td><td class="name"><a href="#field-2">EFFECTIVE MONTH</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">EFDT<span class="slash">/</span>271430Z<span class="slash">/</span>SEP<span class="term">//</span></span>
+<span class="row">EFDT<span class="slash">/</span>151000Z7OCT<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>DATE-TIME</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-11</span></header><p class="field-summary">SPECIFIES THE EFFECTIVE DATE-TIME.</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">DAY-TIME EFFECTIVE</span><p class="sub-desc">ENTER THE DAY, HOUR, MINUTE AND TIME ZONE, FOR EXAMPLE: <code>"271430Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">DATE-TIME MONTH, VERIFIED</span><p class="sub-desc">ENTER THE DAY, HOUR, MINUTES, TIME ZONE, CHECK DIGIT AND MONTH, FOR EXAMPLE: <code>"151000Z7OCT"</code>. See table <a href="../ffirn/2032-1.0.html"><b>2032</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>EFFECTIVE MONTH</h3><span class="field-meta"><span class="chip chip-c">C</span> 3-3</span></header><p class="field-summary">CAN ONLY BE USED IN CONJUNCTION WITH DATE-TIME EFFECTIVE.</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">MONTH NAME, ABBREVIATED</span><p class="sub-desc">ENTER THE EFFECTIVE MONTH ABBREVIATED NAME, FOR EXAMPLE: <code>"JAN"</code>. See table <a href="../ffirn/1004-1.0.html#fudn-1"><b>1004/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F2 RP ([^]F1 = FF2000-13)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>-</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>AEW LOGSITREP</td><td class="code">F057</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>AEW OPSTAT</td><td class="code">F056</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>AIRINTREP</td><td class="code">F001</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>AIRSTAT</td><td class="code">J029</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>AMMOMALFUNCREP</td><td class="code">A016</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>COMMEDREP</td><td class="code">A056</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>COVREP</td><td class="code">J072</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ENEMY CONTACT REP</td><td class="code">A023</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>FORCEPREP</td><td class="code">N058</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>INCSPOTREP</td><td class="code">J006</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>INTREQ</td><td class="code">J021</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>LOGDEFREP</td><td class="code">A054</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>LOGSURPLUS</td><td class="code">A053</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>MARINTREP</td><td class="code">J016</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>MARINTSUM</td><td class="code">J015</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>MIJIWARNREP</td><td class="code">J018</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>NAVSITREP</td><td class="code">N055</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>NAVSITSUM</td><td class="code">N057</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ORBATAIR</td><td class="code">F032</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ORBATLAND</td><td class="code">A032</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ORBATSEA</td><td class="code">N054</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ORBATTOASEA</td><td class="code">N056</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>PSYREP</td><td class="code">A014</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SENSCOVREP</td><td class="code">J073</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SHORADLOCSTAT</td><td class="code">A020</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SHREDREP</td><td class="code">J074</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>WSM ALLOCSTAT</td><td class="code">N075</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>WSM REQ</td><td class="code">N076</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/EFDT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

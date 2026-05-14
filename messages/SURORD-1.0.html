@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SURORD · Survivability Execution Order</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/SURORD 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>SURORD</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">A113</span></div>
+    </div>
+    <p class="subtitle">SURVIVABILITY EXECUTION ORDER</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE SURORD IS USED TO ORDER THE EXECUTION OF SURVIVABILITY TASKS.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">14 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/DTG-1.0.html">DTG</a></td><td>6</td><td>DATE-TIME GROUP</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ORGIDDFT-1.0.html">ORGIDDFT</a></td><td>7</td><td>ORGANIZATION DESIGNATOR OF DRAFTER/RELEASER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/MAPNOGD-1.0.html">MAPNOGD</a></td><td>8</td><td>MAP DATA WITHOUT GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TSKSERNO-1.0.html">TSKSERNO</a></td><td>9</td><td>TASK SERIAL NUMBER</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/NOWORK-1.0.html">NOWORK</a></td><td>10</td><td>NO WORK BEFORE</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/STARTIME-1.0.html">STARTIME</a></td><td>11</td><td>START TIME</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/COMPBEF-1.0.html">COMPBEF</a></td><td>12</td><td>COMPLETE BEFORE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SURVDATA-1.0.html">SURVDATA</a></td><td>13</td><td>SURVIVABILITY DATA</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/AKNLDG-1.0.html">AKNLDG</a></td><td>26</td><td>ACKNOWLEDGE</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">LOCATION OF TASK</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/LOCTASK-1.0.html">LOCTASK</a></td><td>14</td><td>LOCATION OF TASK</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/NEARFEAT-1.0.html">NEARFEAT</a></td><td>15</td><td>NEAR BY FEATURE</td></tr></tbody></table></div></details><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[2.1]</span><span class="seg-name">MANPOWER DATA</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>2.1</td><td>2</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/MANPOWER-1.0.html">MANPOWER</a></td><td>16</td><td>MANPOWER DATA</td></tr><tr><td>2.1</td><td>2</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EQUIPM-1.0.html">EQUIPM</a></td><td>17</td><td>EQUIPMENT DATA</td></tr><tr><td>2.1</td><td>2</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/MATERIEL-1.0.html">MATERIEL</a></td><td>18</td><td>MATERIEL DATA</td></tr><tr><td>2.1</td><td></td><td>ü</td><td>C</td><td class="setid"><a class="set-link" href="../sets/ITEMLIST-1.0.html">ITEMLIST</a></td><td>19</td><td>ITEM LIST</td></tr><tr><td>2.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/ORGID-1.0.html">ORGID</a></td><td>20</td><td>ORGANIZATION DESIGNATOR</td></tr><tr><td>2.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/RVDETAIL-1.0.html">RVDETAIL</a></td><td>21</td><td>RENDEZVOUS DETAILS</td></tr></tbody></table></div></details><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[3.1]</span><span class="seg-name">ORGANIZATION FUNCTION</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>3.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ORGFUNC-1.0.html">ORGFUNC</a></td><td>22</td><td>ORGANIZATION FUNCTION</td></tr><tr><td>3.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ORGID-1.0.html">ORGID</a></td><td>23</td><td>ORGANIZATION DESIGNATOR</td></tr><tr><td>3.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/COMM-1.0.html">COMM</a></td><td>24</td><td>COMMUNICATIONS RADIO FREQUENCY AND CALLSIGN</td></tr><tr><td>3.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/RVDETAIL-1.0.html">RVDETAIL</a></td><td>25</td><td>RENDEZVOUS DETAILS</td></tr></tbody></table></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>A113</dd>
+      <dt>Related documents</dt><dd><ul><li>STANAG 2430 (AENGRP-2 (A))</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (ARMY) COMBAT ENGINEER WORKING GROUP (ENGRWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/SURORD%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

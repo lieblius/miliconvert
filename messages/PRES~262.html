@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRESENCE · Presence Report</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/PRES~262.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>PRESENCE</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">A009</span></div>
+    </div>
+    <p class="subtitle">PRESENCE REPORT</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE PRESENCE REPORT IS USED TO INFORM A COMMANDER ON THE DEPLOYMENT OF MILITARY ORGANIZATIONS WITHIN HIS AREA OF RESPONSIBILITY. THE REPORT ADDRESSES BOTH ORGANIZATIONS UNDER HIS COMMAND AND THOSE THAT ARE NOT.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">11 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/DTG-1.0.html">DTG</a></td><td>6</td><td>DATE-TIME GROUP</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ORGIDDFT-1.0.html">ORGIDDFT</a></td><td>7</td><td>ORGANIZATION DESIGNATOR OF DRAFTER/RELEASER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/MAP-1.0.html">MAP</a></td><td>8</td><td>MAP DATA</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ORGID-1.0.html">ORGID</a></td><td>9</td><td>ORGANIZATION DESIGNATOR</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/CEFT-1.0.html">CEFT</a></td><td>21</td><td>COMBAT EFFECTIVENESS</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>22</td><td>COMMANDERS ASSESSMENT</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">REPORTED UNIT LOCATION</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/LOCNFSTS-1.0.html">LOCNFSTS</a></td><td>10</td><td>LOCATION, NEAREST FEATURE AND CONFIRMATION STATUS</td></tr></tbody></table><details class="msg-segment" data-depth="1" open><summary><span class="seg-path">[1.1.1]</span><span class="seg-name">REPORTED UNIT LOCATION DETAILS</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TPERID-1.0.html">TPERID</a></td><td>11</td><td>TIME PERIOD COVERED</td></tr><tr><td>1.1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ACTIVITY-1.0.html">ACTIVITY</a></td><td>12</td><td>ACTIVITY</td></tr><tr><td>1.1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPMOVEMT-1.0.html">OPMOVEMT</a></td><td>13</td><td>OPERATIONAL MOVEMENT</td></tr></tbody></table></div></details></div></details><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[2.1]</span><span class="seg-name">REPORTED SUBORDINATE UNIT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>2.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ORGIDSUB-1.0.html">ORGIDSUB</a></td><td>14</td><td>ORGANIZATION DESIGNATOR OF SUBORDINATE UNIT</td></tr><tr><td>2.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/CMDREL-1.0.html">CMDREL</a></td><td>15</td><td>COMMAND RELATIONSHIP TYPE</td></tr><tr><td>2.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/RPTLTIME-1.0.html">RPTLTIME</a></td><td>16</td><td>REPORTABLE TIME</td></tr></tbody></table><details class="msg-segment" data-depth="1" open><summary><span class="seg-path">[2.1.1]</span><span class="seg-name">SUBORDINATE UNIT LOCATION</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>2.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/LOCNFSTS-1.0.html">LOCNFSTS</a></td><td>17</td><td>LOCATION, NEAREST FEATURE AND CONFIRMATION STATUS</td></tr></tbody></table><details class="msg-segment" data-depth="2" open><summary><span class="seg-path">[2.1.1.1]</span><span class="seg-name">REPORTED SUBORDINATE UNIT LOCATION DETAILS</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>2.1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TPERID-1.0.html">TPERID</a></td><td>18</td><td>TIME PERIOD COVERED</td></tr><tr><td>2.1.1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ACTIVITY-1.0.html">ACTIVITY</a></td><td>19</td><td>ACTIVITY</td></tr><tr><td>2.1.1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPMOVEMT-1.0.html">OPMOVEMT</a></td><td>20</td><td>OPERATIONAL MOVEMENT</td></tr></tbody></table></div></details></div></details></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>A009</dd>
+      <dt>Related documents</dt><dd><ul><li>STANAG 2434</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (ARMY) LAND OPERATIONS WORKING GROUP (LOWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/PRES~262.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

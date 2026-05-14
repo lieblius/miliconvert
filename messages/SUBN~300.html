@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUBNOTE REQ (SUBMARINE NOTICE REQUEST)</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/SUBN~300.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>SUBNOTE REQ (SUBMARINE NOTICE REQUEST)</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">N060</span></div>
+    </div>
+    <p class="subtitle"></p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE SUBNOTE REQ IS A REQUEST TO ORDER AND INFORM ABOUT THE MOVEMENT OF A SUBMARINE.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">15 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SUBID-1.0.html">SUBID</a></td><td>6</td><td>SUBMARINE IDENTIFICATION</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MOVESUM-1.0.html">MOVESUM</a></td><td>7</td><td>MOVEMENT SUMMARY</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/CONTR-1.0.html">CONTR</a></td><td>15</td><td>OPERATIONAL CONTROL</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/CHOP-1.0.html">CHOP</a></td><td>16</td><td>CHANGE OF OPERATIONAL CONTROL</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TACOM-1.0.html">TACOM</a></td><td>17</td><td>TACTICAL COMMAND</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/TACHOP-1.0.html">TACHOP</a></td><td>18</td><td>CHANGE OF TACTICAL COMMAND</td></tr>
+<tr><td></td><td></td><td>ü</td><td>M</td><td class="setid"><a class="set-link" href="../sets/SUBBDCT-1.0.html">SUBBDCT</a></td><td>19</td><td>SUBMARINE BROADCAST WATCH</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/SCCK-1.0.html">SCCK</a></td><td>20</td><td>SUBMARINE CHECK INTERVAL</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/SZER-1.0.html">SZER</a></td><td>21</td><td>SURFACING ZERO</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/AKNLDG-1.0.html">AKNLDG</a></td><td>22</td><td>ACKNOWLEDGE</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">SUBMARINE MOVEMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SUBTRKST-1.0.html">SUBTRKST</a></td><td>8</td><td>SUBMARINE TRACK START</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/SUBTRK-1.0.html">SUBTRK</a></td><td>9</td><td>SUBMARINE TRACK</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/SUBMHN-1.0.html">SUBMHN</a></td><td>10</td><td>SUBMARINE MOVING HAVEN</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/SUBLANE-1.0.html">SUBLANE</a></td><td>11</td><td>SUBMARINE LANE</td></tr><tr><td>1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/SUBMODE-1.0.html">SUBMODE</a></td><td>12</td><td>SUBMARINE MODE OF OPERATION</td></tr></tbody></table><details class="msg-segment" data-depth="1" open><summary><span class="seg-path">[1.1.1]</span><span class="seg-name">OPERATING AREA</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SOPAREA-1.0.html">SOPAREA</a></td><td>13</td><td>SUBMARINE OPERATING AREA</td></tr><tr><td>1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SUBMODE-1.0.html">SUBMODE</a></td><td>14</td><td>SUBMARINE MODE OF OPERATION</td></tr></tbody></table></div></details></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>N060</dd>
+      <dt>Related documents</dt><dd><ul><li>AHP-6</li><li>ATP-1</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (NAVY) MARITIME OPERATIONS WORKING GROUP (MAROPS WG)</dd>
+      <dt>Notes</dt><dd>1. PROCEDURES IN ATP-18 AND ADDRESSES FOR THIS MESSAGE ARE DESCRIBED IN AHP-6.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/SUBN~300.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

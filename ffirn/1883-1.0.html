@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1883 · Orientation</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1883 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1883</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ORIENTATION</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">DEFINES THE RELATIVE POSITION OF AN ENTITY.</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (4)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">VERTICAL ORIENTATION, DEGREES</a></td><td class="code">1-2</td><td>Integer</td><td>ANGLE OF 0 TO 90 DEGREES WITH A RESOLUTION OF 1 DEGREE, SPECIFYING THE APPROXIMATE PLANAR ORIENTATION OF THE SURFACE ON WHICH THE DESIRED MEAN POINT OF IMPACT (DMPI) RESIDES RELATIVE TO THE VERTICAL (PERPENDICULAR TO THE GROUND).</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-3">3</a></td><td><a href="#fudn-3">RUNWAY LONG AXIS ORIENTATION IN DEGREES MAGNETIC</a></td><td class="code">3-3</td><td>Integer</td><td>THE LONG AXIS OF THE RUNWAY APPROACH GIVEN IN DEGREES MAGNETIC.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-4">4</a></td><td><a href="#fudn-4">ZONE LONG AXIS ORIENTATION IN DEGREES MAGNETIC</a></td><td class="code">3-3</td><td>Integer</td><td>THE ORIENTATION OF THE LONG AXIS OF THE ZONE IN DEGREES MAGNETIC.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-5">5</a></td><td><a href="#fudn-5">LANDING SITE LONG AXIS ORIENTATION IN DEGREES MAGNETIC</a></td><td class="code">3-3</td><td>Integer</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1883/2 - VERTICAL ORIENTATION, DEGREES (1-2)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>VERTICAL ORIENTATION, DEGREES</th><th colspan="2">Range - Integer (1-2)</th><th>Explanation</th></tr></thead><tbody><tr><td></td><td>MIN Value</td><td>MAX Value</td><td rowspan="2">None</td></tr><tr><td></td><td>0</td><td>90</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-3"><summary><span class="fudn-title">Table 1883/3 - RUNWAY LONG AXIS ORIENTATION IN DEGREES MAGNETIC (3-3)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>RUNWAY LONG AXIS ORIENTATION IN DEGREES MAGNETIC</th><th colspan="2">Range - Integer (3-3)</th><th>Explanation</th></tr></thead><tbody><tr><td></td><td>MIN Value</td><td>MAX Value</td><td rowspan="2">None</td></tr><tr><td></td><td>000</td><td>359</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-4"><summary><span class="fudn-title">Table 1883/4 - ZONE LONG AXIS ORIENTATION IN DEGREES MAGNETIC (3-3)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>ZONE LONG AXIS ORIENTATION IN DEGREES MAGNETIC</th><th colspan="2">Range - Integer (3-3)</th><th>Explanation</th></tr></thead><tbody><tr><td></td><td>MIN Value</td><td>MAX Value</td><td rowspan="2">None</td></tr><tr><td></td><td>000</td><td>359</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-5"><summary><span class="fudn-title">Table 1883/5 - LANDING SITE LONG AXIS ORIENTATION IN DEGREES MAGNETIC (3-3)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>LANDING SITE LONG AXIS ORIENTATION IN DEGREES MAGNETIC</th><th colspan="2">Range - Integer (3-3)</th><th>Explanation</th></tr></thead><tbody><tr><td></td><td>MIN Value</td><td>MAX Value</td><td rowspan="2">None</td></tr><tr><td></td><td>000</td><td>359</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>2</td><td>TARCHAR</td><td>1.0</td><td>In Service</td></tr><tr><td>3</td><td>ALZDESC</td><td>1.0</td><td>In Service</td></tr><tr><td>4</td><td>DZDET</td><td>1.0</td><td>In Service</td></tr><tr><td>5</td><td>ZONEDESC</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">4 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">2</td><td>TARCHAR</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">3</td><td>ALZDESC</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">4</td><td>DZDET</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">5</td><td>ZONEDESC</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><span class="muted">None</span></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1883%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

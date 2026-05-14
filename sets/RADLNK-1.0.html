@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RADLNK · Radio Link Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/RADLNK 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>RADLNK</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">RADIO LINK DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">RADLNK</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-5</td><td class="name"><a href="#field-1">ANTENNA POLARIZATION CODE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-2">TRANSMISSION RATE IN KILOBITS PER SECOND</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-14</td><td class="name"><a href="#field-3">CONTROLLING SIDE PRIMARY TRANSMIT FREQ/LINK FREQ BAND</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">3-14</td><td class="name"><a href="#field-4">SUBORDINATE SIDE PRIMARY FREQUENCY</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-14</td><td class="name"><a href="#field-5">CONTROLLING SIDE ALTERNATE FREQUENCY</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-14</td><td class="name"><a href="#field-6">SUBORDINATE SIDE ALTERNATE FREQUENCY</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">RADLNK<span class="slash">/</span>HORIZ<span class="slash">/</span>256<span class="slash">/</span>233.2MHZ<span class="slash">/</span>244.3MHZ<span class="term">//</span></span>
+<span class="row">RADLNK<span class="slash">/</span>HORIZ<span class="slash">/</span>256<span class="slash">/</span>233.2MHZ<span class="slash">/</span>244.3MHZ<span class="slash">/</span>363.8MHZ<span class="slash">/</span>393.8MHZ<span class="term">//</span></span>
+<span class="row">RADLNK<span class="slash">/</span>VERT<span class="slash">/</span>256<span class="slash">/</span>2<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>ANTENNA POLARIZATION CODE</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-5</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">ANTENNA POLARIZATION CODE</span><p class="sub-desc">ENTER THE ANTENNA POLARIZATION, FOR EXAMPLE: <code>"HORIZ"</code>, WITHIN THE CONSTRAINTS OF STANAG 4212. See table <a href="../ffirn/1522-1.0.html#fudn-1"><b>1522/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>TRANSMISSION RATE IN KILOBITS PER SECOND</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">TRANSMISSION RATE IN KILOBITS PER SECOND</span><p class="sub-desc">ENTER THE TRANSMISSION RATE MEASURED IN KILOBITS PER SECOND, FOR EXAMPLE: <code>"256"</code>. See table <a href="../ffirn/1521-1.0.html#fudn-1"><b>1521/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>CONTROLLING SIDE PRIMARY TRANSMIT FREQ/LINK FREQ BAND</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-14</span></header><p class="field-summary">IF THE MESSAGE IS A COMMGATEWAYWNGO AND IF RADIO RELAY FREQUENCIES HAVE NOT YET BEEN ASSIGNED TO THE LINK, ALT B MUST BE USED. IF THE MESSAGE IS COMMGATEWAYWNGO AND IF RADIO RELAY FREQUENCIES HAVE BEEN ASSIGNED TO THE LINK, ALT A SHOULD BE USED. IF THE MESSAGE IS COMMGATEWAYEXORD, ALT A MUST BE USED. ENTER IN ONE OF TWO WAYS:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">CONTROLLING SIDE PRIMARY FREQUENCY</span><p class="sub-desc">CONTROLLING SIDE PRIMARY TRANSMIT FREQUENCY (1 TO 11 DIGITS, DECIMAL POINT INCLUDED), FOLLOWED BY THE UNIT OF ELECTROMAGNETIC MEASUREMENT, FOR EXAMPLE: <code>"233.2MHZ"</code>. See table <a href="../ffirn/2064-1.0.html"><b>2064</b></a> which is a composite</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">TRANSMIT FREQUENCY BAND CODE</span><p class="sub-desc">ENTER THE FREQUENCY BAND CODE, FOR EXAMPLE: <code>"1"</code>. See table <a href="../ffirn/1068-1.0.html#fudn-2"><b>1068/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>SUBORDINATE SIDE PRIMARY FREQUENCY</h3><span class="field-meta"><span class="chip chip-c">C</span> 3-14</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">SUBORDINATE SIDE PRIMARY FREQUENCY</span><p class="sub-desc">ENTER THE SUBORDINATE SIDE PRIMARY TRANSMIT FREQUENCY (1 TO 11 DIGITS, DECIMAL POINT PERMITTED) FOLLOWED BY THE UNIT OF ELECTROMAGNETIC MEASUREMENT, FOR EXAMPLE: <code>"233.8MHZ"</code>. See table <a href="../ffirn/2064-1.0.html"><b>2064</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>CONTROLLING SIDE ALTERNATE FREQUENCY</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-14</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">CONTROLLING SIDE ALTERNATE FREQUENCY</span><p class="sub-desc">ENTER THE CONTROLLING SIDE ALTERNATE TRANSMIT FREQUENCY (1 TO 11 DIGITS, DECIMAL POINT PERMITTED) FOLLOWED BY THE UNIT OF ELECTROMAGNETIC MEASUREMENT, FOR EXAMPLE: <code>"233.8MHZ"</code>. See table <a href="../ffirn/2064-1.0.html"><b>2064</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>SUBORDINATE SIDE ALTERNATE FREQUENCY</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-14</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">SUBORDINATE SIDE ALTERNATE FREQUENCY</span><p class="sub-desc">ENTER THE SUBORDINATE SIDE ALTERNATE TRANSMIT FREQUENCY (1 TO 11 DIGITS, DECIMAL POINT PERMITTED) FOLLOWED BY THE UNIT OF ELECTROMAGNETIC MEASUREMENT, FOR EXAMPLE: <code>"233.9MHZ"</code>. See table <a href="../ffirn/2064-1.0.html"><b>2064</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F4 RP ([^]F3 !EQ /1/ &amp; /2/ &amp; /3/ &amp; /4/)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>FIELD 4 IN SET ^ (RADLNK) IS REQUIRED IF FIELD 3 IN SET ^ (RADLNK) DOES NOT EQUAL /1/ AND /2/ AND /3/ AND /4/, OTHERWISE IT IS PROHIBITED.</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>COMMGATEWAYESTA</td><td class="code">J044</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/RADLNK%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

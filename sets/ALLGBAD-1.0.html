@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALLGBAD · Allocated Gbad Unit</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/ALLGBAD 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>ALLGBAD</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ALLOCATED GBAD UNIT</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">ALLGBAD</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="sep">/</span><a class="slot" href="#field-12">12</a><span class="sep">/</span><a class="slot" href="#field-13">13</a><span class="sep">/</span><a class="slot" href="#field-14">14</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-1">NATIONALITY</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-2">ARMED SERVICE CODE</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-24</td><td class="name"><a href="#field-3">UNIT IDENTIFIER</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-22</td><td class="name"><a href="#field-4">BASE IDENTIFIER</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-15</td><td class="name"><a href="#field-5">LOCATION IDENTIFIER</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-6">GROUND BASED AIR DEFENCE SYSTEMS</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-7">PRIMARY ROLE</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-3</td><td class="name"><a href="#field-8">SECONDARY ROLE</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-9">FIRE UNITS NUMBER</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-10">LAUNCHERS NUMBER</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-11">MISSILES NUMBER</a></td></tr>
+<tr><td class="num">12</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">14-14</td><td class="name"><a href="#field-12">START OF ALLOCATION PERIOD</a></td></tr>
+<tr><td class="num">13</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">14-14</td><td class="name"><a href="#field-13">STOP TIME OF ALLOCATION PERIOD</a></td></tr>
+<tr><td class="num">14</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-68</td><td class="name"><a href="#field-14">UNIT REMARKS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">ALLGBAD<span class="slash">/</span>ITA<span class="slash">/</span>F<span class="slash">/</span>UNIT:65 AEROGRUPPO<span class="slash">/</span>ICAO:EBGL<span class="slash">/</span>GLONS<span class="slash">/</span>SAW:CROTAL<span class="slash">/</span>ABT<span class="slash">/</span>EAD</span>
+<span class="row"><span class="slash">/</span>5<span class="slash">/</span>15<span class="slash">/</span>105<span class="slash">/</span>141325ZFEB2003<span class="slash">/</span>141925ZFEB2003<span class="slash">/</span>GOLD 3 UP<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>NATIONALITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><p class="field-summary">THE NATIONALITY OF THE ALLOCATED GBAD UNIT.</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">NATIONALITY (2A)</span><p class="sub-desc">ENTER THE 2 LETTER NATO COUNTRY CODE CORRESPONDING TO THE NATIONALITY OF THE ALLOCATED GBAD UNIT, FOR EXAMPLE: <code>"IT"</code>. See table <a href="../ffirn/1262-1.0.html#fudn-5"><b>1262/5</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">NATIONALITY (3A)</span><p class="sub-desc">ENTER THE 3 LETTER COUNTRY CODE CORRESPONDING TO THE NATIONALITY OF THE ALLOCATED ASACS UNIT, IN ACCORDANCE WITH STANAG 1059, ED. 8, FOR EXAMPLE: <code>"ITA"</code>. See table <a href="../ffirn/1262-1.0.html#fudn-2"><b>1262/2</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-1c"><span class="sub-id">1C</span><span class="sub-name">EXERCISE GEOGRAPHICAL ENTITY</span><p class="sub-desc">ENTER THE COUNTRY CODE CORRESPONDING TO THE FICTITOUS NATIONALITY OF THE GBAD UNIT ALLOCATED FOR THE EXERCISE, IN ACCORDANCE WITH STANAG 1059, ED. 8, FOR EXAMPLE: <code>"XI"</code>. See table <a href="../ffirn/1262-1.0.html#fudn-4"><b>1262/4</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>ARMED SERVICE CODE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">ARMED SERVICE CODE</span><p class="sub-desc">ENTER THE ALPHABETIC CHARACTER CODE CORRESPONDING TO THE ARMED SERVICE TO WHICH THE ALLOCATED ASACS UNITS BELONG, FOR EXAMPLE: <code>"F"</code>. See table <a href="../ffirn/1107-1.0.html#fudn-2"><b>1107/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>UNIT IDENTIFIER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-24</span></header><p class="field-summary">THE NAME OR UNIT IDENTIFICATION CODE (UIC) CORRESPONDING TO THE ALLOCATED UNIT.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">UNIT DESIGNATOR <span class="code">UNIT</span></span><p class="sub-desc">ENTER <code>"UNIT:"</code> FOLLOWED BY THE NAME CORRESPONDING TO THE ALLOCATED GBAD UNIT, FOR EXAMPLE: <code>"UNIT:65 AEROGRUPPO"</code>. See table <a href="../ffirn/1028-1.0.html#fudn-43"><b>1028/43</b></a> which is an instructive entry</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">UNIT IDENTIFICATION CODE (UIC2) <span class="code">UIC2</span></span><p class="sub-desc">ENTER <code>"UIC2:"</code> FOLLOWED BY THE UNIT IDENTIFICATION CODE (USING THE 2 LETTER COUNTRY CODE) CORRESPONDING TO THE ALLOCATED GBAD UNIT, FOR EXAMPLE: <code>"UIC2:ITF065122"</code>. See table <a href="../ffirn/2243-1.0.html"><b>2243</b></a> which is a composite</p></div><div class="subfield" id="field-3c"><span class="sub-id">3C</span><span class="sub-name">UNIT IDENTIFICATION CODE (UIC3) <span class="code">UIC3</span></span><p class="sub-desc">ENTER <code>"UIC3:"</code> FOLLOWED BY THE UNIT IDENTIFICATION CODE (USING THE 3 LETTER COUNTRY CODE) CORRESPONDING TO THE ALLOCATED GBAD UNIT, FOR EXAMPLE: <code>"UIC3:ITAF065122"</code>. See table <a href="../ffirn/2241-1.0.html"><b>2241</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>BASE IDENTIFIER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-22</span></header><p class="field-summary">THE GEOGRAPHICAL LOCATION OF THE BASE WHERE THE ALLOCATED GBAD UNIT IS SITUATED.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">ICAO LOCATION INDICATOR <span class="code">ICAO</span></span><p class="sub-desc">ENTER <code>"ICAO:"</code> FOLLOWED BY THE ICAO LOCATION INDICATOR OF THE PLACE WHERE THE ALLOCATED GBAD UNIT IS SITUATED, FOR EXAMPLE: <code>"ICAO:EBGL"</code>. See table <a href="../ffirn/1125-1.0.html#fudn-1"><b>1125/1</b></a> which is an instructive entry</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">PLACE NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER <code>"NAME:"</code> FOLLOWED BY THE NAME OF THE BASE WHERE THE ALLOCATED GBAD UNIT IS SITUATED, FOR EXAMPLE: <code>"NAME:GLONS"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-170"><b>1022/170</b></a> which is an instructive entry</p></div><div class="subfield" id="field-4c"><span class="sub-id">4C</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-4d"><span class="sub-id">4D</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>LOCATION IDENTIFIER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-15</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">LOCATION OR POSITION NAME</span><p class="sub-desc">ENTER AS A LITERAL THE NAME OF THE LOCATION WHERE THE ALLOCATED GBAD UNIT IS SITUATED, FOR EXAMPLE <code>"GLONS"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-6"><b>1022/6</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>GROUND BASED AIR DEFENCE SYSTEMS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><p class="field-summary">THE TYPE AND MODEL NUMBER OF THE WEAPONS ASSIGNED/ATTACHED TO THE ALLOCATED GBAD UNIT.</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">SURFACE-TO-AIR WEAPON SYSTEM <span class="code">SAW</span></span><p class="sub-desc">ENTER <code>"SAW:"</code> FOLLOWED BY THE TYPE OF SURFACE-TO-AIR WEAPON ASSIGNED/ATTACHED TO THE ALLOCATED GBAD UNIT, FOR EXAMPLE: <code>"SAW:CROTAL"</code>. See table <a href="../ffirn/1407-1.0.html#fudn-2"><b>1407/2</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-6b"><span class="sub-id">6B</span><span class="sub-name">SURFACE-TO-AIR WEAPON SYSTEM TYPE, OTHER <span class="code">OTHSAW</span></span><p class="sub-desc">ENTER <code>"OTHSAW:"</code> FOLLOWED BY THE TYPE OF SURFACE-TO-AIR WEAPON, NOT CONTAINED IN THE WEAPON CODES LIST, ASSIGNED/ATTACHED TO THE ALLOCATED GBAD UNIT, FOR EXAMPLE:"OTHSAW: SA-XYZ11" See table <a href="../ffirn/1407-1.0.html#fudn-24"><b>1407/24</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>PRIMARY ROLE</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">PRIMARY SURFACE-TO-AIR MISSION TYPE</span><p class="sub-desc">ENTER THE ALPHABETIC CHARACTER CODE CORRESPONDING TO THE TYPE OF PRIMARY ROLE OF THE ALLOCATED UNIT, FOR EXAMPLE: <code>"ABT"</code>. See table <a href="../ffirn/1285-1.0.html#fudn-36"><b>1285/36</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>SECONDARY ROLE</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-3</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">SECONDARY SURFACE-TO-AIR MISSION TYPE</span><p class="sub-desc">ENTER THE ALPHABETIC CHARACTER CODE CORRESPONDING TO THE TYPE OF SECONDARY ROLE OF THE ALLOCATED UNIT, FOR EXAMPLE: <code>"EAD"</code>. See table <a href="../ffirn/1285-1.0.html#fudn-37"><b>1285/37</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>FIRE UNITS NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">NUMBER OF FIRE UNITS</span><p class="sub-desc">ENTER THE NUMBER OF FIRE UNITS ASSIGNED/ATTACHED TO THE ALLOCATED UNIT, FOR EXAMPLE: <code>"5"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-37"><b>1044/37</b></a> a range [0 through 99]</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>LAUNCHERS NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">NUMBER OF LAUNCHERS</span><p class="sub-desc">ENTER THE NUMBER OF LAUNCHERS ASSIGNED/ATTACHED TO THE ALLOCATED UNIT, FOR EXAMPLE: <code>"15"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-38"><b>1044/38</b></a> a range [0 through 999]</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>MISSILES NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">NUMBER OF MISSILES</span><p class="sub-desc">ENTER THE NUMBER OF MISSILES ASSIGNED/ATTACHED TO THE ALLOCATED GBAD UNIT, FOR EXAMPLE: <code>"105"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-323"><b>1044/323</b></a> a range [0 through 999]</p></div></article>
+<article class="field" id="field-12"><header><span class="num">12</span><h3>START OF ALLOCATION PERIOD</h3><span class="field-meta"><span class="chip chip-o">O</span> 14-14</span></header><div class="subfield" id="field-12a"><span class="sub-id">12A</span><span class="sub-name">DTG OF START</span><p class="sub-desc">ENTER THE DAY-TIME, MONTH, AND YEAR OF THE START OF THE ALLOCATION TIME PERIOD, FOR EXAMPLE: <code>"141325ZFEB2003"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-13"><header><span class="num">13</span><h3>STOP TIME OF ALLOCATION PERIOD</h3><span class="field-meta"><span class="chip chip-c">C</span> 14-14</span></header><p class="field-summary">CAN ONLY BE USED IN CONJUNCTION WITH &quot;START OF ALLOCATION PERIOD&quot; SPECIFIED IN THIS SET.</p><div class="subfield" id="field-13a"><span class="sub-id">13A</span><span class="sub-name">DTG OF STOP</span><p class="sub-desc">ENTER THE DAY-TIME, MONTH, AND YEAR OF THE STOP OF THE ALLOCATION TIME PERIOD, FOR EXAMPLE: <code>"141925ZFEB2003"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-14"><header><span class="num">14</span><h3>UNIT REMARKS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-68</span></header><div class="subfield" id="field-14a"><span class="sub-id">14A</span><span class="sub-name">REMARKS</span><p class="sub-desc">ENTER, AS LITERAL, ADDITIONAL ESSENTIAL INFORMATION CONCERNING THE ALLOCATED GBAD UNIT, FOR EXAMPLE: "GOLD 3 UP". See table <a href="../ffirn/1357-1.0.html#fudn-28"><b>1357/28</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F13 RP ([^]F12 @)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>-</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>PROVIDES INFORMATION ABOUT THE GBAD UNITS ALLOCATED TO THE AOC TO PERFORM THE MISSION FOR THE PERIOD OF THE DIRECTIVE</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>AOD</td><td class="code">F072</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/ALLGBAD%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

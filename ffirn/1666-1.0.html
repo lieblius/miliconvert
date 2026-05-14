@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1666 · Access</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1666 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1666</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ACCESS</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">ACCESS TYPE AND CAPABILITY.</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (7)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">BEACH ACCESS TYPE</a></td><td class="code">6-8</td><td>Individual</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-3">3</a></td><td><a href="#fudn-3">ACCESS CAPABILITY</a></td><td class="code">3-4</td><td>Individual</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-4">4</a></td><td><a href="#fudn-4">COMMUNICATION LINE ACCESS</a></td><td class="code">1-20</td><td>Instructive</td><td>THE TYPE OF TRANSPORTATION ACCESS TO A SPECIFIED AREA.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-5">5</a></td><td><a href="#fudn-5">TYPE OF ACCESS RIGHT BANK</a></td><td class="code">1-10</td><td>Instructive</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-6">6</a></td><td><a href="#fudn-6">TYPE OF ACCESS LEFT BANK</a></td><td class="code">1-10</td><td>Instructive</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-7">7</a></td><td><a href="#fudn-7">SUITABILITY OF ZONE ACCESS</a></td><td class="code">3-4</td><td>Individual</td><td>SUITABILITY OF ZONE ACCESS WITH REGARD TO TYPE OF MACHINERY OR PERSONNEL.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-8">8</a></td><td><a href="#fudn-8">FORD CAPABILITY</a></td><td class="code">3-6</td><td>Individual</td><td>FORD CAPABILITY (TO INCLUDE ACCESS AND EXITS), EXPRESSED AS THE TYPE OF TRAFFIC IT WILL SUPPORT.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1666/2 - BEACH ACCESS TYPE (6-8)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>BEACH ACCESS TYPE (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>BEACH EXIT</td><td>BCH EXIT</td><td>None</td></tr><tr><td>BEACHING POINT</td><td>BCH PT</td><td>None</td></tr><tr><td>LANDING POINT</td><td>LDG PT</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-3"><summary><span class="fudn-title">Table 1666/3 - ACCESS CAPABILITY (3-4)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>ACCESS CAPABILITY (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>INFANTRY (USABLE BY INFANTRY ONLY)</td><td>INF</td><td>INFANTRY REFERS TO FOOT SOLDIERS ONLY</td></tr><tr><td>LANDING CRAFT MEDIUM/ UTILITY</td><td>LCU</td><td>None</td></tr><tr><td>LANDING CRAFT PERSONNEL</td><td>LCVP</td><td>None</td></tr><tr><td>UNUSABLE</td><td>NIL</td><td>None</td></tr><tr><td>SHALLOW DRAFT BOATS WITH OUTBOARD MOTORS</td><td>SDBT</td><td>None</td></tr><tr><td>TRACKED (USABLE BY INFANTRY AND TRACKED VEHICLES)</td><td>VEHT</td><td>None</td></tr><tr><td>WHEELED (USABLE BY INFANTRY AND ANY VEHICLES)</td><td>VEHW</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-4"><summary><span class="fudn-title">Table 1666/4 - COMMUNICATION LINE ACCESS (1-20)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>COMMUNICATION LINE ACCESS</th><th>Instructive - Allowable Entries (1-20)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9]{1,20}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-5"><summary><span class="fudn-title">Table 1666/5 - TYPE OF ACCESS RIGHT BANK (1-10)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>TYPE OF ACCESS RIGHT BANK</th><th>Instructive - Allowable Entries (1-10)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9]{1,10}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-6"><summary><span class="fudn-title">Table 1666/6 - TYPE OF ACCESS LEFT BANK (1-10)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>TYPE OF ACCESS LEFT BANK</th><th>Instructive - Allowable Entries (1-10)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9]{1,10}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-7"><summary><span class="fudn-title">Table 1666/7 - SUITABILITY OF ZONE ACCESS (3-4)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>SUITABILITY OF ZONE ACCESS (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>INFANTRY (USABLE BY INFANTRY ONLY)</td><td>INF</td><td>INFANTRY REFERS TO FOOT SOLDIERS ONLY</td></tr><tr><td>UNUSABLE</td><td>NIL</td><td>None</td></tr><tr><td>OTHER</td><td>OTR</td><td>None</td></tr><tr><td>TRACKED (USABLE BY INFANTRY AND TRACKED VEHICLES)</td><td>VEHT</td><td>None</td></tr><tr><td>WHEELED (USABLE BY INFANTRY AND ANY VEHICLES)</td><td>VEHW</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-8"><summary><span class="fudn-title">Table 1666/8 - FORD CAPABILITY (3-6)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>FORD CAPABILITY (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>AMPHIBIOUS VEHICLE</td><td>AMPHIB</td><td>None</td></tr><tr><td>INFANTRY (USABLE BY INFANTRY ONLY)</td><td>INF</td><td>INFANTRY REFERS TO FOOT SOLDIERS ONLY</td></tr><tr><td>UNUSABLE</td><td>NIL</td><td>None</td></tr><tr><td>OTHER</td><td>OTR</td><td>None</td></tr><tr><td>LIGHT VEHICLE (WITH SNORKEL GEAR)</td><td>SVEH</td><td>None</td></tr><tr><td>LIGHT VEHICLE (NO SNORKEL GEAR)</td><td>VEH</td><td>None</td></tr><tr><td>TRACKED (USABLE BY INFANTRY AND TRACKED VEHICLES)</td><td>VEHT</td><td>None</td></tr><tr><td>WHEELED (USABLE BY INFANTRY AND ANY VEHICLES)</td><td>VEHW</td><td>None</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>2</td><td>ACCSPT</td><td>1.0</td><td>In Service</td></tr><tr><td>3</td><td>ACCSPT</td><td>1.0</td><td>In Service</td></tr><tr><td>4</td><td>ACCESS</td><td>1.0</td><td>In Service</td></tr><tr><td>5</td><td>ACCTYPE</td><td>1.0</td><td>In Service</td></tr><tr><td>6</td><td>ACCTYPE</td><td>1.0</td><td>In Service</td></tr><tr><td>7</td><td>GRDACCES</td><td>1.0</td><td>In Service</td></tr><tr><td>8</td><td>FORDESC</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">7 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">2</td><td>ACCSPT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">3</td><td>ACCSPT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">4</td><td>ACCESS</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">5</td><td>ACCTYPE</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">6</td><td>ACCTYPE</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">7</td><td>GRDACCES</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">8</td><td>FORDESC</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><span class="muted">None</span></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1666%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

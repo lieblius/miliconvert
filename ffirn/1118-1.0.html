@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1118 · Location Descriptor</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1118 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1118</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">LOCATION DESCRIPTOR</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">A TERM OR CODE USED TO FURTHER DEFINE AN AREA OR LOCATION.</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (6)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-1">1</a></td><td><a href="#fudn-1">LOCATION QUALIFIER</a></td><td class="code">2-2</td><td>Individual</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">SURF LOCATION</a></td><td class="code">1-2</td><td>Individual</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-3">3</a></td><td><a href="#fudn-3">SHORE BEACH AREA CODE</a></td><td class="code">2-2</td><td>Individual</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-5">5</a></td><td><a href="#fudn-5">EMBARKATION DISEMBARKATION LOCATION QUALIFIER</a></td><td class="code">2-3</td><td>Individual</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-6">6</a></td><td><a href="#fudn-6">UNKNOWN LOCATION QUALIFIER</a></td><td class="code">3-3</td><td>Individual</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-7">7</a></td><td><a href="#fudn-7">RETURN LANE SIDE</a></td><td class="code">1-1</td><td>Individual</td><td>THE SIDE OF A DESIGNATED LANE TO BE USED BY RETURNING TRAFFIC.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-1"><summary><span class="fudn-title">Table 1118/1 - LOCATION QUALIFIER (2-2)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>LOCATION QUALIFIER (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>ACTUAL LOCATION</td><td>AA</td><td>None</td></tr><tr><td>ESTIMATED LOCATION</td><td>EE</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1118/2 - SURF LOCATION (1-2)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>SURF LOCATION (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>CENTRE</td><td>C</td><td>None</td></tr><tr><td>LEFT FLANK</td><td>LF</td><td>None</td></tr><tr><td>RIGHT FLANK</td><td>RF</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-3"><summary><span class="fudn-title">Table 1118/3 - SHORE BEACH AREA CODE (2-2)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>SHORE BEACH AREA CODE (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>BACKSHORE (MHW TO BOB)</td><td>BS</td><td>MEAN HIGH WATER TO BACK OF BEACH.</td></tr><tr><td>FORESHORE (MLW TO MHW)</td><td>FS</td><td>MEAN LOW WATER TO MEAN HIGH WATER.</td></tr><tr><td>WATERLINE (WLTS TO MHW)</td><td>WL</td><td>WATERLINE AT TIME OF SOUNDINGS TO MEAN HIGH WATER.</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-5"><summary><span class="fudn-title">Table 1118/5 - EMBARKATION DISEMBARKATION LOCATION QUALIFIER (2-3)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>EMBARKATION DISEMBARKATION LOCATION QUALIFIER (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>AIR PORT</td><td>AP</td><td>None</td></tr><tr><td>RAIL LOADING POINT</td><td>RLP</td><td>None</td></tr><tr><td>SEA PORT</td><td>SP</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-6"><summary><span class="fudn-title">Table 1118/6 - UNKNOWN LOCATION QUALIFIER (3-3)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>UNKNOWN LOCATION QUALIFIER (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>UNKNOWN LOCATION QUALIFIER</td><td>UNK</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-7"><summary><span class="fudn-title">Table 1118/7 - RETURN LANE SIDE (1-1)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>RETURN LANE SIDE (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>RIGHT</td><td>R</td><td>None</td></tr><tr><td>LEFT</td><td>L</td><td>None</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>1</td><td>ACINCDT</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>FOXTROT</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>GNDINCDT</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>SEAINCDT</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>SUBINCDT</td><td>1.0</td><td>In Service</td></tr><tr><td>2</td><td>BRKRS</td><td>1.0</td><td>In Service</td></tr><tr><td>3</td><td>BCHCOMP</td><td>1.0</td><td>In Service</td></tr><tr><td>5</td><td>PODDTLS</td><td>1.0</td><td>In Service</td></tr><tr><td>5</td><td>POEDTLS</td><td>1.0</td><td>In Service</td></tr><tr><td>6</td><td>FOXTROT</td><td>1.0</td><td>In Service</td></tr><tr><td>7</td><td>BOATLANE</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">11 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">1</td><td>ACINCDT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>FOXTROT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>GNDINCDT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>SEAINCDT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>SUBINCDT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">2</td><td>BRKRS</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">3</td><td>BCHCOMP</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">5</td><td>PODDTLS</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">5</td><td>POEDTLS</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">6</td><td>FOXTROT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">7</td><td>BOATLANE</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><ul><li>ACP 176, ATP-10, ATP-45, STANAG 2103</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1118%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

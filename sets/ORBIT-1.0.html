@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORBIT · Orbit Mission Details</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/ORBIT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>ORBIT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ORBIT MISSION DETAILS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">ORBIT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-1">ORBIT IDENTIFIER</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">14-14</td><td class="name"><a href="#field-2">DTG OF ORBIT ENTRY</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">14-14</td><td class="name"><a href="#field-3">DTG OF ORBIT EXIT</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">ORBIT<span class="slash">/</span>NAME:BRAVO<span class="slash">/</span>011200ZAUG2001<span class="slash">/</span>011300ZAUG2001<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>ORBIT IDENTIFIER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><p class="field-summary">PROVIDES THE IDENTIFIER FOR THE AEW ORBIT.</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">AIRSPACE CONTROL MEANS IDENTIFYING DESIGNATOR <span class="code">DESIG</span></span><p class="sub-desc">ENTER <code>"DESIG:"</code> FOLLOWED BY THE AIRSPACE CONTROL MEANS IDENTIFYING DESIGNATOR FOR THE ORBIT, FOR EXAMPLE: <code>"DESIG:C34"</code>. See table <a href="../ffirn/1515-1.0.html#fudn-12"><b>1515/12</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">AIRSPACE CONTROL MEANS NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER <code>"NAME:"</code> FOLLOWED BY THE NAME OF THE AIRSPACE CONTROL MEANS DESIGNATING THE ORBIT, FOR EXAMPLE: <code>"NAME:BRAVO"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-27"><b>1022/27</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>DTG OF ORBIT ENTRY</h3><span class="field-meta"><span class="chip chip-o">O</span> 14-14</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DTG OF ORBIT ENTRY</span><p class="sub-desc">ENTER THE DATE-TIME GROUP THE AEW AIRCRAFT ENTERED THE ORBIT, FOR EXAMPLE: <code>"011200ZAUG2001"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>DTG OF ORBIT EXIT</h3><span class="field-meta"><span class="chip chip-o">O</span> 14-14</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">DTG OF ORBIT EXIT</span><p class="sub-desc">ENTER THE DATE-TIME GROUP THE AEW AIRCRAFT EXITED THE ORBIT, FOR EXAMPLE: <code>"011300ZAUG2001"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>AEW MISREP</td><td class="code">F053</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/ORBIT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IJMSINIT · Interim Jtids Message Specification (Ijms) Terminal Initialisation</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/IJMSINIT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>IJMSINIT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">INTERIM JTIDS MESSAGE SPECIFICATION (IJMS) TERMINAL INITIALISATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">IJMSINIT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-38</td><td class="name"><a href="#field-1">UNIT NAME</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-2">MAIN IJMS NET NUMBER</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">6-6</td><td class="name"><a href="#field-3">P-MESSAGE TIME SLOT</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">6-6</td><td class="name"><a href="#field-4">TIME SLOT BLOCK 1</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">6-6</td><td class="name"><a href="#field-5">TIME SLOT BLOCK 2</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">6-6</td><td class="name"><a href="#field-6">TIME SLOT BLOCK 3</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">6-6</td><td class="name"><a href="#field-7">NET ENTRY TIME SLOT</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-8">ECM RESISTANT VOICE (ERV) NET NUMBER</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-9">ECM RESISTANT VOICE (ERV) CHANNEL NUMBER</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">IJMSINIT<span class="slash">/</span>GSNM:CULDROSE<span class="slash">/</span>013<span class="slash">/</span>242306<span class="slash">/</span>118006<span class="slash">/</span>223406<span class="slash">/</span>345606<span class="slash">/</span>225607<span class="slash">/</span>057<span class="slash">/</span>15E<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>UNIT NAME</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-38</span></header><p class="field-summary">THE UNIT NAME DESCRIBED IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">GROUNDSITE NAME <span class="code">GSNM</span></span><p class="sub-desc">ENTER <code>"GSNM:"</code> FOLLOWED BY THE GROUNDSITE NAME, FOR EXAMPLE: <code>"GSNM:CULDROSE"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-208"><b>1022/208</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">GROUNDSITE CALL SIGN <span class="code">GSCS</span></span><p class="sub-desc">ENTER <code>"GSCS:"</code> FOLLOWED BY THE GROUNDSITE CALL SIGN, FOR EXAMPLE: <code>"GSCS:CANVAS"</code>. See table <a href="../ffirn/1129-1.0.html#fudn-15"><b>1129/15</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1c"><span class="sub-id">1C</span><span class="sub-name">AIRCRAFT CALL SIGN <span class="code">ACCS</span></span><p class="sub-desc">ENTER <code>"ACCS:"</code> FOLLOWED BY THE AIRCRAFT CALL SIGN, FOR EXAMPLE: <code>"ACCS:MAGIC 76"</code>. See table <a href="../ffirn/1129-1.0.html#fudn-9"><b>1129/9</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>MAIN IJMS NET NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">MAIN IJMS NET NUMBER</span><p class="sub-desc">ENTER THE MAIN IJMS NET NUMBER, FOR EXAMPLE: <code>"013"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-159"><b>1012/159</b></a> a range [000 through 127]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>P-MESSAGE TIME SLOT</h3><span class="field-meta"><span class="chip chip-m">M</span> 6-6</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">P-MESSAGE TIME SLOT</span><p class="sub-desc">ENTER THE P-MESSAGE TIME SLOT BLOCK, I.E. THE TIME SLOT SET FOLLOWED BY THE TIME SLOT INDEX FOLLOWED BY THE P-MESSAGE TIME SLOT RECURRENCE RATE, FOR EXAMPLE: <code>"242306"</code>. See table <a href="../ffirn/2372-1.0.html"><b>2372</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>TIME SLOT BLOCK 1</h3><span class="field-meta"><span class="chip chip-m">M</span> 6-6</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">TIME SLOT BLOCK 1</span><p class="sub-desc">ENTER THE FIRST TIME SLOT BLOCK, I.E. THE TIME SLOT SET FOLLOWED BY THE TIME SLOT INDEX FOLLOWED BY THE TIME SLOT RECURRENCE RATE, FOR EXAMPLE: <code>"118006"</code>. See table <a href="../ffirn/2373-1.0.html"><b>2373</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>TIME SLOT BLOCK 2</h3><span class="field-meta"><span class="chip chip-o">O</span> 6-6</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">TIME SLOT BLOCK 2</span><p class="sub-desc">ENTER THE SECOND TIME SLOT BLOCK, I.E. THE TIME SLOT SET FOLLOWED BY THE TIME SLOT INDEX FOLLOWED BY THE TIME SLOT RECURRENCE RATE, FOR EXAMPLE: <code>"223406"</code>. See table <a href="../ffirn/2373-1.0.html"><b>2373</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>TIME SLOT BLOCK 3</h3><span class="field-meta"><span class="chip chip-o">O</span> 6-6</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">TIME SLOT BLOCK 3</span><p class="sub-desc">ENTER THE THIRD TIME SLOT BLOCK, I.E. THE TIME SLOT SET FOLLOWED BY THE TIME SLOT INDEX FOLLOWED BY THE TIME SLOT RECURRENCE RATE, FOR EXAMPLE: <code>"345606"</code>. See table <a href="../ffirn/2373-1.0.html"><b>2373</b></a> which is a composite</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>NET ENTRY TIME SLOT</h3><span class="field-meta"><span class="chip chip-m">M</span> 6-6</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">NET ENTRY TIME SLOT</span><p class="sub-desc">ENTER THE NET ENTRY TIME SLOT BLOCK, I.E. THE TIME SLOT SET FOLLOWED BY THE TIME SLOT INDEX FOLLOWED BY THE TIME SLOT RECURRENCE RATE, FOR EXAMPLE: <code>"223406"</code>. See table <a href="../ffirn/2373-1.0.html"><b>2373</b></a> which is a composite</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>ECM RESISTANT VOICE (ERV) NET NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">ECM RESISTANT VOICE (ERV) NET NUMBER</span><p class="sub-desc">ENTER THE NUMERIC IDENTIFIER OF THE ECM RESISTANT VOICE (ERV) NET, FOR EXAMPLE: <code>"057"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-160"><b>1012/160</b></a> a range [000 through 127]</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>ECM RESISTANT VOICE (ERV) CHANNEL NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">ECM RESISTANT VOICE (ERV) CHANNEL NUMBER</span><p class="sub-desc">ENTER THE ALPHANUMERIC IDENTIFIER OF AN ECM RESISTANT VOICE (ERV) NET CHANNEL, FOR EXAMPLE: <code>"15E"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-161"><b>1012/161</b></a> which is an alphanumeric range</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK LINK</td><td class="code">N017</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/IJMSINIT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

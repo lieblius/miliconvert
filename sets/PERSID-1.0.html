@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PERSID · Person Identification</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/PERSID 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>PERSID</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">PERSON IDENTIFICATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">PERSID</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-50</td><td class="name"><a href="#field-1">NAME, INDIVIDUAL</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-2">PERSONAL IDENTIFICATION NUMBER</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-5</td><td class="name"><a href="#field-3">MILITARY RANK OR RATE AND RATING</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-4">GEOGRAPHICAL ENTITY</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">PERSID<span class="slash">/</span>PAUL JAMES SMITH<span class="slash">/</span>555-42-4711<span class="slash">/</span>OF4<span class="slash">/</span>US<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>NAME, INDIVIDUAL</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-50</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">NAME, INDIVIDUAL</span><p class="sub-desc">ENTER THE NAME [LITERAL] OF THE PERSON, FOR EXAMPLE: <code>"PAUL JAMES SMITH"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-13"><b>1022/13</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>PERSONAL IDENTIFICATION NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">PERSONAL IDENTIFICATION NUMBER</span><p class="sub-desc">ENTER THE PERSONAL IDENTIFICATION NUMBER [LITERAL] OF THE PERSON BEING REPORTED, FOR EXAMPLE: <code>"555-42-4711"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-230"><b>1012/230</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>MILITARY RANK OR RATE AND RATING</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-5</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">MILITARY RANK OR RATE AND RATING</span><p class="sub-desc">ENTER THE MILITARY RANK OR RATE AND RATING OF THE PERSON BEING REPORTED, FOR EXAMPLE: <code>"OF4"</code>. See table <a href="../ffirn/1483-1.0.html#fudn-1"><b>1483/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>GEOGRAPHICAL ENTITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">GEOGRAPHICAL ENTITY</span><p class="sub-desc">ENTER THE NATIONALITY OF THE INDIVIDUAL BEING REPORTED BY THE TWO LETTER COUNTRY CODE, FOR EXAMPLE: <code>"US"</code>. See table <a href="../ffirn/1026-1.0.html#fudn-1"><b>1026/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>PTLREP</td><td class="code">A019</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/PERSID%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

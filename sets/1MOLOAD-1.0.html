@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1MOLOAD · Mode And Load</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/1MOLOAD 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>1MOLOAD</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">MODE AND LOAD</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">1MOLOAD</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-8</td><td class="name"><a href="#field-1">SOR NUMBER</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">5-5</td><td class="name"><a href="#field-2">PERIOD CONSIDERED</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-3">MODE OF TRANSPORT</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-4</td><td class="name"><a href="#field-4">NUMBER OF PASSENGERS</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-4</td><td class="name"><a href="#field-5">LENGTH IN LANE METRES, 1 - 9999</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">7-11</td><td class="name"><a href="#field-6">NUMBER AND TYPE OF CONTAINERS</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-5</td><td class="name"><a href="#field-7">CARGO WEIGHT IN METRIC TONS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">1MOLOAD</span>
+<span class="row"><span class="slash">/</span>SOR REF <span class="slash">/</span>PERIOD<span class="slash">/</span>MODE<span class="slash">/</span>PAX <span class="slash">/</span>VEHICLES<span class="slash">/</span>CONTAINERS <span class="slash">/</span>GENCARGO</span>
+<span class="row"><span class="slash">/</span>1.2.2 <span class="slash">/</span>LST24 <span class="slash">/</span>RAIL<span class="slash">/</span> 235<span class="slash">/</span> 260<span class="slash">/</span>300-20FOOT <span class="slash">/</span> 9000</span>
+<span class="row"><span class="slash">/</span>1.3.3 <span class="slash">/</span>NXT48 <span class="slash">/</span>ROAD<span class="slash">/</span> 75<span class="slash">/</span>- <span class="slash">/</span>- <span class="slash">/</span> 30<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>SOR NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-8</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">SOR NUMBER</span><p class="sub-desc">ENTER THE STATEMENT OF REQUIREMENT (SOR) NUMBER, FOR EXAMPLE: <code>"1.2.2"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-324"><b>1012/324</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>PERIOD CONSIDERED</h3><span class="field-meta"><span class="chip chip-m">M</span> 5-5</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">PERIOD CONSIDERED</span><p class="sub-desc">ENTER THE TIME PERIOD TO WHICH THE FIGURES GIVEN ARE RELATED, FOR EXAMPLE: <code>"LST24"</code>. See table <a href="../ffirn/1607-1.0.html#fudn-3"><b>1607/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>MODE OF TRANSPORT</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">MODE OF TRANSPORT</span><p class="sub-desc">ENTER THE MODE OF TRANSPORT, FOR EXAMPLE: <code>"RAIL"</code>. See table <a href="../ffirn/1269-1.0.html#fudn-5"><b>1269/5</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>NUMBER OF PASSENGERS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-4</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">NUMBER OF PASSENGERS</span><p class="sub-desc">ENTER THE TOTAL NUMBERS OF PASSENGERS, FOR EXAMPLE: <code>"345"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-88"><b>1044/88</b></a> a range [1 through 9999]</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>LENGTH IN LANE METRES, 1 - 9999</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-4</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">LENGTH IN LANE METRES, 1 - 9999</span><p class="sub-desc">ENTER THE TOTAL LENGTH NEEDED TO TRANSPORT VEHICLES ON SHIPS IN LANE METRES, FOR EXAMPLE: <code>"260"</code>. See table <a href="../ffirn/1657-1.0.html#fudn-19"><b>1657/19</b></a> a range [1 through 9999]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>NUMBER AND TYPE OF CONTAINERS</h3><span class="field-meta"><span class="chip chip-o">O</span> 7-11</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">NUMBER AND TYPE OF CONTAINERS</span><p class="sub-desc">ENTER NUMBER AND TYPE OF CONTAINERS, FOR EXAMPLE: <code>"300-20FOOT"</code>. See table <a href="../ffirn/2591-1.0.html"><b>2591</b></a> which is a composite</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>CARGO WEIGHT IN METRIC TONS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-5</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">CARGO WEIGHT IN METRIC TONS</span><p class="sub-desc">ENTER THE TOTAL WEIGHT OF GENERAL CARGO TRANSPORTED / TO BE TRANSPORTED, FOR EXAMPLE: <code>"9000"</code>. See table <a href="../ffirn/1050-1.0.html#fudn-6"><b>1050/6</b></a> a range [1 through 99999]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>DEPLOYREP</td><td class="code">J152</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/1MOLOAD%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

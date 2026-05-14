@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHRON · Chronology</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/CHRON 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>CHRON</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">CHRONOLOGY</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">CHRON</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-1">HOURS SCHEDULED OFF-TASK</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-2">MAINTENANCE DOWN TIME IN HOURS</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-3">TOTAL TIME TO STREAM GEAR</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-4">TOTAL TIME TO RECOVER GEAR</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-5">TOTAL NUMBER OF TURNS</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-6">TOTAL TURN TIME</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-20</td><td class="name"><a href="#field-7">TURN SYSTEM</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-8">TOTAL TRANSIT TIME TO AND FROM OPAREA</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-5</td><td class="name"><a href="#field-9">EFFECTIVE TIME ON TASK IN THE LAP IN HOURS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">CHRON<span class="slash">/</span>255<span class="slash">/</span>12<span class="slash">/</span>24<span class="slash">/</span>48<span class="slash">/</span>256<span class="slash">/</span>800<span class="slash">/</span>MK104<span class="slash">/</span>64<span class="slash">/</span>0.2<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>HOURS SCHEDULED OFF-TASK</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">HOURS SCHEDULED OFF-TASK</span><p class="sub-desc">ENTER SCHEDULED OFF TASK TIME IN HOURS [0-999], FOR EXAMPLE: <code>"255"</code>. See table <a href="../ffirn/1047-1.0.html#fudn-15"><b>1047/15</b></a> a range [1 through 999]</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>MAINTENANCE DOWN TIME IN HOURS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">MAINTENANCE DOWN TIME IN HOURS</span><p class="sub-desc">IF USED, ENTER MAINTENANCE DOWN TIME GIVEN IN HOURS [0-999], FOR EXAMPLE: <code>"12"</code>. See table <a href="../ffirn/1047-1.0.html#fudn-18"><b>1047/18</b></a> a range [1 through 999]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>TOTAL TIME TO STREAM GEAR</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">TOTAL TIME TO STREAM GEAR</span><p class="sub-desc">IF USED, ENTER TOTAL TIME TO STREAM GEAR IN MINUTES [0-999], FOR EXAMPLE: <code>"24"</code>. See table <a href="../ffirn/1072-1.0.html#fudn-13"><b>1072/13</b></a> a range [1 through 999]</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>TOTAL TIME TO RECOVER GEAR</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">TOTAL TIME TO RECOVER GEAR</span><p class="sub-desc">IF USED, ENTER TOTAL TIME TO RECOVER GEAR IN MINUTES [0-999], FOR EXAMPLE: <code>"48"</code>. See table <a href="../ffirn/1072-1.0.html#fudn-14"><b>1072/14</b></a> a range [1 through 999]</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>TOTAL NUMBER OF TURNS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">TOTAL NUMBER OF TURNS</span><p class="sub-desc">IF USED, ENTER TOTAL NUMBER [1-999] OF TURNS, FOR EXAMPLE: <code>"256"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-186"><b>1044/186</b></a> a range [1 through 999]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>TOTAL TURN TIME</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">TOTAL TURN TIME</span><p class="sub-desc">IF USED, ENTER TOTAL TURN TIME IN MINUTES [1-999] (INCLUDE ONLY 180 DEGREES AT END OF TRACK), FOR EXAMPLE: <code>"800"</code>. See table <a href="../ffirn/1072-1.0.html#fudn-15"><b>1072/15</b></a> a range [1 through 999]</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>TURN SYSTEM</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-20</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">TURN SYSTEM</span><p class="sub-desc">IF USED, ENTER THE TURN SYSTEM IN USE [LITERAL], FOR EXAMPLE: <code>"MK104"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-183"><b>1022/183</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>TOTAL TRANSIT TIME TO AND FROM OPAREA</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">TOTAL TRANSIT TIME TO AND FROM OPAREA</span><p class="sub-desc">IF USED, ENTER THE TOTAL TRANSIT TIME TO AND FROM OPAREA IN MINUTES [1-999], FOR EXAMPLE: <code>"64"</code>. See table <a href="../ffirn/1072-1.0.html#fudn-16"><b>1072/16</b></a> a range [1 through 999]</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>EFFECTIVE TIME ON TASK IN THE LAP IN HOURS</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-5</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">EFFECTIVE TIME ON TASK IN THE LAP IN HOURS</span><p class="sub-desc">IF USED, ENTER EFFECTIVE TIME ON TASK IN THE LAP IN HOURS [0.1-999.9], FOR EXAMPLE: <code>"0.2"</code>. See table <a href="../ffirn/1047-1.0.html#fudn-20"><b>1047/20</b></a> a range [0.1 through 999.9] (1 to 1 decimal places)</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>MCMREP</td><td class="code">N012</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/CHRON%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

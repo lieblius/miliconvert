@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1237 · Type Of Graphic Shape</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1237 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1237</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">TYPE OF GRAPHIC SHAPE</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">THE SHAPE OF THE GRAPHIC TO BE DISPLAYED.</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (4)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-1">1</a></td><td><a href="#fudn-1">TYPE OF GRAPHIC SHAPE</a></td><td class="code">3-6</td><td>Individual</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">TYPE OF AIRSPACE SHAPE</a></td><td class="code">4-8</td><td>Individual</td><td>THE SHAPE OF THE AIRSPACE TO BE DISPLAYED.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-3">3</a></td><td><a href="#fudn-3">TYPE OF AAV LAUNCH SHAPE</a></td><td class="code">4-5</td><td>Individual</td><td>INDICATES WHETHER AMPHIBIOUS ASSAULT VEHICLES ARE TO BE LAUNCHED FROM A DEFINED GEOGRAPHIC TRACK OR FROM WITHIN A DEFINED ENCLOSED GEOGRAPHIC AREA.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-4">4</a></td><td><a href="#fudn-4">TYPE OF DESTINATION AREA SHAPE</a></td><td class="code">4-5</td><td>Individual</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-1"><summary><span class="fudn-title">Table 1237/1 - TYPE OF GRAPHIC SHAPE (3-6)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>TYPE OF GRAPHIC SHAPE (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>AREA</td><td>AREA</td><td>SEQUENCE OF GRID REF DESCRIBES AN AREA CLOCKWISE; THE FIRST FIELD MAY NOT BE REPEATED AT THE END TO CLOSE THE LINE.</td></tr><tr><td>ARROW</td><td>ARROW</td><td>THE FIRST GRID REF DESCRIBES THE BEGINNING (ARROW HEAD OR POINT) AND THE SECOND GRID REF DESCRIBES THE END OF THE ARROW.</td></tr><tr><td>ELLIPSE</td><td>ELL</td><td>THE FIRST REF DESCRIBES THE CENTER OF THE ELLIPSE; THE SECOND GRID REF DESCRIBES THE END OF THE SEMI-MAJOR AXIS; AND THE THIRD REF DESCRIBES THE END OF THE SEMI-MINOR AXIS OF THE ELLIPSE.</td></tr><tr><td>LINE</td><td>LINE</td><td>SEQUENCE OF GRID REF DESCRIBES A LINE FROM REAR TO FRONT AND FROM LEFT TO RIGHT FACING THE FRONT.</td></tr><tr><td>POINT</td><td>POINT</td><td>EACH GRID REF IS DISPLAYED AS A DOT.</td></tr><tr><td>SECTOR</td><td>SECTOR</td><td>THE FIRST REF DESCRIBES THE LEFT FORWARD EXTREMITY OF THE SECTOR, THE SECOND REF DESCRIBES THE CENTRE FORWARD, AND THE THIRD REF DESCRIBES THE RIGHT FORWARD EXTREMITY OF THE SECTOR.</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1237/2 - TYPE OF AIRSPACE SHAPE (4-8)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>TYPE OF AIRSPACE SHAPE (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>CIRCLE</td><td>CIRCLE</td><td>None</td></tr><tr><td>CORRIDOR</td><td>CORRIDOR</td><td>A SERIES OF POINTS WITH A EQUAL WIDTH EITHER SIDE OF CENTER LINE.</td></tr><tr><td>LINE</td><td>LINE</td><td>SEQUENCE OF GRID REF DESCRIBES A LINE FROM REAR TO FRONT AND FROM LEFT TO RIGHT FACING THE FRONT.</td></tr><tr><td>ORBIT</td><td>ORBIT</td><td>THE ORBIT IS MAINTAINED WITH EITHER LEFT OR RIGHT TURNS TO STAY WITHIN THE SPACE ALLOTTED.</td></tr><tr><td>POINT</td><td>POINT</td><td>EACH GRID REF IS DISPLAYED AS A DOT.</td></tr><tr><td>POLYARC</td><td>POLYARC</td><td>THE FIRST POINT IS THE POINT OF ORIGIN FOLLOWED BY A RADIUS WITH A BEGINNING AND ENDING RADIAL. THIS FORMS THE ARC. THE POLYGON PORTION IS DRAWN WITH A SEQUENCE OF POINTS THAT ARE TO BE PLOTTED CLOCKWISE.</td></tr><tr><td>POLYGON</td><td>POLYGON</td><td>A POLYGON CONTAINS AT LEAST THREE SIDES AND DRAWN CLOCKWISE. THE FIRST POINT AND THE LAST POINT ARE THE SAME. THE LAST POINT MAY BE OMITTED BUT IS UNDERSTOOD TO ENCLOSE THE SHAPE.</td></tr><tr><td>RADARC</td><td>RADARC</td><td>THE FIRST POINT IS THE POINT OF ORIGIN FOLLOWED BY AN INNER RADIUS (MAY BE EQUAL TO &quot;0&quot;) AND AN OUTER RADIUS.</td></tr><tr><td>TRACK</td><td>TRACK</td><td>SIMILAR TO A CORRIDOR EXCEPT THE WIDTH CAN VARY ON EITHER SIDE OF CENTER LINE AND CAN HAVE A SEPARATE ALTITUDE/ALTITUDE BLOCK.</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-3"><summary><span class="fudn-title">Table 1237/3 - TYPE OF AAV LAUNCH SHAPE (4-5)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>TYPE OF AAV LAUNCH SHAPE (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>AREA</td><td>AREA</td><td>SEQUENCE OF GRID REF DESCRIBES AN AREA CLOCKWISE; THE FIRST FIELD MAY NOT BE REPEATED AT THE END TO CLOSE THE LINE.</td></tr><tr><td>TRACK</td><td>TRACK</td><td>SIMILAR TO A CORRIDOR EXCEPT THE WIDTH CAN VARY ON EITHER SIDE OF CENTER LINE AND CAN HAVE A SEPARATE ALTITUDE/ALTITUDE BLOCK.</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-4"><summary><span class="fudn-title">Table 1237/4 - TYPE OF DESTINATION AREA SHAPE (4-5)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>TYPE OF DESTINATION AREA SHAPE (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>AREA</td><td>AREA</td><td>SEQUENCE OF GRID REF DESCRIBES AN AREA CLOCKWISE; THE FIRST FIELD MAY NOT BE REPEATED AT THE END TO CLOSE THE LINE.</td></tr><tr><td>POINT</td><td>POINT</td><td>EACH GRID REF IS DISPLAYED AS A DOT.</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>1</td><td>GRAPH</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>LOCATION</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>LOCDEST</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>LOCRDVU</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>LOCVEHI</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>PLACE</td><td>1.0</td><td>In Service</td></tr><tr><td>2</td><td>ACA</td><td>1.0</td><td>In Service</td></tr><tr><td>2</td><td>ACMID</td><td>1.0</td><td>In Service</td></tr><tr><td>3</td><td>AAVLNCH</td><td>1.0</td><td>In Service</td></tr><tr><td>4</td><td>DESTINAT</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">10 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">1</td><td>GRAPH</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>LOCATION</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>LOCDEST</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>LOCRDVU</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>LOCVEHI</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>PLACE</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">2</td><td>ACA</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">2</td><td>ACMID</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">3</td><td>AAVLNCH</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">4</td><td>DESTINAT</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><ul><li>STANAG 5621</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1237%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

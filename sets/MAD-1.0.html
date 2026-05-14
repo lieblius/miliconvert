@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAD · Magnetic Anomaly Detection Contact</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/MAD 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>MAD</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">MAGNETIC ANOMALY DETECTION CONTACT</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">MAD</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">5-5</td><td class="name"><a href="#field-1">MAGNETIC ANOMALY DETECTOR</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-2">INFLIGHT CHECK PERFORMED</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-3">OPERATIONAL FIGURE OF MERIT PERFORMED</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-4">ALPHA INDEX NUMBER</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-5">MAGNETIC ANOMALY DETECTOR SENSOR SETTING</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-5</td><td class="name"><a href="#field-6">MAD OPERATIONAL EFFECTIVENESS AREA</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-7</td><td class="name"><a href="#field-7">ALTITUDE IN FEET OR METRES</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-4</td><td class="name"><a href="#field-8">AIRCRAFT RUN-IN HEADING, DEGREES TRUE</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-7</td><td class="name"><a href="#field-9">REPORTED DEPTH, FEET OR METRES, DECIMAL PERMITTED</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">MAD<span class="slash">/</span>ASQ81<span class="slash">/</span>Y<span class="slash">/</span>Y<span class="slash">/</span>AI9<span class="slash">/</span>1<span class="slash">/</span>029<span class="slash">/</span>200M<span class="slash">/</span>320T<span class="slash">/</span>30M<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>MAGNETIC ANOMALY DETECTOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 5-5</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">MAGNETIC ANOMALY DETECTOR</span><p class="sub-desc">ENTER THE TYPE OF ANOMALY DETECTOR (MAD) SYSTEM INSTALLED, FOR EXAMPLE: <code>"ASQ81"</code>. See table <a href="../ffirn/1434-1.0.html#fudn-4"><b>1434/4</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>INFLIGHT CHECK PERFORMED</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">INFLIGHT CHECK PERFORMED</span><p class="sub-desc">INDICATE WHETHER OF NOT THE INFLIGHT CHECK WAS PERFORMED, FOR EXAMPLE: <code>"Y"</code>. See table <a href="../ffirn/1359-1.0.html#fudn-11"><b>1359/11</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>OPERATIONAL FIGURE OF MERIT PERFORMED</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">OPERATIONAL FIGURE OF MERIT PERFORMED</span><p class="sub-desc">REPORT WHETHER OPERATIONAL FIGURE OF MERIT WAS PERFORMED, FOR EXAMPLE: <code>"Y"</code>. See table <a href="../ffirn/1359-1.0.html#fudn-12"><b>1359/12</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>ALPHA INDEX NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">ALPHA INDEX NUMBER</span><p class="sub-desc">ENTER THE ALPHA INDEX VALUE, EXPRESSED AS <code>"AI"</code> PLUS ONE TO TWO NUMERALS, FOR EXAMPLE: <code>"AI50"</code>. See table <a href="../ffirn/2298-1.0.html"><b>2298</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>MAGNETIC ANOMALY DETECTOR SENSOR SETTING</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">MAGNETIC ANOMALY DETECTOR SENSOR SETTING</span><p class="sub-desc">ENTER THE MAD EQUIPMENT SENSE SETTING VALUE IN THE RANGE 1 - 99, FOR EXAMPLE: <code>"1"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-38"><b>1012/38</b></a> a range [1 through 99]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>MAD OPERATIONAL EFFECTIVENESS AREA</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-5</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">MAD OPERATIONAL EFFECTIVENESS AREA</span><p class="sub-desc">ENTER A DESIGNATION FOR THE MAD OPERATIONAL EFFECTIVENESS AREA, FOR EXAMPLE: <code>"029"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-86"><b>1012/86</b></a> a range [0 through 99999]</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>ALTITUDE IN FEET OR METRES</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-7</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">ALTITUDE IN FEET OR METRES</span><p class="sub-desc">ENTER THE AIRCRAFT ALTITUDE IN FEET OR METRES, EXPRESSED AS ONE TO FIVE NUMERALS PLUS UNIT OF LINEAR MEASUREMENTS, FOR EXAMPLE: <code>"320FT"</code>. See table <a href="../ffirn/2279-1.0.html"><b>2279</b></a> which is a composite</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>AIRCRAFT RUN-IN HEADING, DEGREES TRUE</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-4</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">AIRCRAFT RUN-IN HEADING, DEGREES TRUE</span><p class="sub-desc">ENTER THE AIRCRAFT HEADING AT TIME OF MAD CONTACT IN DEGREES TRUE, EXPRESSED AS THREE NUMERALS PLUS <code>"T"</code>, FOR EXAMPLE: <code>"235T"</code>. See table <a href="../ffirn/2255-1.0.html"><b>2255</b></a> which is a composite</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>REPORTED DEPTH, FEET OR METRES, DECIMAL PERMITTED</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-7</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">REPORTED DEPTH, FEET OR METRES, DECIMAL PERMITTED</span><p class="sub-desc">ENTER THE REPORTED DEPTH OF SUBMARINE, EXPRESSED IN FEET OR METRES (DECIMAL PERMITTED), FOLLOWED BY THE UNIT OF MEASUREMENT, FOR EXAMPLE: <code>"30M"</code>. See table <a href="../ffirn/2264-1.0.html"><b>2264</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>PURPLE</td><td class="code">N024</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/MAD%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

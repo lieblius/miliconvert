@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VEHIDATA · Vehicle Recovery And Evacuation Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/VEHIDATA 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>VEHIDATA</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">VEHICLE RECOVERY AND EVACUATION DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">VEHIDATA</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-8</td><td class="name"><a href="#field-1">REQUEST NUMBER</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-10</td><td class="name"><a href="#field-2">VEHICLE MAKE</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-3">VEHICLE TYPE</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-25</td><td class="name"><a href="#field-4">VEHICLE REGISTRATION MARK</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-5">CAPABILITY OF VEHICLE TO BE TOWED</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-10</td><td class="name"><a href="#field-6">RECOVERY OR EVACUATION REQUIREMENT</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-7">CREW AVAILABLE</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-8">VEHICLE REPAIRABILITY</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">VEHIDATA<span class="slash">/</span>A1124<span class="slash">/</span>GM<span class="slash">/</span>HUMVEE<span class="slash">/</span>24-D2BDE-30<span class="slash">/</span>D<span class="slash">/</span>RECV<span class="slash">/</span>Y<span class="slash">/</span>BR<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>REQUEST NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-8</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">REQUEST NUMBER</span><p class="sub-desc">ENTER THE VEHICLE RECOVERY OR EVACUATION REQUEST IDENTIFIER, FOR EXAMPLE: <code>"A1124"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-147"><b>1012/147</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>VEHICLE MAKE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-10</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">VEHICLE MAKE</span><p class="sub-desc">ENTER THE VEHICLE MAKE IDENTIFIER, FOR EXAMPLE: <code>"GM"</code>. See table <a href="../ffirn/1566-1.0.html#fudn-3"><b>1566/3</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>VEHICLE TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">VEHICLE TYPE</span><p class="sub-desc">ENTER THE VEHICLE TYPE IDENTIFIER, FOR EXAMPLE: <code>"HUMVEE"</code>. See table <a href="../ffirn/1566-1.0.html#fudn-4"><b>1566/4</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>VEHICLE REGISTRATION MARK</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-25</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">VEHICLE REGISTRATION MARK</span><p class="sub-desc">ENTER THE VEHICLE REGISTRATION MARK(S) IDENTIFIER, FOR EXAMPLE: <code>"24D-2BDE-30"</code>. See table <a href="../ffirn/1566-1.0.html#fudn-2"><b>1566/2</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>CAPABILITY OF VEHICLE TO BE TOWED</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">CAPABILITY OF VEHICLE TO BE TOWED</span><p class="sub-desc">ENTER THE VECHICLE TOWING CATEGORY, FOR EXAMPLE: <code>"D"</code>. See table <a href="../ffirn/1114-1.0.html#fudn-3"><b>1114/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>RECOVERY OR EVACUATION REQUIREMENT</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-10</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">RECOVERY OR EVACUATION REQUIREMENT</span><p class="sub-desc">ENTER THE VEHICLE RECOVERY/EVACUATION REQUIRED SERVICES INDICATOR, FOR EXAMPLE: <code>"RECV"</code>. See table <a href="../ffirn/1299-1.0.html#fudn-4"><b>1299/4</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>CREW AVAILABLE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">CREW AVAILABLE</span><p class="sub-desc">ENTER THE INDICATOR CREW AVAILABILITY, FOR EXAMPLE: <code>"Y"</code>. See table <a href="../ffirn/1359-1.0.html#fudn-14"><b>1359/14</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>VEHICLE REPAIRABILITY</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">VEHICLE REPAIRABILITY</span><p class="sub-desc">ENTER THE VEHICLE CONDITION, FOR EXAMPLE: <code>"BR"</code>. See table <a href="../ffirn/1567-1.0.html#fudn-1"><b>1567/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>BATRECEVACREQ</td><td class="code">A017</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>BATRECEVACTASK</td><td class="code">A018</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/VEHIDATA%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1RADIODA · Radio Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/1RADIODA 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>1RADIODA</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">RADIO DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">1RADIODA</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-10</td><td class="name"><a href="#field-1">TYPE OF RADIO EQUIPMENT</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-2">NUMBER OF ITEMS OF RADIO EQUIPMENT</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-3">TRANSMISSION BAND</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-4">EMISSION TYPE</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-14</td><td class="name"><a href="#field-5">FREQUENCY SEPARATION</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-14</td><td class="name"><a href="#field-6">FREQUENCY LIMITATION</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">1RADIODA</span>
+<span class="row"><span class="slash">/</span>TYPE <span class="slash">/</span>NO<span class="slash">/</span>BAND<span class="slash">/</span>EMISSION<span class="slash">/</span>FREQ-SEP <span class="slash">/</span>FREQ-LIM</span>
+<span class="row"><span class="slash">/</span>TRANSMIT <span class="slash">/</span> 5<span class="slash">/</span>HF <span class="slash">/</span>J3E <span class="slash">/</span> 0.5MHZ<span class="slash">/</span>1-2MHZ</span>
+<span class="row"><span class="slash">/</span>TRANSCEIVE<span class="slash">/</span> 4<span class="slash">/</span>UHF <span class="slash">/</span>A2E <span class="slash">/</span> -<span class="slash">/</span>-<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>TYPE OF RADIO EQUIPMENT</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-10</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">TYPE OF RADIO EQUIPMENT</span><p class="sub-desc">ENTER THE CODE FOR THE TYPE OF RADIO EQUIPMENT IN THE CORRECT ORDER, FOR EXAMPLE: <code>"TRANSMIT"</code>. See table <a href="../ffirn/1135-1.0.html#fudn-17"><b>1135/17</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>NUMBER OF ITEMS OF RADIO EQUIPMENT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">NUMBER OF ITEMS OF RADIO EQUIPMENT</span><p class="sub-desc">ENTER THE NUMBER OF ITEMS OF RADIO EQUIPMENT SPECIFIED IN FIELD 1, FOR EXAMPLE: <code>"5"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-231"><b>1044/231</b></a> a range [1 through 99]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>TRANSMISSION BAND</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">TRANSMISSION BAND</span><p class="sub-desc">ENTER THE TRANSMISSION BAND, FOR EXAMPLE: <code>"UHF"</code>. See table <a href="../ffirn/1175-1.0.html#fudn-3"><b>1175/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>EMISSION TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><p class="field-summary">ENTER THE EMISSION TYPE USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">DESIGNATION OF EMISSIONS</span><p class="sub-desc">THE DESIGNATION OF EMISSIONS AS LISTED IN ACP 176 NS-1 PARA 502, FOR EXAMPLE: <code>"J3E"</code>. See table <a href="../ffirn/1621-1.0.html#fudn-1"><b>1621/1</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">CRYSTAL RADIO CODE</span><p class="sub-desc">IF A CRYSTAL RADIO ENTER: <code>"XTAL"</code>. See table <a href="../ffirn/1181-1.0.html#fudn-5"><b>1181/5</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>FREQUENCY SEPARATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-14</span></header><p class="field-summary">ENTER THE FREQUENCY SEPARATION USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">FREQUENCY SEPARATION, KILOHERTZ OR MEGAHERTZ</span><p class="sub-desc">THE FREQUENCY AND THE UNIT OF FREQUENCY MEASUREMENT, FOR EXAMPLE: <code>"500KHZ"</code>. See table <a href="../ffirn/2385-1.0.html"><b>2385</b></a> which is a composite</p></div><div class="subfield" id="field-5b"><span class="sub-id">5B</span><span class="sub-name">FREQUENCY SEPARATION IN PERCENTAGE <span class="code">PCT</span></span><p class="sub-desc">ENTER FIELD DESCRIPTOR <code>"PCT:"</code> FOLLOWED BY THE FREQUENCY SEPARATION AS A PERCENTAGE, FOR EXAMPLE: <code>"PCT:1"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-34"><b>1064/34</b></a> a range [0 through 99]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>FREQUENCY LIMITATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-14</span></header><p class="field-summary">ENTER THE FREQUENCY LIMITATION USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">FREQUENCY LIMITATION, KILOHERTZ OR MEGAHERTZ</span><p class="sub-desc">A SINGLE FREQUENCY IN MHZ OR KHZ WHICH CANNOT BE USED, FOR EXAMPLE: 1234.500KHZ". See table <a href="../ffirn/2385-1.0.html"><b>2385</b></a> which is a composite</p></div><div class="subfield" id="field-6b"><span class="sub-id">6B</span><span class="sub-name">BAND LIMITATIONS</span><p class="sub-desc">THE LOWER AND UPPER FREQUENCY IN MHZ OR KHZ WHICH CANNOT BE USED, FOR EXAMPLE: <code>"250-500KHZ"</code>. See table <a href="../ffirn/2377-1.0.html"><b>2377</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>USE AN AMPN SET TO EXPLAIN ADDITIONAL FREQUENCY SEPARATIONS OR LIMITATIONS AND TO INDICATE CRYSTAL FREQUENCIES AND POWER LIMITATIONS, IF NECESSARY.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPSTAT UNIT</td><td class="code">N016</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/1RADIODA%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

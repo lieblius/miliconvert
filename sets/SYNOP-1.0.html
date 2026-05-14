@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SYNOP · Flight Synopsis</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/SYNOP 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>SYNOP</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">FLIGHT SYNOPSIS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">SYNOP</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-6</td><td class="name"><a href="#field-1">ON-STATION CONTACT</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-6</td><td class="name"><a href="#field-2">INITIAL CONTACT</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-6</td><td class="name"><a href="#field-3">BEST CONTACT</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-6</td><td class="name"><a href="#field-4">OFF-STATION CONTACT</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-5">INITIAL SEARCH AREA</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">7-7</td><td class="name"><a href="#field-6">SWAP TIME</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-22</td><td class="name"><a href="#field-7">SEARCH AREA ORIGIN</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-4</td><td class="name"><a href="#field-8">BEARING OR SEMI-MAJOR AXIS ORIENTATION</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-6</td><td class="name"><a href="#field-9">RADIUS OR SEMI-MAJOR AXIS LENGTH</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-6</td><td class="name"><a href="#field-10">BEARING ERROR OR SEMI-MINOR AXIS LENGTH</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">SYNOP<span class="slash">/</span>SRCH<span class="slash">/</span>ESM<span class="slash">/</span>VISUAL<span class="slash">/</span>CPA<span class="slash">/</span>B<span class="slash">/</span>012345Z<span class="slash">/</span>4520.3500N-02126.1500E<span class="slash">/</span>235T</span>
+<span class="row"><span class="slash">/</span>25NM<span class="slash">/</span>30<span class="term">//</span></span>
+<span class="row">SYNOP<span class="slash">/</span>CZ<span class="slash">/</span>PASONO<span class="slash">/</span>MAD<span class="slash">/</span>CPA<span class="slash">/</span>E<span class="slash">/</span>012345Z<span class="slash">/</span>4520.3500N-02126.1500E<span class="slash">/</span>AXIS:125T</span>
+<span class="row"><span class="slash">/</span>AXIS:133NM<span class="slash">/</span>AXIS:98NM<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>ON-STATION CONTACT</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-6</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">ON-STATION CONTACT</span><p class="sub-desc">REPORT <code>"SRCH"</code> (SEARCH) IF NO TURNOVER IS RECEIVED WHEN ARRIVING ON STATION OR IF TURNOVER INFORMATION IS MORE THAN 1 HOUR OLD. USE OTHER ENTRIES IF THE AIRCRAFT ARRIVING RECEIVES A TURNOVER FROM THE AIRCRAFT DEPARTING, FOR EXAMPLE: <code>"VISUAL"</code>. See table <a href="../ffirn/1470-1.0.html#fudn-2"><b>1470/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>INITIAL CONTACT</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-6</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">INITIAL CONTACT</span><p class="sub-desc">ENTER THE INITIAL CONTACT CODE, FOR EXAMPLE: <code>"DP"</code>. See table <a href="../ffirn/1470-1.0.html#fudn-3"><b>1470/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>BEST CONTACT</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-6</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">BEST CONTACT</span><p class="sub-desc">ENTER THE BEST CONTACT CODE, FOR EXAMPLE: <code>"CPA"</code>. See table <a href="../ffirn/1470-1.0.html#fudn-4"><b>1470/4</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>OFF-STATION CONTACT</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-6</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">OFF-STATION CONTACT</span><p class="sub-desc">ENTER THE OFF STATION CONTACT CODE, FOR EXAMPLE: <code>"CPA"</code>. See table <a href="../ffirn/1470-1.0.html#fudn-5"><b>1470/5</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>INITIAL SEARCH AREA</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">INITIAL SEARCH AREA</span><p class="sub-desc">INDICATE THE SOURCE FOR THE INITIAL SEARCH AREA IF THE ENTRY FOR FIELD 1 IS <code>"SRCH"</code> OR <code>"NC"</code>, FOR EXAMPLE: <code>"E"</code>. IF REPORTED AS <code>"P"</code> (NON-ISSS PROBABILITY AREA) OR <code>"N"</code> (RANDOM SEARCH OR BARRIER), AN AMPN SET MUST FOLLOW THE SYNOP SET TO INDICATE THE SOURCE FOR THE INITIAL SEARCH AREA OR THE BASIS FOR THE RANDOM SEARCH. See table <a href="../ffirn/1398-1.0.html#fudn-1"><b>1398/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>SWAP TIME</h3><span class="field-meta"><span class="chip chip-o">O</span> 7-7</span></header><p class="field-summary">THE STATION SWAP TIME.</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">DAY-TIME OF SWAP</span><p class="sub-desc">ENTER THE DAY-TIME, FOR EXAMPLE: <code>"221345Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>SEARCH AREA ORIGIN</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-22</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OF THE ORIGIN OR BEARING ORIGIN OF THE SEARCH AREA.</p><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-7b"><span class="sub-id">7B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-7c"><span class="sub-id">7C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-7d"><span class="sub-id">7D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-7e"><span class="sub-id">7E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-7f"><span class="sub-id">7F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>BEARING OR SEMI-MAJOR AXIS ORIENTATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-4</span></header><p class="field-summary">THE LINE BEARING OR THE BEARING OF THE SEMI-MAJOR AXIS OF AN ELLIPSE, DEPENDING ON THE ENTRY IN FIELD 5, &quot;E&quot; OR &quot;B&quot;.</p><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">BEARING, DEGREES TRUE</span><p class="sub-desc">ENTER THE BEARING IN DEGREES TRUE (T) FROM THE BEARING ORIGIN TO THE TARGET OF INTEREST BY USING THREE NUMERALS PLUS <code>"T"</code>, FOR EXAMPLE: <code>"235T"</code>. See table <a href="../ffirn/2253-1.0.html"><b>2253</b></a> which is a composite</p></div><div class="subfield" id="field-8b"><span class="sub-id">8B</span><span class="sub-name">SEMI-MAJOR AXIS ORIENTATION, DEGREES TRUE <span class="code">AXIS</span></span><p class="sub-desc">ENTER <code>"AXIS:"</code> FOLLOWED BY THE BEARING OF THE SEMI-MAJOR AXIS EXPRESSED AS THREE NUMERALS PLUS <code>"T"</code>, FOR EXAMPLE: <code>"AXIS:125T"</code>. See table <a href="../ffirn/2256-1.0.html"><b>2256</b></a> which is a composite</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>RADIUS OR SEMI-MAJOR AXIS LENGTH</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-6</span></header><p class="field-summary">THE LENGTH OF THE SEMI-MAJOR AXIS, OR RADIUS OF THE PROBABILITY AREA, DEPENDING ON THE ENTRY IN FIELD 5, &quot;E&quot;, &quot;B&quot;, OR &quot;P&quot;.</p><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">SEMI-MAJOR AXIS LENGTH, NAUTICAL MILES <span class="code">AXIS</span></span><p class="sub-desc">ENTER <code>"AXIS:"</code> FOLLOWED BY THE LENGTH OF THE SEMI-MAJOR AXIS EXPRESSED AS THREE OR FEWER SIGNIFICANT DIGITS PLUS AN OPTIONAL DECIMAL POINT PLUS <code>"NM"</code> (NAUTICAL MILES), FOR EXAMPLE: <code>"AXIS:133NM"</code>. See table <a href="../ffirn/2280-1.0.html"><b>2280</b></a> which is a composite</p></div><div class="subfield" id="field-9b"><span class="sub-id">9B</span><span class="sub-name">RADIUS, NAUTICAL MILES</span><p class="sub-desc">ENTER THE ZONE RADIUS FROM THE ORIGIN AND UNIT OF MEASUREMENT, FOR EXAMPLE: <code>"25NM"</code>. See table <a href="../ffirn/2276-1.0.html"><b>2276</b></a> which is a composite</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>BEARING ERROR OR SEMI-MINOR AXIS LENGTH</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-6</span></header><p class="field-summary">THE LENGTH OF SEMI-MINOR AXIS OR VALUE OF THE BEARING ERROR OF A LINE OF BEARING (LOB) OR SECTOR HALF-WIDTH DISTANCE IN NAUTICAL MILES DEPENDING ON THE ENTRY IN FIELD 5.</p><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">SEMI-MINOR AXIS LENGTH, NAUTICAL MILES <span class="code">AXIS</span></span><p class="sub-desc">ENTER <code>"AXIS:"</code> FOLLOWED BY THE LENGTH OF SEMI-MINOR AXIS EXPRESSED AS THREE OR FEWER SIGNIFICANT DIGITS PLUS AN ADDITIONAL OPTIONAL DECIMAL POINT PLUS <code>"NM"</code> (NAUTICAL MILES), FOR EXAMPLE: <code>"AXIS:123NM"</code>. See table <a href="../ffirn/2280-1.0.html"><b>2280</b></a> which is a composite</p></div><div class="subfield" id="field-10b"><span class="sub-id">10B</span><span class="sub-name">BEARING ERROR</span><p class="sub-desc">ENTER THE ERROR IN MEASUREMENT ASSOCIATED WITH READING OF BEARINGS, EXPRESSED AS DEGREES (DEG), FOR EXAMPLE: <code>"45"</code>. See table <a href="../ffirn/1391-1.0.html#fudn-1"><b>1391/1</b></a> which is an alphanumeric range</p></div><div class="subfield" id="field-10c"><span class="sub-id">10C</span><span class="sub-name">SECTOR HALF-WIDTH DISTANCE, NAUTICAL MILES</span><p class="sub-desc">ENTER THE SECTOR HALF WIDTH DISTANCE EXPRESSED AS THREE OR FEWER SIGNIFICANT DIGITS PLUS AN OPTIONAL DECIMAL POINT PLUS <code>"NM"</code> (NAUTICAL MILES), FOR EXAMPLE: <code>"122.4NM"</code> See table <a href="../ffirn/2280-1.0.html"><b>2280</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>PURPLE</td><td class="code">N024</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/SYNOP%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

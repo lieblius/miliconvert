@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHYSIND · Physical Characteristics Of An Individual</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/PHYSIND 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>PHYSIND</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">PHYSICAL CHARACTERISTICS OF AN INDIVIDUAL</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">PHYSIND</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-1">PHOTO AVAILABLE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-4</td><td class="name"><a href="#field-2">HEIGHT OF PERSON IN METRES</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-3">WEIGHT OF PERSON IN KILOGRAMS</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-4">COLOUR OF EYES</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-5">COLOUR OF HAIR</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-68</td><td class="name"><a href="#field-6">COMMENTS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">PHYSIND<span class="slash">/</span>Y<span class="slash">/</span>1.82<span class="slash">/</span>76<span class="slash">/</span>BLUE<span class="slash">/</span>PINK<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>PHOTO AVAILABLE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">PHOTO AVAILABLE</span><p class="sub-desc">THE VALUE GIVEN IN THIS FIELD INDICATES WHETHER A PHOTO OF THE INDIVIDUAL IS AVAILABLE OR NOT, FOR EXAMPLE: <code>"Y"</code>. See table <a href="../ffirn/1359-1.0.html#fudn-26"><b>1359/26</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>HEIGHT OF PERSON IN METRES</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-4</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">HEIGHT OF PERSON IN METRES</span><p class="sub-desc">INDICATES THE MEASUREMENT OF THE STATURE OF THE INDIVIDUAL IN METRES [0.55 TO 2.55], FOR EXAMPLE: <code>"1.82"</code>. See table <a href="../ffirn/1651-1.0.html#fudn-13"><b>1651/13</b></a> a range [0.00 through 2.99] (2 to 2 decimal places)</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>WEIGHT OF PERSON IN KILOGRAMS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">WEIGHT OF PERSON IN KILOGRAMS</span><p class="sub-desc">INDICATES THE MEASUREMENT OF THE WEIGHT OF THE INDIVIDUAL IN KILOGRAMS [20 TO 200], FOR EXAMPLE: <code>"76"</code>. See table <a href="../ffirn/1194-1.0.html#fudn-4"><b>1194/4</b></a> a range [0 through 500]</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>COLOUR OF EYES</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">COLOUR OF EYES</span><p class="sub-desc">INDICATES THE PREDOMINANT COLOUR OF THE INDIVIDUAL'S EYES, FOR EXAMPLE: <code>"BLUE"</code>. See table <a href="../ffirn/1138-1.0.html#fudn-11"><b>1138/11</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>COLOUR OF HAIR</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">COLOUR OF HAIR</span><p class="sub-desc">INDICATES THE PREDOMINANT COLOUR OF THE INDIVIDUAL'S HAIR, FOR EXAMPLE: <code>"PINK"</code>. See table <a href="../ffirn/1138-1.0.html#fudn-12"><b>1138/12</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>COMMENTS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-68</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">COMMENTS</span><p class="sub-desc">THIS FIELD ALLOWS THE RECORDING OF ANY OTHER DATA [LITERAL] WHICH IS NOT ALREADY COVERED IN THE SPECIFIC FIELDS IN THIS SET, FOR EXAMPLE: "(REMARKS IN FREE TEXT UP TO 68 CHARACTERS)". See table <a href="../ffirn/1357-1.0.html#fudn-1"><b>1357/1</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>PWPERSREC</td><td class="code">J116</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/PHYSIND%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

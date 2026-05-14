@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8TIMEAMP · Time Amplification</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/8TIMEAMP 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>8TIMEAMP</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">TIME AMPLIFICATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">8TIMEAMP</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-8</td><td class="name"><a href="#field-1">MISSION NUMBER</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-8</td><td class="name"><a href="#field-2">ACTIVITY TYPE</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">3-6</td><td class="name"><a href="#field-3">TIME DESIGNATOR ACTIVITY TYPE</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-7</td><td class="name"><a href="#field-4">RELATIVE TIME ACTIVITY TYPE</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-8</td><td class="name"><a href="#field-5">TYPE OF ACTIVITY</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">3-6</td><td class="name"><a href="#field-6">TIME DESIGNATOR TYPE OF ACTIVITY</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-7</td><td class="name"><a href="#field-7">RELATIVE TIME TYPE OF ACTIVITY</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-11</td><td class="name"><a href="#field-8">TIME AMPLIFICATION COMMENT</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">8TIMEAMP</span>
+<span class="row"><span class="slash">/</span>MSNNO <span class="slash">/</span>ACTTYP <span class="slash">/</span>TMEDES<span class="slash">/</span>TIME <span class="slash">/</span>ACTTYP <span class="slash">/</span>TMEDES<span class="slash">/</span>TIME <span class="slash">/</span>CMNT</span>
+<span class="row"><span class="slash">/</span>2T531 <span class="slash">/</span>AIRINT <span class="slash">/</span>NLT <span class="slash">/</span> 0620<span class="slash">/</span>MOPUP <span class="slash">/</span>ATKE <span class="slash">/</span>220710Z<span class="slash">/</span>-</span>
+<span class="row"><span class="slash">/</span>MISS532 <span class="slash">/</span>OCA <span class="slash">/</span>NLT <span class="slash">/</span> 0720<span class="slash">/</span>JAM <span class="slash">/</span>TFT <span class="slash">/</span>220810Z<span class="slash">/</span>-</span>
+<span class="row"><span class="slash">/</span>8N2315 <span class="slash">/</span>ESCORT <span class="slash">/</span>ATKE <span class="slash">/</span> 0820<span class="slash">/</span>INTCEPT <span class="slash">/</span>RDZTME<span class="slash">/</span>220910Z<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>MISSION NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-8</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">MISSION NUMBER</span><p class="sub-desc">ENTER THE MISSION NUMBER, FOR EXAMPLE: <code>"SA155"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-69"><b>1012/69</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>ACTIVITY TYPE</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-8</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">ACTIVITY TYPE</span><p class="sub-desc">ENTER THE ACTIVITY TYPE, FOR EXAMPLE: <code>"AMPH"</code>. See table <a href="../ffirn/1299-1.0.html#fudn-1"><b>1299/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>TIME DESIGNATOR ACTIVITY TYPE</h3><span class="field-meta"><span class="chip chip-c">C</span> 3-6</span></header><p class="field-summary">CAN ONLY BE USED IN CONJUNCTION WITH RELATIVE TIME.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">TIME DESIGNATOR</span><p class="sub-desc">ENTER THE TIME DESIGNATOR, FOR EXAMPLE: <code>"LCHTME"</code>. See table <a href="../ffirn/1144-1.0.html#fudn-3"><b>1144/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>RELATIVE TIME ACTIVITY TYPE</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-7</span></header><p class="field-summary">ENTER TIME USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">RELATIVE TIME (HOUR-MINUTE)</span><p class="sub-desc">ENTER THE RELATIVE TIME, IN HOURS AND MINUTES, FOR EXAMPLE: <code>"0520"</code>. See table <a href="../ffirn/2014-1.0.html"><b>2014</b></a> which is a composite</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">DAY-TIME OF ACTIVITY</span><p class="sub-desc">RELATIVE TIME, ACTIVITY DAY-TIME, FOR EXAMPLE: <code>"182245Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>TYPE OF ACTIVITY</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-8</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">TYPE OF ACTIVITY</span><p class="sub-desc">ENTER THE TYPE OF ACTIVITY, FOR EXAMPLE: <code>"MINECLR"</code>. See table <a href="../ffirn/1299-1.0.html#fudn-8"><b>1299/8</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>TIME DESIGNATOR TYPE OF ACTIVITY</h3><span class="field-meta"><span class="chip chip-c">C</span> 3-6</span></header><p class="field-summary">CAN ONLY BE USED IN CONJUNCTION WITH RELATIVE TIME.</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">TIME DESIGNATOR</span><p class="sub-desc">ENTER TIME DESIGNATOR, FOR EXAMPLE: <code>"LCHTME"</code>. See table <a href="../ffirn/1144-1.0.html#fudn-3"><b>1144/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>RELATIVE TIME TYPE OF ACTIVITY</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-7</span></header><p class="field-summary">ENTER TIME USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">RELATIVE TIME (HOUR-MINUTE)</span><p class="sub-desc">ENTER THE RELATIVE TIME IN HOURS AND MINUTES, FOR EXAMPLE: <code>"0540"</code>. See table <a href="../ffirn/2014-1.0.html"><b>2014</b></a> which is a composite</p></div><div class="subfield" id="field-7b"><span class="sub-id">7B</span><span class="sub-name">DAY-TIME OF ACTIVITY</span><p class="sub-desc">ENTER THE RELATIVE TIME, ACTIVITY DAY-TIME, FOR EXAMPLE: <code>"051555Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>TIME AMPLIFICATION COMMENT</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-11</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">TIME AMPLIFICATION COMMENT</span><p class="sub-desc">ENTER COMMENTS IN FREE TEXT, FOR EXAMPLE: <code>"AALRTB"</code>. See table <a href="../ffirn/1357-1.0.html#fudn-11"><b>1357/11</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]FG,AFS3 RP ([^]FG,AFS4 @) [^]FG,AFS6 RP ([^]FG,AFS7 @)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>-</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>SARSIT</td><td class="code">J014</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/8TIMEAMP%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TGTSPEC · Target Additional Specification</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/TGTSPEC 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>TGTSPEC</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">TARGET ADDITIONAL SPECIFICATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">TGTSPEC</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-4</td><td class="name"><a href="#field-1">MAIN DIRECTION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-4</td><td class="name"><a href="#field-2">SPEED QUALIFIER</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-20</td><td class="name"><a href="#field-3">DESCRIPTION OF MOVEMENT PATTERN</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-20</td><td class="name"><a href="#field-4">DESCRIPTION OF CAMOUFLAGE EMPLOYED</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-20</td><td class="name"><a href="#field-5">DESCRIPTION OF DECEPTION EMPLOYED</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-30</td><td class="name"><a href="#field-6">TYPE OF CONCEALMENT</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-1</td><td class="name"><a href="#field-7">DEGREE OF TARGET MASKING</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-3</td><td class="name"><a href="#field-8">KEYPOINT QUALITY INDICATOR</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-38</td><td class="name"><a href="#field-9">EQUIPMENT OR MATERIAL LOADED</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">TGTSPEC<span class="slash">/</span>180T<span class="slash">/</span>SLOW<span class="slash">/</span>REGULAR<span class="slash">/</span>FOLIAGE<span class="slash">/</span>DISRUPTIVE<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>MAIN DIRECTION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-4</span></header><p class="field-summary">IF USED, ENTER MAIN DIRECTION OF TARGET OR EQUIPMENT MOVEMENT IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">TARGET COURSE IN DEGREES</span><p class="sub-desc">ENTER THE TARGET COURSE IN DEGREES [000-359] FOLLOWED BY A ONE LETTER CODE INDICATING THE ANGULAR MEASUREMENT REFERENCE, FOR EXAMPLE: <code>"180T"</code>. See table <a href="../ffirn/2065-1.0.html"><b>2065</b></a> which is a composite</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">DIRECTION OF MOVEMENT (COMPASS POINT)</span><p class="sub-desc">ENTER THE DIRECTION OF MOVEMENT (COMPASS POINT), FOR EXAMPLE: <code>"SSW"</code>. See table <a href="../ffirn/1161-1.0.html#fudn-1"><b>1161/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>SPEED QUALIFIER</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-4</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">SPEED QUALIFIER</span><p class="sub-desc">ENTER DESCRIPTION WHICH QUALIFIES SPEED OF THE TARGET, FOR EXAMPLE: <code>"SLOW"</code>. See table <a href="../ffirn/1672-1.0.html#fudn-1"><b>1672/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>DESCRIPTION OF MOVEMENT PATTERN</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-20</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">DESCRIPTION OF MOVEMENT PATTERN</span><p class="sub-desc">ENTER PATTERN TYPE OF MOVEMENT AS A LITERAL [1-20X], FOR EXAMPLE: <code>"REGULAR"</code>. See table <a href="../ffirn/1363-1.0.html#fudn-38"><b>1363/38</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>DESCRIPTION OF CAMOUFLAGE EMPLOYED</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-20</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">DESCRIPTION OF CAMOUFLAGE EMPLOYED</span><p class="sub-desc">ENTER DESCRIPTION OF CAMOUFLAGE EMPLOYED BY TARGET, LITERAL ENTRY [1-20X], FOR EXAMPLE: <code>"FOLIAGE"</code>. See table <a href="../ffirn/1363-1.0.html#fudn-36"><b>1363/36</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>DESCRIPTION OF DECEPTION EMPLOYED</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-20</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">DESCRIPTION OF DECEPTION EMPLOYED</span><p class="sub-desc">ENTER DESCRIPTION OF DECEPTION EMPLOYED BY TARGET, LITERAL ENTRY [1-20X], FOR EXAMPLE: <code>"DISRUPTIVE"</code>. See table <a href="../ffirn/1363-1.0.html#fudn-37"><b>1363/37</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>TYPE OF CONCEALMENT</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-30</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">TYPE OF CONCEALMENT</span><p class="sub-desc">ENTER TYPE OF CONCEALMENT EMPLOYED, LITERAL ENTRY [1-30X], FOR EXAMPLE: <code>"STRUCTURAL"</code>. See table <a href="../ffirn/1668-1.0.html#fudn-3"><b>1668/3</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>DEGREE OF TARGET MASKING</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-1</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">DEGREE OF TARGET MASKING</span><p class="sub-desc">ENTER DEGREE THAT TARGET IS MASKED, FOR EXAMPLE: <code>"P"</code>. See table <a href="../ffirn/1668-1.0.html#fudn-4"><b>1668/4</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>KEYPOINT QUALITY INDICATOR</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-3</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">KEYPOINT QUALITY INDICATOR</span><p class="sub-desc">ENTER A <code>"YES"</code> OR <code>"NO"</code> TO INDICATE IF DAMAGE TO OR DESTRUCTION OF THE TARGET ELEMENT IN FIELD 1 OF SET RECERES WILL SEVERELY HAMPER OPERATIONS. See table <a href="../ffirn/1027-1.0.html#fudn-54"><b>1027/54</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>EQUIPMENT OR MATERIAL LOADED</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-38</span></header><p class="field-summary">IF USED, ENTER ONE OF THE FOLLOWING ALTERNATIVES FOR EQUIPMENT OR MATERIAL LOADED, REPEATING AS NECESSARY:</p><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">QUANTITY EQUIPMENT LOADED</span><p class="sub-desc">ENTER THE NUMBER OF ITEMS [1-9999], HYPHEN, AND EQUIPMENT TYPE [LITERAL ENTRY, 1-20X], FOR EXAMPLE: <code>"5-TANKS"</code>. See table <a href="../ffirn/2413-1.0.html"><b>2413</b></a> which is a composite</p></div><div class="subfield" id="field-9b"><span class="sub-id">9B</span><span class="sub-name">QUANTITY/UNIT - MATERIAL LOADED <span class="code">MAT</span></span><p class="sub-desc">ENTER <code>"MAT:"</code> FOLLOWED BY QUANTITY [1-999], QUANTITY UNIT OF MEASUREMENT [1-3A], HYPHEN, AND DESCRIPTION OF THE MATERIAL LOADED [LITERAL ENTRY, 1-30X], FOR EXAMPLE: <code>"MAT:250TNE-COAL"</code>. See table <a href="../ffirn/2414-1.0.html"><b>2414</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>RECEXREP</td><td class="code">J103</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/TGTSPEC%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

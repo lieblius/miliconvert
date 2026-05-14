@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCFUNC · Command And Control Unit Function</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/CCFUNC 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>CCFUNC</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">COMMAND AND CONTROL UNIT FUNCTION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">CCFUNC</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-5</td><td class="name"><a href="#field-1">COMMAND AND CONTROL FUNCTION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-2">UNIT OPERATIONAL STATUS</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-7</td><td class="name"><a href="#field-3">REASON FOR OPERATIONAL STATUS</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-4</td><td class="name"><a href="#field-4">LIMITING FACTORS</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">3-4</td><td class="name"><a href="#field-5">SUB-CATEGORY LIMITING FACTORS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">CCFUNC<span class="slash">/</span>AEW<span class="slash">/</span>LIM<span class="slash">/</span>MISC:MAL<span class="slash">/</span>ACT:HFCP<span class="slash">/</span>SRCH:RINS<span class="term">//</span></span>
+<span class="row">CCFUNC<span class="slash">/</span>ACC<span class="slash">/</span>LIM<span class="slash">/</span>WEATH:ICE<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>COMMAND AND CONTROL FUNCTION</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-5</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">COMMAND AND CONTROL FUNCTION</span><p class="sub-desc">ENTER THE TYPE OF COMMAND AND CONTROL (C2) FUNCTION THAT HAS BEEN AFFECTED. FOR EXAMPLE: <code>"SUR"</code>. See table <a href="../ffirn/1874-1.0.html#fudn-3"><b>1874/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>UNIT OPERATIONAL STATUS</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">COMMAND AND CONTROL FUNCTION OPERATIONAL STATUS</span><p class="sub-desc">ENTER THE OPERATIONAL STATUS OF THE C2 FUNCTION REPORTED IN FIELD 1. FOR EXAMPLE: <code>"DESTR"</code>. See table <a href="../ffirn/1236-1.0.html#fudn-35"><b>1236/35</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>REASON FOR OPERATIONAL STATUS</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-7</span></header><p class="field-summary">ENTER THE REASON FOR THE OPERATIONAL STATUS OF THE AFFECTED FUNCTION, USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">MISCELLANEOUS REASON <span class="code">MISC</span></span><p class="sub-desc">ENTER <code>"MISC:"</code> FOLLOWED BY THE MISCELLANEOUS REASON FOR THE STATUS REPORTED IN FIELD 2. FOR EXAMPLE: <code>"MISC:BRK"</code>. See table <a href="../ffirn/1212-1.0.html#fudn-2"><b>1212/2</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">WEATHER REASON <span class="code">WEATH</span></span><p class="sub-desc">ENTER <code>"WEATH:"</code> FOLLOWED BY THE WEATHER REASON FOR THE STATUS REPORTED IN FIELD 2. FOR EXAMPLE: <code>"WEATH:ICE"</code>. See table <a href="../ffirn/1212-1.0.html#fudn-3"><b>1212/3</b></a> which is an instructive entry</p></div><div class="subfield" id="field-3c"><span class="sub-id">3C</span><span class="sub-name">EMCON REASON <span class="code">EMCON</span></span><p class="sub-desc">ENTER <code>"EMCON:"</code> FOLLOWED BY THE EMCOM REASON FOR THE STATUS REPORTED IN FIELD 2. FOR EXAMPLE: <code>"EMCOM:S05"</code>. See table <a href="../ffirn/1212-1.0.html#fudn-4"><b>1212/4</b></a> which is an instructive entry</p></div><div class="subfield" id="field-3d"><span class="sub-id">3D</span><span class="sub-name">SPECIAL REASON RELATED TO MOVEMENT NOTIFICATION <span class="code">MOVE</span></span><p class="sub-desc">ENTER <code>"MOVE:"</code> FOLLOWED BY THE MOVEMENT NOTIFICATION REASON FOR THE STATUS REPORTED IN FIELD 2. FOR EXAMPLE: <code>"MOVE:TTN"</code>. See table <a href="../ffirn/1212-1.0.html#fudn-5"><b>1212/5</b></a> which is an instructive entry</p></div><div class="subfield" id="field-3e"><span class="sub-id">3E</span><span class="sub-name">SPECIAL REASON RELATED TO RELEASED STATUS <span class="code">REL</span></span><p class="sub-desc">ENTER <code>"REL:"</code> FOLLOWED BY THE SPECIAL RELEASE REASON FOR THE STATUS REPORTED IN FIELD 2. FOR EXAMPLE: <code>"REL:STD"</code>. See table <a href="../ffirn/1212-1.0.html#fudn-6"><b>1212/6</b></a> which is an instructive entry</p></div><div class="subfield" id="field-3f"><span class="sub-id">3F</span><span class="sub-name">HOSTILE ACTION <span class="code">HOST</span></span><p class="sub-desc">ENTER <code>"HOST:"</code> FOLLOWED BY THE HOSTILE ACTION REASON FOR THE STATUS REPORTED IN FIELD 2. FOR EXAMPLE: <code>"HOST:NUC"</code>. See table <a href="../ffirn/1212-1.0.html#fudn-7"><b>1212/7</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>LIMITING FACTORS</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-4</span></header><p class="field-summary">PROVIDES THE LIMITING FACTOR THAT AMPLIFIES THE REASON PROVIDED IN FIELD 3.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">LIMITATION FACTOR GENERAL CATEGORY <span class="code">GEN</span></span><p class="sub-desc">ENTER <code>"GEN:"</code> FOLLOWED BY THE GENERAL FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"GEN:UGC"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-5"><b>1347/5</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">LIMITATION FACTOR PERSONNEL CATEGORY <span class="code">PERS</span></span><p class="sub-desc">ENTER <code>"PERS:"</code> FOLLOWED BY THE PERSONNEL FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"PERS:LOP"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-6"><b>1347/6</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-4c"><span class="sub-id">4C</span><span class="sub-name">LIMITATION FACTOR COMMUNICATIONS CATEGORY <span class="code">COMM</span></span><p class="sub-desc">ENTER <code>"COMM:"</code> FOLLOWED BY THE COMMUNICATIONS FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"COMM:LNKS"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-7"><b>1347/7</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-4d"><span class="sub-id">4D</span><span class="sub-name">LIMITATION FACTOR ACTIVE SENSORS CATEGORY <span class="code">ACT</span></span><p class="sub-desc">ENTER <code>"ACT:"</code> FOLLOWED BY THE ACTIVE SENSORS FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"ACT:HFCP"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-8"><b>1347/8</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-4e"><span class="sub-id">4E</span><span class="sub-name">LIMITATION FACTOR PASSIVE SENSORS CATEGORY <span class="code">PASS</span></span><p class="sub-desc">ENTER <code>"PASS:"</code> FOLLOWED BY THE PASSIVE SENSOR FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"PASS:PJL"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-9"><b>1347/9</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-4f"><span class="sub-id">4F</span><span class="sub-name">LIMITATION FACTOR OTHER SENSORS CATEGORY <span class="code">SENS</span></span><p class="sub-desc">ENTER <code>"SENS:"</code> FOLLOWED BY ANY OTHER SENSOR FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"SENS:BTH"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-10"><b>1347/10</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-4g"><span class="sub-id">4G</span><span class="sub-name">LIMITATION FACTOR ADP SYSTEMS CATEGORY <span class="code">ADP</span></span><p class="sub-desc">ENTER <code>"ADP:"</code> FOLLOWED BY THE ADP SYSTEMS FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"ADP:MCOM"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-11"><b>1347/11</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-4h"><span class="sub-id">4H</span><span class="sub-name">LIMITATION FACTOR SUPPORT CATEGORY <span class="code">SPT</span></span><p class="sub-desc">ENTER <code>"SPT:"</code> FOLLOWED BY THE SUPPORT CATEGORY FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"SPT:SPAR"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-12"><b>1347/12</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>SUB-CATEGORY LIMITING FACTORS</h3><span class="field-meta"><span class="chip chip-c">C</span> 3-4</span></header><p class="field-summary">PROVIDES THE SUB-CATEGORY LIMITING FACTOR THAT ADDITIONALLY AMPLIFIES THE REASON PROVIDED IN THIS SET. THE SUB-CATEGORY MUST BE USED WITH THE CORRESPONDING CATEGORY SPECIFIED IN THIS SET. NOTE: LIMITATION FACTOR SUPPORT CATEGORY HAS NO CORRESPONDING SUB-CATEGORY.</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">LIMITATION FACTOR SECURE VOICE SUB-CATEGORY <span class="code">SECV</span></span><p class="sub-desc">ENTER <code>"SECV:"</code> FOLLOWED BY THE SUB-CATEGORY SECURE VOICE FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"SECV:RINS"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-13"><b>1347/13</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-5b"><span class="sub-id">5B</span><span class="sub-name">LIMITATION FACTOR LINK SYSTEMS SUB-CATEGORY <span class="code">LINK</span></span><p class="sub-desc">ENTER <code>"LINK:"</code> FOLLOWED BY THE SUB-CATEGORY LINK SYSTEM FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"LINK:LK11"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-14"><b>1347/14</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-5c"><span class="sub-id">5C</span><span class="sub-name">LIMITATION FACTOR SEARCH SENSORS SUB-CATEGORY <span class="code">SRCH</span></span><p class="sub-desc">ENTER <code>"SRCH:"</code> FOLLOWED BY THE SUB-CATEGORY SEARCH SENSOR FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"SRCH:ATCS"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-15"><b>1347/15</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-5d"><span class="sub-id">5D</span><span class="sub-name">LIMITATION FACTOR IFF SIF SUB-CATEGORY <span class="code">IFF</span></span><p class="sub-desc">ENTER <code>"IFF:"</code> FOLLOWED BY THE SUB-CATEGORY IFF/SIF FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"IFF:MOD1"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-16"><b>1347/16</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-5e"><span class="sub-id">5E</span><span class="sub-name">LIMITATION FACTOR PERIPHERAL COMPUTERS SUB-CATEGORY <span class="code">COMP</span></span><p class="sub-desc">ENTER <code>"COMP:"</code> FOLLOWED BY THE SUB-CATEGORY PERIPHERAL COMPUTER FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"COMP:SINP"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-17"><b>1347/17</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-5f"><span class="sub-id">5F</span><span class="sub-name">LIMITATION FACTOR PERIPHERAL ADP EQUIPMENT SUB-CATEGORY <span class="code">ADP</span></span><p class="sub-desc">ENTER <code>"ADP:"</code> FOLLOWED BY THE SUB-CATEGORY PERIPHERAL ADP EQUIPMENT FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"ADP:SVGA"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-18"><b>1347/18</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-5g"><span class="sub-id">5G</span><span class="sub-name">LIMITATION FACTOR DISPLAY CONSOLES SUB-CATEGORY <span class="code">DISP</span></span><p class="sub-desc">ENTER <code>"DISP:"</code> FOLLOWED BY THE SUB-CATEGORY DISPLAY CONSOLE FACTOR THAT SUPPORTS THE REASON. FOR EXAMPLE: <code>"DISP:TRV"</code>. See table <a href="../ffirn/1347-1.0.html#fudn-19"><b>1347/19</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F2 !EQ /OPR/ [^]FG,AFS5 != FF1347-15 ([^]FG,AF4 = FF1347-7) [^]FG,AFS5 != FF1347-16 ([^]FG,AF4 = FF1347-7) [^]FG,AFS5 != FF1347-17 ([^]FG,AF4 = FF1347-7) [^]FG,AFS5 != FF1347-18 ([^]FG,AF4 = FF1347-7) [^]FG,AFS5 != FF1347-19 ([^]FG,AF4 = FF1347-7) [^]FG,AFS5 != FF1347-13 ([^]FG,AF4 = FF1347-8 | FF1347-9 | FF1347-10) [^]FG,AFS5 != FF1347-14 ([^]FG,AF4 = FF1347-8 | FF1347-9 | FF1347-10) [^]FG,AFS5 P ([^]FG,AF4 = FF1347-12)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>-</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>USE AN AMPN TO PROVIDE INFORMATION ON THE TYPE OF ATTACK AND THE NUMBER OF ATTACKERS IF FIELD 3 EQUALS CONVENTIONAL ATTACK(CAT)</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>CCSTATREP</td><td class="code">F073</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/CCFUNC%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

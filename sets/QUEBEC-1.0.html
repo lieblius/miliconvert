@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QUEBEC · Location Of Reading Sample Detection And Type Of Sample Detection</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/QUEBEC 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>QUEBEC</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">LOCATION OF READING SAMPLE DETECTION AND TYPE OF SAMPLE DETECTION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">QUEBEC</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-22</td><td class="name"><a href="#field-1">LOCATION OF READING OR SAMPLE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-5</td><td class="name"><a href="#field-2">TYPE OF NBC SAMPLE</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-5</td><td class="name"><a href="#field-3">TYPE OF DETECTION</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-7</td><td class="name"><a href="#field-4">HEIGHT OF MEASUREMENT</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">QUEBEC<span class="slash">/</span>UTM:32N2985945585243<span class="slash">/</span>SOIL<span class="slash">/</span>MSDS<span class="term">//</span></span>
+<span class="row">QUEBEC<span class="slash">/</span>UTM:32N3085946675234<span class="slash">/</span>WATER<span class="slash">/</span>UMSVY<span class="slash">/</span>1000FT<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>LOCATION OF READING OR SAMPLE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-22</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OF THE READING OR SAMPLE.</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-1c"><span class="sub-id">1C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-1d"><span class="sub-id">1D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-1e"><span class="sub-id">1E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-1f"><span class="sub-id">1F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>TYPE OF NBC SAMPLE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-5</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">TYPE OF NBC SAMPLE</span><p class="sub-desc">ENTER THE TYPE OF SAMPLE, FOR EXAMPLE: <code>"SOIL"</code>. See table <a href="../ffirn/1528-1.0.html#fudn-2"><b>1528/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>TYPE OF DETECTION</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-5</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">TYPE OF DETECTION</span><p class="sub-desc">ENTER THE TYPE OF DETECTION SYSTEM, FOR EXAMPLE: <code>"MSDS"</code>. See table <a href="../ffirn/1736-1.0.html#fudn-1"><b>1736/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>HEIGHT OF MEASUREMENT</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-7</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">HEIGHT OF MEASUREMENT ABOVE GROUND LEVEL</span><p class="sub-desc">ENTER THE HEIGHT OF MEASUREMENT ABOVE GROUND LEVEL, FOR EXAMPLE: <code>"1000FT"</code>. See table <a href="../ffirn/2350-1.0.html"><b>2350</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>BIOCHEM4</td><td class="code">J130</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>BIOCHEM6</td><td class="code">J132</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>NUC4</td><td class="code">J124</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>NUC6</td><td class="code">J126</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ROTA4</td><td class="code">J136</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ROTA6</td><td class="code">J138</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/QUEBEC%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

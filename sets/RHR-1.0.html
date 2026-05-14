@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RHR · Time Relative To H-Hour</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/RHR 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>RHR</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">TIME RELATIVE TO H-HOUR</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">RHR</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-4</td><td class="name"><a href="#field-1">TIME RELATIVE TO H-HOUR IN MINUTES</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">1-2</td><td class="name"><a href="#field-2">DURATION OF FIRE IN MINUTES RELATIVE TO H-HOUR</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">RHR<span class="slash">/</span>15<span class="slash">/</span>5<span class="term">//</span></span>
+<span class="row">RHR<span class="slash">/</span>-35<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>TIME RELATIVE TO H-HOUR IN MINUTES</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-4</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">TIME RELATIVE TO H-HOUR IN MINUTES</span><p class="sub-desc">ONE TO FOUR CHARACTERS USED TO SPECIFY THE SCHEDULED TIME ON TARGET (TOT) RELATIVE TO H-HOUR.A. ONE TO THREE DIGITS WILL SPECIFY THE MINUTES AFTER H-HOUR, FOR EXAMPLE: <code>"15"</code>.B. TO SPECIFY THE MINUTES PRIOR TO H-HOUR ENTER <code>"-"</code> (MINUS) FOLLOWED BY ONE TO THREE DIGITS, FOR EXAMPLE: <code>"-35"</code>.C. ENTER <code>"0"</code> (ZERO) TO INDICATE THE TOT IS AT H-HOUR. See table <a href="../ffirn/1072-1.0.html#fudn-22"><b>1072/22</b></a> a range [-240 through 240]</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>DURATION OF FIRE IN MINUTES RELATIVE TO H-HOUR</h3><span class="field-meta"><span class="chip chip-c">C</span> 1-2</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DURATION OF FIRE IN MINUTES RELATIVE TO H-HOUR</span><p class="sub-desc">ENTER ONE TO TWO DIGITS TO SPECIFY THE NUMBER OF MINUTES THE TARGET IS TO BE ENGAGED, FOR EXAMPLE: <code>"5"</code>. See table <a href="../ffirn/1072-1.0.html#fudn-23"><b>1072/23</b></a> a range [1 through 99]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>SEE THE RELEVANT MESSAGE MAP STRUCTURED LANGUAGE SECTION FOR FIELD 2 CONDITIONALITY STATEMENT(S).</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>NNFP.FP</td><td class="code">A040</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/RHR%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

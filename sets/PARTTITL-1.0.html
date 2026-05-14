@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PARTTITL · Message Part And Title</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/PARTTITL 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>PARTTITL</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">MESSAGE PART AND TITLE</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">PARTTITL</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-1">MESSAGE PART IDENTIFIER</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-2">PART TITLE</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-6</td><td class="name"><a href="#field-3">SECURITY CLASSIFICATION, ABBREVIATED</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-15</td><td class="name"><a href="#field-4">SPECIAL HANDLING DESIGNATOR</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">PARTTITL<span class="slash">/</span>A<span class="slash">/</span>OWN FORCES TASK ORGANIZATION<span class="slash">/</span>NU<span class="slash">/</span>EXCLUSIVE<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>MESSAGE PART IDENTIFIER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">MESSAGE PART IDENTIFIER</span><p class="sub-desc">ENTER THE MESSAGE PART IDENTIFIER, FOR EXAMPLE: <code>"A"</code>. See table <a href="../ffirn/1102-1.0.html#fudn-2"><b>1102/2</b></a> which is an alphanumeric range</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>PART TITLE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">PART TITLE</span><p class="sub-desc">ENTER THE DESCRITION OR THE PART OF THE MESSAGE, FOR EXAMPLE: <code>"OWN FORCES TASK ORGANIZATION"</code>. See table <a href="../ffirn/1356-1.0.html#fudn-2"><b>1356/2</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>SECURITY CLASSIFICATION, ABBREVIATED</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-6</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">SECURITY CLASSIFICATION, ABBREVIATED</span><p class="sub-desc">IF USED, ENTER THE PART SECURITY CLASSIFICATION, FOR EXAMPLE: <code>"NU"</code>. See table <a href="../ffirn/1288-1.0.html#fudn-1"><b>1288/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>SPECIAL HANDLING DESIGNATOR</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-15</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">SPECIAL HANDLING DESIGNATOR</span><p class="sub-desc">IF USED, ENTER THE SPECIAL HANDLING DESIGNATOR, FOR EXAMPLE: <code>"EXCLUSIVE"</code>. See table <a href="../ffirn/1101-1.0.html#fudn-1"><b>1101/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>ENGOPO</td><td class="code">A119</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>FRAGO</td><td class="code">A080</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OWNSITREP</td><td class="code">A031</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/PARTTITL%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

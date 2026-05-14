@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RMPSITSUM · Rmp Situation Summary</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/RMPS~295.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>RMPSITSUM</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">N022</span></div>
+    </div>
+    <p class="subtitle">RMP SITUATION SUMMARY</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE RMPSITSUM IS USED TO PERIODICALLY REPORT THE LOCATION OF SURFACE AND/OR SUB-SURFACE CONTACTS AND/OR THE OVERLAY DETAILS OF A SPECIFIED GEOGRAPHICAL AREA, COMPRISING THE RECOGNIZED MARITIME PICTURE (RMP).</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">8 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/PLACEMAR-1.0.html">PLACEMAR</a></td><td>6</td><td>PLACE MARITIME</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/RPTAREA-1.0.html">RPTAREA</a></td><td>7</td><td>REPORT AREA IDENTIFIER</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/RPTCATGY-1.0.html">RPTCATGY</a></td><td>8</td><td>REPORT CONTACT CATEGORY</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">RMP CONTACT IDENTIFIER</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/RMPCTC-1.0.html">RMPCTC</a></td><td>9</td><td>RMP CONTACT IDENTIFIER</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TIMPOST-1.0.html">TIMPOST</a></td><td>10</td><td>TIME POSITION AND STATUS</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/AREAUNC-1.0.html">AREAUNC</a></td><td>11</td><td>AREA OF UNCERTAINTY</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/CTCMT-1.0.html">CTCMT</a></td><td>12</td><td>CONTACT COMMENT</td></tr></tbody></table></div></details><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[2.1]</span><span class="seg-name">OVERLAY DETAILS</span><span class="seg-modality">CONDITIONAL</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>2.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/OVERLAY-1.0.html">OVERLAY</a></td><td>13</td><td>OVERLAY</td></tr><tr><td>2.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/POLYOLAY-1.0.html">POLYOLAY</a></td><td>14</td><td>POLYGON AREA OVERLAY</td></tr><tr><td>2.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/CIRCOLAY-1.0.html">CIRCOLAY</a></td><td>15</td><td>CIRCULAR AREA OVERLAY</td></tr><tr><td>2.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/ELLIPSE-1.0.html">ELLIPSE</a></td><td>16</td><td>ELLIPSE AREA OVERLAY</td></tr><tr><td>2.1</td><td></td><td>ü</td><td>C</td><td class="setid"><a class="set-link" href="../sets/SECTOR-1.0.html">SECTOR</a></td><td>17</td><td>SECTOR DESCRIPTION</td></tr></tbody></table></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>N022</dd>
+      <dt>Related documents</dt><dd><ul><li>BI-SC REPORTING DIRECTIVE 80-3</li></ul></dd>
+      <dt>Sponsor</dt><dd>BI-SC IOECMB</dd>
+      <dt>Notes</dt><dd>RMPSITSUM ENABLES THE TRANSFER OF THE NATO RECOGNIZED MARITIME PICTURE (RMP) INFORMATION TO MCCIS OR OTHER C3 SYSTEMS THAT ARE NOT CONNECTED TO NIDTS/CRONOS.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/RMPS~295.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

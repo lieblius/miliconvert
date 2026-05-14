@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCRAMORD · Scramble Order Information</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/SCRAMORD 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>SCRAMORD</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">SCRAMBLE ORDER INFORMATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">SCRAMORD</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">5-5</td><td class="name"><a href="#field-1">ORDER IDENTIFICATION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-2">EFFECTIVE DTG</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-24</td><td class="name"><a href="#field-3">CONTROLLING UNIT</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-22</td><td class="name"><a href="#field-4">CONTROLLING UNIT LOCATION</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-5">NUMBER OF AIRCRAFT SCRAMBLED</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-10</td><td class="name"><a href="#field-6">AIRCRAFT TYPE</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-8</td><td class="name"><a href="#field-7">MISSION NUMBER</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-6</td><td class="name"><a href="#field-8">SCRAMBLE ORDER</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-4</td><td class="name"><a href="#field-9">INITIAL HEADING IN DEGREES</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-5</td><td class="name"><a href="#field-10">INITIAL ALTITUDE</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-6</td><td class="name"><a href="#field-11">AIRCRAFT ENGINE POWER SETTING CODE</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">SCRAMORD<span class="slash">/</span>SO334<span class="slash">/</span>231230ZJAN2004<span class="slash">/</span>UNIT:44TACS<span class="slash">/</span>NAME:KIRCHHEIM<span class="slash">/</span>2<span class="slash">/</span>ACTYP:FA18</span>
+<span class="row"><span class="slash">/</span>Z10<span class="slash">/</span>ALPHA<span class="slash">/</span>260T<span class="slash">/</span>HRDFT:050<span class="slash">/</span>GATE<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>ORDER IDENTIFICATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 5-5</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">ORDER IDENTIFICATION</span><p class="sub-desc">ENTER THE SCRAMBLE ORDER NUMBER. FOR EXAMPLE: <code>"SO334"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-293"><b>1012/293</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>EFFECTIVE DTG</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">EFFECTIVE DTG</span><p class="sub-desc">ENTER THE EFFECTIVE DATE TIME GROUP OF THE SCRAMBLE, FOR EXAMPLE: <code>"231230ZJAN2004"</code> See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>CONTROLLING UNIT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-24</span></header><p class="field-summary">THE IDENTIFICATION OF THE CONTROLLING UNIT.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">UNIT DESIGNATOR <span class="code">UNIT</span></span><p class="sub-desc">ENTER <code>"UNIT:"</code> FOLLOWED BY THE DESIGNATOR OF THE CONTROLLING UNIT REPORTING THE INFORMATION, FOR EXAMPLE: <code>"UNIT:44TACS"</code>. See table <a href="../ffirn/1028-1.0.html#fudn-43"><b>1028/43</b></a> which is an instructive entry</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">UNIT IDENTIFICATION CODE (UIC2) <span class="code">UIC2</span></span><p class="sub-desc">ENTER <code>"UIC2:"</code> FOLLOWED BY THE UNIT IDENTIFICATION CODE (THIS ALTERNATIVE IS FOR THE 2 LETTER COUNTRY CODE), OF THE UNIT REPORTING THE INFORMATION, FOR EXAMPLE: <code>"UIC2:GEF1234"</code>. See table <a href="../ffirn/2243-1.0.html"><b>2243</b></a> which is a composite</p></div><div class="subfield" id="field-3c"><span class="sub-id">3C</span><span class="sub-name">UNIT IDENTIFICATION CODE (UIC3) <span class="code">UIC3</span></span><p class="sub-desc">ENTER <code>"UIC3:"</code> FOLLOWED BY THE UNIT IDENTIFICATION CODE (THIS ALTERNATIVE IS FOR THE 3 LETTER COUNTRY CODE), OF THE UNIT REPORTING THE INFORMATION, FOR EXAMPLE: <code>"UIC3:DEUF1234"</code>. See table <a href="../ffirn/2241-1.0.html"><b>2241</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>CONTROLLING UNIT LOCATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-22</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OF THE CONTROLLING UNIT.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-4c"><span class="sub-id">4C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-4d"><span class="sub-id">4D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-4e"><span class="sub-id">4E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-4f"><span class="sub-id">4F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-4g"><span class="sub-id">4G</span><span class="sub-name">ICAO BASE CODE <span class="code">ICAO</span></span><p class="sub-desc">ENTER <code>"ICAO:"</code> FOLLOWED BY THE ICAO BASE CODE, FOR EXAMPLE <code>"ICAO:LIPZ"</code>. See table <a href="../ffirn/1125-1.0.html#fudn-2"><b>1125/2</b></a> which is an instructive entry</p></div><div class="subfield" id="field-4h"><span class="sub-id">4H</span><span class="sub-name">LOCATION NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER <code>"NAME:"</code> FOLLOWED BY THE LOCATION NAME, FOR EXAMPLE <code>"NAME:KIRCHHEIM"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-4"><b>1022/4</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>NUMBER OF AIRCRAFT SCRAMBLED</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">NUMBER OF AIRCRAFT, 1-99</span><p class="sub-desc">ENTER THE NUMBER OF AIRCRAFT SCRAMBLED, FOR EXAMPLE <code>"2"</code>, See table <a href="../ffirn/1044-1.0.html#fudn-322"><b>1044/322</b></a> a range [1 through 99]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>AIRCRAFT TYPE</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-10</span></header><p class="field-summary">THE TYPE AND MODEL NUMBER OF SCRAMBLE AIRCRAFT.</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">AIRCRAFT BY TYPE, MODEL OR CODE <span class="code">ACTYP</span></span><p class="sub-desc">ENTER <code>"ACTYP:"</code>, FOLLOWED BY THE TYPE AND MODEL NUMBER OF THE AIRCRAFT SCRAMBLED, FOR EXAMPLE:<code>"ACTYP:FA18"</code>. See table <a href="../ffirn/1015-1.0.html#fudn-20"><b>1015/20</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-6b"><span class="sub-id">6B</span><span class="sub-name">AIRCRAFT TYPE AND MODEL, OTHER <span class="code">OTHAC</span></span><p class="sub-desc">ENTER <code>"OTHAC:"</code>, FOLLOWED BY THE TYPE AND MODEL NUMBER OF THE AIRCRAFT SCRAMBLED, NOT CONTAINED IN THE AIRCRAFT CODE LIST, FOR EXAMPLE:<code>"OTHAC:F119A"</code>. See table <a href="../ffirn/1015-1.0.html#fudn-18"><b>1015/18</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>MISSION NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-8</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">MISSION NUMBER</span><p class="sub-desc">ENTER THE MISSION NUMBER FOR THE SCRAMBLE AIRCRAFT. FOR EXAMPLE: <code>"Z10"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-69"><b>1012/69</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>SCRAMBLE ORDER</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-6</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">SCRAMBLE ORDER</span><p class="sub-desc">ENTER THE TYPE OF SCRAMBLE ORDER. FOR EXAMPLE: <code>"ALPHA"</code>. See table <a href="../ffirn/1094-1.0.html#fudn-4"><b>1094/4</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>INITIAL HEADING IN DEGREES</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-4</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">INITIAL HEADING IN DEGREES</span><p class="sub-desc">ENTER THE INITIAL HEADING OF THE SCRAMBLE AIRCRAFT, FOR EXAMPLE: <code>"260T"</code>. See table <a href="../ffirn/2065-1.0.html"><b>2065</b></a> which is a composite</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>INITIAL ALTITUDE</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-5</span></header><p class="field-summary">THE INITIAL ALTITUDE OF THE SCRAMBLE AIRCRAFT.</p><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">INITIAL ALTITUDE IN HUNDREDS OF FEET <span class="code">HRDFT</span></span><p class="sub-desc">ENTER <code>"HRDFT:"</code> FOLLOWED BY THE INITAL ALTITUDE IN HUNDREDS OF FEET. FOR EXAMPLE: <code>"HRDFT:050"</code> See table <a href="../ffirn/1255-1.0.html#fudn-16"><b>1255/16</b></a> a range [000 through 999]</p></div><div class="subfield" id="field-10b"><span class="sub-id">10B</span><span class="sub-name">FLIGHT LEVEL</span><p class="sub-desc">ENTER THE FLIGHT LEVEL, FOR EXAMPLE: <code>"FL150"</code> See table <a href="../ffirn/2129-1.0.html"><b>2129</b></a> which is a composite</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>AIRCRAFT ENGINE POWER SETTING CODE</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-6</span></header><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">AIRCRAFT ENGINE POWER SETTING CODE</span><p class="sub-desc">ENTER THE AIRCRAFT ENGINE POWER SETTING, FOR EXAMPLE: <code>"GATE"</code>. See table <a href="../ffirn/1878-1.0.html#fudn-1"><b>1878/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>SCRAMBLE</td><td class="code">F077</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/SCRAMORD%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

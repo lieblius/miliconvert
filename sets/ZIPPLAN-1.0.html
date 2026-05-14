@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZIPPLAN · Zippo Reaction Plan</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/ZIPPLAN 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>ZIPPLAN</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ZIPPO REACTION PLAN</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">ZIPPLAN</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-1">ZIPPO GROUP</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-25</td><td class="name"><a href="#field-2">THREAT MISSILE</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-3">ZIPPO REACTION CODE</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">ZIPPLAN<span class="slash">/</span>1<span class="slash">/</span>GEN:NEW THREAT MISSILE 1<span class="slash">/</span>A<span class="slash">/</span>B<span class="slash">/</span>C<span class="slash">/</span>D<span class="slash">/</span>E<span class="slash">/</span>F<span class="slash">/</span>ZA<span class="slash">/</span>ZB<span class="slash">/</span>ZC<span class="slash">/</span>ZS<span class="slash">/</span>ZZA<span class="term">//</span></span>
+<span class="row">ZIPPLAN<span class="slash">/</span>2<span class="slash">/</span>HY 2A<span class="slash">/</span>A<span class="slash">/</span>B<span class="slash">/</span>C<span class="slash">/</span>D<span class="slash">/</span>ZA<span class="slash">/</span>ZDA<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>ZIPPO GROUP</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">ZIPPO GROUP</span><p class="sub-desc">ENTER THE ZIPPO GROUP TO WHICH THE THREAT MISSILE SPECIFIED IN FIELD 2 IS ASSIGNED, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1256-1.0.html#fudn-1"><b>1256/1</b></a> which is an alphanumeric range</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>THREAT MISSILE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-25</span></header><p class="field-summary">SPECIFIES THE THREAT MISSILE ASSIGNED TO THE PRECEDING ZIPPO GROUP AND FOR WHICH THE ZIPPO REACTIONS IN FIELD 3 ARE ALLOCATED.</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">THREAT MISSILE, SPECIFIC</span><p class="sub-desc">ENTER THE SPECIFIC THREAT MISSILE, FOR EXAMPLE: <code>"HY 2A"</code>. See table <a href="../ffirn/1407-1.0.html#fudn-37"><b>1407/37</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">THREAT MISSILE, GENERIC <span class="code">GEN</span></span><p class="sub-desc">ENTER <code>"GEN:"</code> FOLLOWED BY THE LITERAL NAME OR DESIGNATOR OF A THREAT MISSILE NOT LISTED IN THE 'THREAT MISSILE, SPECIFIC' ALTERNATIVE, FOR EXAMPLE: "GEN:NEW THREAT MISSILE 1". See table <a href="../ffirn/1407-1.0.html#fudn-38"><b>1407/38</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>ZIPPO REACTION CODE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">ZIPPO REACTION CODE</span><p class="sub-desc">ENTER THE CODE FOR THE ZIPPO REACTION(S) TO BE TAKEN FOR THE SPECIFIED THREAT MISSILE, FOR EXAMPLE: <code>"B"</code>. See table <a href="../ffirn/1257-1.0.html#fudn-2"><b>1257/2</b></a> which is an alphanumeric range</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK AAW</td><td class="code">N065</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/ZIPPLAN%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

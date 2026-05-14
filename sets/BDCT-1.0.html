@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BDCT · Broadcast Watch</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/BDCT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>BDCT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">BROADCAST WATCH</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">BDCT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-7</td><td class="name"><a href="#field-1">SET WATCH</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-7</td><td class="name"><a href="#field-2">AREA BROADCAST</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">7-7</td><td class="name"><a href="#field-3">SHIFT WATCH</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-7</td><td class="name"><a href="#field-4">AREA BROADCAST SHIFT</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">BDCT<span class="slash">/</span>171200Z<span class="slash">/</span>B52F<span class="slash">/</span>280530Z<span class="slash">/</span>A-14-8<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>SET WATCH</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-7</span></header><p class="field-summary">PROVIDES THE DAY-TIME SET WATCH IN ONE OF THE TWO FOLLOWING WAYS:</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">DAY-TIME SET WATCH</span><p class="sub-desc">ENTER THE DAY-TIME SET WATCH, FOR EXAMPLE: <code>"171200Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>AREA BROADCAST</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-7</span></header><p class="field-summary">PROVIDES THE AREA BROADCAST/NET DESIGNATOR IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">AREA BROADCAST DESIGNATOR</span><p class="sub-desc">ENTER THE AREA BROADCAST DESIGNATOR, FOR EXAMPLE: <code>"B52F"</code>. See table <a href="../ffirn/2144-1.0.html"><b>2144</b></a> which is a composite</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">SHIP-SHORE COMMUNICATION IDENTIFIER <span class="code">SSCOM</span></span><p class="sub-desc">ENTER THE FIELD DESCRIPTOR CODE <code>"SSCOM:"</code> FOLLOWED BY SHIP-SHORE COMMUNICATION IDENTIFIER, FOR EXAMPLE: <code>"SSCOM:A-36-3"</code>. See table <a href="../ffirn/2028-1.0.html"><b>2028</b></a> which is a composite</p></div><div class="subfield" id="field-2c"><span class="sub-id">2C</span><span class="sub-name">NAVAL AMPHIBIOUS COMMUNICATIONS NET LINE NUMBER</span><p class="sub-desc">ENTER THE NAVAL/AMPHIBIOUS COMMUNICATIONS NET LINE NUMBER, FOR EXAMPLE: <code>"176"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-18"><b>1012/18</b></a> a range [000 through 999]</p></div><div class="subfield" id="field-2d"><span class="sub-id">2D</span><span class="sub-name">LOCAL/HARBOUR COMMUNICATION IDENTIFIER</span><p class="sub-desc">ENTER THE LOCAL/HARBOUR COMMUNICATION IDENTIFIER, FOR EXAMPLE: <code>"A-14-42"</code>. See table <a href="../ffirn/2031-1.0.html"><b>2031</b></a> which is a composite</p></div><div class="subfield" id="field-2e"><span class="sub-id">2E</span><span class="sub-name">BROADCAST CALL SIGN <span class="code">BCS</span></span><p class="sub-desc">ENTER THE FIELD DESCRIPTOR CODE <code>"BCS"</code> FOLLOWED BY THE BROADCSAT CALLSIGN, FOR EXAMPLE: <code>"BCS:AZ5K"</code>. See table <a href="../ffirn/1129-1.0.html#fudn-4"><b>1129/4</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2f"><span class="sub-id">2F</span><span class="sub-name">MULTICHANNEL AREA BROADCAST DESIGNATOR <span class="code">MCBD</span></span><p class="sub-desc">ENTER THE FIELD DESCRIPTOR CODE <code>"MCBD:"</code> FOLLOWED BY THE MULTI-CHANNEL AREA BROADCAST DESIGNATOR, FOR EXAMPLE: <code>"MCBD:W72AF03"</code>. See table <a href="../ffirn/2359-1.0.html"><b>2359</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>SHIFT WATCH</h3><span class="field-meta"><span class="chip chip-o">O</span> 7-7</span></header><p class="field-summary">IF USED, PROVIDES THE DAY-TIME OF SHIFT WATCH IN ONE OF THE TWO FOLLOWING WAYS, REPEATING AS NECESSARY:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">DAY-TIME SHIFT WATCH</span><p class="sub-desc">ENTER THE DAY-TIME OF SHIFT WATCH, FOR EXAMPLE: <code>"280530Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>AREA BROADCAST SHIFT</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-7</span></header><p class="field-summary">IF USED, PROVIDES THE AREA BROADCAST/NET DESIGNATOR, IN ONE OF THE FOLLOWING WAYS, REPEATING AS NECESSARY:</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">AREA BROADCAST DESIGNATOR</span><p class="sub-desc">ENTER THE AREA BROADCAST DESIGNATOR, FOR EXAMPLE: <code>"B52F"</code>. See table <a href="../ffirn/2144-1.0.html"><b>2144</b></a> which is a composite</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">SHIP-SHORE COMMUNICATION IDENTIFIER <span class="code">SSCOM</span></span><p class="sub-desc">ENTER THE FIELD DESCRIPTOR CODE <code>"SSCOM:"</code> FOLLOWED BY SHIP-SHORE COMMUNICATION IDENTIFIER, FOR EXAMPLE: <code>"SSCOM:A-14-8"</code>. See table <a href="../ffirn/2028-1.0.html"><b>2028</b></a> which is a composite</p></div><div class="subfield" id="field-4c"><span class="sub-id">4C</span><span class="sub-name">NAVAL AMPHIBIOUS COMMUNICATIONS NET LINE NUMBER</span><p class="sub-desc">ENTER THE NAVAL/AMPHIBIOUS COMMUNICATIONS NET LINE NUMBER, FOR EXAMPLE: <code>"176"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-18"><b>1012/18</b></a> a range [000 through 999]</p></div><div class="subfield" id="field-4d"><span class="sub-id">4D</span><span class="sub-name">LOCAL/HARBOUR COMMUNICATION IDENTIFIER</span><p class="sub-desc">ENTER THE LOCAL/HARBOUR COMMUNICATIONS IDENTIFIER, FOR EXAMPLE: <code>"D-12-27"</code>. See table <a href="../ffirn/2031-1.0.html"><b>2031</b></a> which is a composite</p></div><div class="subfield" id="field-4e"><span class="sub-id">4E</span><span class="sub-name">BROADCAST CALL SIGN <span class="code">BCS</span></span><p class="sub-desc">ENTER <code>"BCS:"</code> FOLLOWED BY THE BROADCAST CALLSIGN, FOR EXAMPLE: <code>"BCS:D5LM"</code>. See table <a href="../ffirn/1129-1.0.html#fudn-4"><b>1129/4</b></a> which is an instructive entry</p></div><div class="subfield" id="field-4f"><span class="sub-id">4F</span><span class="sub-name">MULTICHANNEL AREA BROADCAST DESIGNATOR <span class="code">MCBD</span></span><p class="sub-desc">ENTER <code>"MCBD:"</code> FOLLOWED BY THE MULTI-CHANNEL AREA BROADCAST DESIGNATOR, FOR EXAMPLE: <code>"MCBD:W72A11"</code>. See table <a href="../ffirn/2359-1.0.html"><b>2359</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>MOVEREP</td><td class="code">N064</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>MTRANSIT</td><td class="code">N011</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OPTASK MINING</td><td class="code">N013</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/BDCT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OPSTAT UNIT (OPERATIONAL STATUS UNIT)</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/OPST~226.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>OPSTAT UNIT (OPERATIONAL STATUS UNIT)</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">N016</span></div>
+    </div>
+    <p class="subtitle"></p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE OPSTAT UNIT IS USED TO PROVIDE THE OFFICER-IN-TACTICAL COMMAND (OTC) AND OTHER AUTHORITIES OR UNITS, AS APPROPRIATE, WITH OPERATIONAL AND ADMINISTRATIVE INFORMATION, OR TO REPORT CHANGES TO THIS INFORMATION.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">8 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>C</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/PERIOD-1.0.html">PERIOD</a></td><td>5</td><td>PERIOD OF TIME</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>54</td><td>SPECIAL INSTRUCTIONS</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>55</td><td>SPECIAL INFORMATION</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/AKNLDG-1.0.html">AKNLDG</a></td><td>56</td><td>ACKNOWLEDGE</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">MARITIME UNIT DATA</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/VESSDAT-1.0.html">VESSDAT</a></td><td>6</td><td>VESSEL DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/SEALIMIT-1.0.html">SEALIMIT</a></td><td>7</td><td>ENDURABLE SEA CONDITIONS</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SHIPCOMP-1.0.html">SHIPCOMP</a></td><td>8</td><td>SHIPS COMPANY</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ACDAT-1.0.html">ACDAT</a></td><td>9</td><td>AIR CONTROLLER DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SPLYDAT-1.0.html">SPLYDAT</a></td><td>10</td><td>SUPPLY DATA</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/DIVERDAT-1.0.html">DIVERDAT</a></td><td>11</td><td>DIVING CAPABILITY OF UNIT</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/EODDAT-1.0.html">EODDAT</a></td><td>12</td><td>EXPLOSIVE ORDNANCE DISPOSAL DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/BOARDDAT-1.0.html">BOARDDAT</a></td><td>13</td><td>BOARDING DATA</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/SONARDAT-1.0.html">SONARDAT</a></td><td>14</td><td>SONAR DATA</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/RADARDAT-1.0.html">RADARDAT</a></td><td>15</td><td>RADAR DATA</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/RADHAZ-1.0.html">RADHAZ</a></td><td>16</td><td>RADIATION HAZARD</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/RADSTAT-1.0.html">RADSTAT</a></td><td>17</td><td>RADIATION HAZARD STATUS</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/EWDAT-1.0.html">EWDAT</a></td><td>18</td><td>ELECTRONIC WARFARE SYSTEM DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/NAVSYS-1.0.html">NAVSYS</a></td><td>19</td><td>NAVIGATION SYSTEM DATA</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/TDSDAT-1.0.html">TDSDAT</a></td><td>20</td><td>TACTICAL DATA SYSTEMS</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GUNDAT-1.0.html">GUNDAT</a></td><td>21</td><td>GUN DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/1WPNDAT-1.0.html">1WPNDAT</a></td><td>22</td><td>WEAPON LOAD DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/WPNGEAR-1.0.html">WPNGEAR</a></td><td>23</td><td>WEAPON GEAR</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/NAVWARN-1.0.html">NAVWARN</a></td><td>24</td><td>LATEST NAVIGATIONAL WARNING HELD</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ENVDAT-1.0.html">ENVDAT</a></td><td>25</td><td>ENVIRONMENTAL PREDICTION EQUIPMENT DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/FLTOPS-1.0.html">FLTOPS</a></td><td>26</td><td>FLIGHT DECK OPERATIONS</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/AIRDAT-1.0.html">AIRDAT</a></td><td>27</td><td>AIRCRAFT DATA</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/RASDAT-1.0.html">RASDAT</a></td><td>28</td><td>REPLENISHMENT AT SEA DATA</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/VERTREP-1.0.html">VERTREP</a></td><td>29</td><td>VERTICAL REPLENISHMENT</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>C</td><td class="setid"><a class="set-link" href="../sets/STATRANS-1.0.html">STATRANS</a></td><td>30</td><td>REPLENISHMENT SHIP TRANSFER STATION DETAILS</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/LCDAT-1.0.html">LCDAT</a></td><td>31</td><td>LANDING CRAFT DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/1RADIODA-1.0.html">1RADIODA</a></td><td>32</td><td>RADIO DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/SECVDAT-1.0.html">SECVDAT</a></td><td>33</td><td>SECURE VOICE SYSTEMS DATA</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/SATDAT-1.0.html">SATDAT</a></td><td>34</td><td>SATELLITE COMMUNICATIONS DATA</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/COMMDAT-1.0.html">COMMDAT</a></td><td>35</td><td>PORTABLE COMMUNICATIONS EQUIPMENT DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TERMDAT-1.0.html">TERMDAT</a></td><td>36</td><td>COMMUNICATIONS TERMINAL EQUIPMENT DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/CRYPEQMT-1.0.html">CRYPEQMT</a></td><td>37</td><td>ON-LINE RECORD TRAFFIC CRYPTOGRAPHIC EQUIPMENT</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>C</td><td class="setid"><a class="set-link" href="../sets/CRYPHOLD-1.0.html">CRYPHOLD</a></td><td>38</td><td>CRYPTOGRAPHIC HOLDING</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TACANDAT-1.0.html">TACANDAT</a></td><td>39</td><td>TACAN DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/SLOTHOLD-1.0.html">SLOTHOLD</a></td><td>40</td><td>SLOT BUOY HOLDINGS</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/PERUW-1.0.html">PERUW</a></td><td>41</td><td>PERSONNEL AVAILABILITY UNDERWAY</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/PERANC-1.0.html">PERANC</a></td><td>42</td><td>PERSONNEL AVAILABILITY AT ANCHOR</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/PERHBR-1.0.html">PERHBR</a></td><td>43</td><td>PERSONNEL AVAILABILITY ALONGSIDE IN HARBOUR</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EVACCAP-1.0.html">EVACCAP</a></td><td>44</td><td>EVACUATION CAPACITY</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/BOATDAT-1.0.html">BOATDAT</a></td><td>45</td><td>BOAT DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TENTDAT-1.0.html">TENTDAT</a></td><td>46</td><td>TENTAGE DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/MISCSHEL-1.0.html">MISCSHEL</a></td><td>47</td><td>MISCELLANEOUS SHELTER MATERIAL</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/WATERDAT-1.0.html">WATERDAT</a></td><td>48</td><td>TRANSPORTABLE FRESH WATER DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/FOODDAT-1.0.html">FOODDAT</a></td><td>49</td><td>TRANSPORTABLE FOOD DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/SANIDAT-1.0.html">SANIDAT</a></td><td>50</td><td>PORTABLE SANITATION AND HYGIENE EQUIPMENT DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/NAFCROEQ-1.0.html">NAFCROEQ</a></td><td>51</td><td>NAFCRO EQUIPMENT, GENERAL</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>52</td><td>NAFCRO SPECIALIST EQUIPMENT</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>53</td><td>OPERATIONAL DEFECTS SUMMARY</td></tr></tbody></table></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>N016</dd>
+      <dt>Related documents</dt><dd><ul><li>ATP-29 SUP 1</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (NAVY) MARITIME OPERATIONS WORKING GROUP (MAROPS WG)</dd>
+      <dt>Notes</dt><dd>STRUCTURED LANGUAGE NOTE: STATEMENTS CONTAINING &quot;SS&quot;* INDICATE THAT THE STATEMENT APPLIES TO ANY VESSEL TYPE BEGINNING WITH THE CHARACTERS &quot;SS&quot;, I.E. ANY TYPE OF MILITARY SUBMARINE.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/OPST~226.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

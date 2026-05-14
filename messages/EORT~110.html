@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EORTASKREP · Eor Tasking / Eor Report</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/EORT~110.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>EORTASKREP</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">J068</span></div>
+    </div>
+    <p class="subtitle">EOR TASKING / EOR REPORT</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE EORTASKREP IS USED TO TASK AN EXPLOSIVE ORDNANCE DISPOSAL (EOD) TEAM WITH AN EXPLOSIVE ORDNANCE RECONNAISSANCE (EOR), AND TO REPORT THE RESULTS OF AN EOR.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">30 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/DTG-1.0.html">DTG</a></td><td>6</td><td>DATE-TIME GROUP</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ORGIDDFT-1.0.html">ORGIDDFT</a></td><td>7</td><td>ORGANIZATION DESIGNATOR OF DRAFTER/RELEASER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/MAPNOGD-1.0.html">MAPNOGD</a></td><td>8</td><td>MAP DATA WITHOUT GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/LOCATION-1.0.html">LOCATION</a></td><td>9</td><td>GEOGRAPHIC LOCATION</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ORDNDATA-1.0.html">ORDNDATA</a></td><td>10</td><td>ORDNANCE DATA</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>11</td><td>CIRCUMSTANCES OF DISCOVERY</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>15</td><td>INCIDENT DESCRIPTION</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/DTG-1.0.html">DTG</a></td><td>16</td><td>DATE-TIME GROUP</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ORDTIM-1.0.html">ORDTIM</a></td><td>22</td><td>ORDNANCE TIMING INFORMATION</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/EFFOPS-1.0.html">EFFOPS</a></td><td>23</td><td>EFFECT ON OPERATIONS</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/EVACMS-1.0.html">EVACMS</a></td><td>24</td><td>EVACUATION MEASURES</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EORGID-1.0.html">EORGID</a></td><td>25</td><td>ENEMY ORGANIZATION DESIGNATOR</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/LOCATION-1.0.html">LOCATION</a></td><td>26</td><td>GEOGRAPHIC LOCATION</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/ACTIVITY-1.0.html">ACTIVITY</a></td><td>27</td><td>ACTIVITY</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ORGID-1.0.html">ORGID</a></td><td>28</td><td>ORGANIZATION DESIGNATOR</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/LOCATION-1.0.html">LOCATION</a></td><td>29</td><td>GEOGRAPHIC LOCATION</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/ACTIVITY-1.0.html">ACTIVITY</a></td><td>30</td><td>ACTIVITY</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/LOCRDVU-1.0.html">LOCRDVU</a></td><td>31</td><td>LOCATION OF RENDEZVOUS</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/DRCTN-1.0.html">DRCTN</a></td><td>32</td><td>DIRECTION</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ORGIDEOT-1.0.html">ORGIDEOT</a></td><td>33</td><td>ORGANIZATION DESIGNATOR OF EXPLOSIVE ORDNANCE TEAM</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TORECLIM-1.0.html">TORECLIM</a></td><td>34</td><td>TASKING ORDER, RECOMMENDATIONS, LIMITATIONS</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/INCNCAT-1.0.html">INCNCAT</a></td><td>35</td><td>INCIDENT NUMBER AND CATEGORY</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ORDIDDTL-1.0.html">ORDIDDTL</a></td><td>36</td><td>ORDNANCE IDENTIFICATION DETAILS</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/DTG-1.0.html">DTG</a></td><td>37</td><td>DATE-TIME GROUP</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>38</td><td>EOR RECOMMENDATION FOR FURTHER EOD ACTION</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">CONVENTIONAL UNEXPLODED ORDNANCE (EORTASKREP) SEGMENT</span><span class="seg-modality">CONDITIONAL</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/CONUXO-1.0.html">CONUXO</a></td><td>12</td><td>CONVENTIONAL UNEXPLODED ORDNANCE (UXO)</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/SUPPUNDW-1.0.html">SUPPUNDW</a></td><td>13</td><td>SUPPLEMENTAL UNDERWATER DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>14</td><td>SPECIFIC MARKING DETAILS</td></tr></tbody></table></div></details><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[2.1]</span><span class="seg-name">IMPROVISED EXPLOSIVE DEVICE (EORTASKREP) SEGMENT</span><span class="seg-modality">CONDITIONAL</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>2.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/IED-1.0.html">IED</a></td><td>17</td><td>IMPROVISED EXPLOSIVE DEVICE</td></tr><tr><td>2.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/LTRBOMB-1.0.html">LTRBOMB</a></td><td>18</td><td>SUSPECT LETTER BOMB</td></tr><tr><td>2.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ADDRESS-1.0.html">ADDRESS</a></td><td>19</td><td>ADDRESS</td></tr><tr><td>2.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/RTNADDR-1.0.html">RTNADDR</a></td><td>20</td><td>RETURN ADDRESS</td></tr><tr><td>2.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/POSTMARK-1.0.html">POSTMARK</a></td><td>21</td><td>POSTMARK</td></tr></tbody></table></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>J068</dd>
+      <dt>Related documents</dt><dd><ul><li>AEODP-6</li><li>STANAG 2434</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (ARMY) EXPLOSIVE ORDNANCE DISPOSAL INTERSERVICE WORKING GROUP (EODWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/EORT~110.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

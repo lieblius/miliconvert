@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1WPNDAT · Weapon Load Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/1WPNDAT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>1WPNDAT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">WEAPON LOAD DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">1WPNDAT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-1">MARITIME WEAPONS EQUIPMENT</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-2">NUMBER/PERCENTAGE OF WEAPONS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">1WPNDAT</span>
+<span class="row"><span class="slash">/</span>TYPE <span class="slash">/</span>NO OR PCT</span>
+<span class="row"><span class="slash">/</span>PHALANX <span class="slash">/</span> 2</span>
+<span class="row"><span class="slash">/</span>GEN:TORPEDO MK XX <span class="slash">/</span> 12</span>
+<span class="row"><span class="slash">/</span>40MM L60 TWIN <span class="slash">/</span>PCT:50<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>MARITIME WEAPONS EQUIPMENT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><p class="field-summary">THE MARITIME WEAPONS TYPE DESCRIBED AS ONE OF THE FOLLOWING:</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">MARITIME WEAPON SYSTEMS</span><p class="sub-desc">ENTER THE MARITIME WEAPON, FOR EXAMPLE:<code>"PHALANX"</code>. See table <a href="../ffirn/1407-1.0.html#fudn-54"><b>1407/54</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">WEAPON TYPE, GENERIC <span class="code">GEN</span></span><p class="sub-desc">ONLY TO BE USED IF THE WEAPON IS NOT AVAILABLE IN ALT A. ENTER <code>"GEN:"</code> FOLLOWED BY THE NAME OF A WEAPON, FOR EXAMPLE <code>"GEN:TORPEDO MK XX"</code>. See table <a href="../ffirn/1407-1.0.html#fudn-1"><b>1407/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>NUMBER/PERCENTAGE OF WEAPONS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><p class="field-summary">THE NUMBER OR PERCENTAGE OF WEAPONS/AMMUNITION HELD DESCRIBED AS ONE OF THE FOLLOWING:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">NUMBER OF WEAPONS</span><p class="sub-desc">ENTER THE NUMBER OF WEAPONS AS 1 OR 2 DIGITS, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-67"><b>1044/67</b></a> a range [1 through 99]</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">PERCENTAGE OF WEAPONS <span class="code">PCT</span></span><p class="sub-desc">ENTER THE FIELD DESCRIPTOR <code>"PCT:"</code> FOLLOWED BY THE PERCENTAGE OF WEAPONS OR AMMUNITION HELD, FOR EXAMPLE: <code>"PCT:25"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-18"><b>1064/18</b></a> a range [0 through 100]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>ATP-29</li></ul></dd>
+      <dt>Sponsor</dt><dd>MARITIME OPERATIONS WORKING GROUP (MAROPSWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPSTAT UNIT</td><td class="code">N016</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUBSITREP</td><td class="code">N126</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/1WPNDAT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

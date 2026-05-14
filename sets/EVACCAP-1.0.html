@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EVACCAP · Evacuation Capacity</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/EVACCAP 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>EVACCAP</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">EVACUATION CAPACITY</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">EVACCAP</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-4</td><td class="name"><a href="#field-1">EVACUATION CAPACITY, SHORT DAY TRANSIT</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-4</td><td class="name"><a href="#field-2">EVACUATION CAPACITY, SHORT NIGHT TRANSIT</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-4</td><td class="name"><a href="#field-3">EVACUATION CAPACITY, LONG TRANSIT</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">EVACCAP<span class="slash">/</span>500<span class="slash">/</span>300<span class="slash">/</span>200<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>EVACUATION CAPACITY, SHORT DAY TRANSIT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-4</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">EVACUATION CAPACITY, SHORT DAY TRANSIT</span><p class="sub-desc">ENTER THE TOTAL NUMBER OF EVACUEES THAT MAY BE CARRIED FOR A SHORT DAY TRANSIT IN FINE WEATHER, MAKING USE OF UPPER DECK SPACE, FOR EXAMPLE: <code>"500"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-71"><b>1044/71</b></a> a range [0 through 9999]</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>EVACUATION CAPACITY, SHORT NIGHT TRANSIT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-4</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">EVACUATION CAPACITY,SHORT NIGHT TRANSIT</span><p class="sub-desc">ENTER THE TOTAL NUMBER OF EVACUEES THAT MAY BE CARRIED FOR A SHORT NIGHT TRANSIT, OR IN POOR WEATHER, NOT MAKING USE OF UPPER DECK SPACE, FOR EXAMPLE: <code>"300"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-72"><b>1044/72</b></a> a range [0 through 9999]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>EVACUATION CAPACITY, LONG TRANSIT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-4</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">EVACUATION CAPACITY, LONG TRANSIT</span><p class="sub-desc">ENTER THE TOTAL NUMBER OF EVACUEES THAT MAY BE CARRIED FOR A LONG TRANSIT REQUIRING FOOD AND ACCOMMODATION, FOR EXAMPLE: <code>"200"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-73"><b>1044/73</b></a> a range [0 through 9999]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPSTAT UNIT</td><td class="code">N016</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/EVACCAP%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1NCRACFT · Not Combat Ready Aircraft</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/1NCRACFT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>1NCRACFT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">NOT COMBAT READY AIRCRAFT</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">1NCRACFT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-4</td><td class="name"><a href="#field-1">ICAO BASE CODE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-10</td><td class="name"><a href="#field-2">AIRCRAFT IDENTIFICATION NUMBER</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-3">REPAIR TIME</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">5-6</td><td class="name"><a href="#field-4">FLIGHT STATUS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">1NCRACFT</span>
+<span class="row"><span class="slash">/</span>LOCATION<span class="slash">/</span>TAIL NO <span class="slash">/</span>ETIC (HRS)<span class="slash">/</span>FLYSTAT</span>
+<span class="row"><span class="slash">/</span>ENOL <span class="slash">/</span>458 <span class="slash">/</span>PRTPLUS:48<span class="slash">/</span>NOFLY</span>
+<span class="row"><span class="slash">/</span>EGXW <span class="slash">/</span>459 <span class="slash">/</span> TIME:40<span class="slash">/</span>CANFLY</span>
+<span class="row"><span class="slash">/</span>EGXW <span class="slash">/</span>85234 <span class="slash">/</span>UNK <span class="slash">/</span>NOFLY<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>ICAO BASE CODE</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-4</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">ICAO BASE CODE</span><p class="sub-desc">SPECIFY THE AIRCRAFT LOCATION. ENTER THE FOUR CHARACTER ICAO LOCATION CODE, FOR EXAMPLE: <code>"ENOL"</code>. See table <a href="../ffirn/1125-1.0.html#fudn-2"><b>1125/2</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>AIRCRAFT IDENTIFICATION NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-10</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">AIRCRAFT IDENTIFICATION NUMBER</span><p class="sub-desc">SPECIFY THE AIRCRAFT TAIL NUMBER, FOR EXAMPLE: <code>"456"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-84"><b>1012/84</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>REPAIR TIME</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><p class="field-summary">SPECIFY THE ESTIMATED TIME IN COMMISSION FOR THE AIRCRAFT, ENTER AS:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">ESTIMATED TIME TO REPAIR IN HOURS <span class="code">TIME</span></span><p class="sub-desc">ENTER <code>"TIME:"</code> FOLLOWED BY THE REPAIR TIME IN HOURS, FOR EXAMPLE: "TIME:40. See table <a href="../ffirn/1047-1.0.html#fudn-21"><b>1047/21</b></a> a range [00 through 99]</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">ESTIMATED TIME TO REPAIR AFTER RECEIPT OF PARTS IN HOURS <span class="code">PRTPLUS</span></span><p class="sub-desc">ENTER <code>"PRTPLUS:"</code> FOLLOWED BY THE REPAIR TIME IN HOURS FROM RECEIPT OF PARTS, FOR EXAMPLE: <code>"PRTPLUS:48"</code>. See table <a href="../ffirn/1047-1.0.html#fudn-22"><b>1047/22</b></a> a range [00 through 99]</p></div><div class="subfield" id="field-3c"><span class="sub-id">3C</span><span class="sub-name">UNKNOWN TIME</span><p class="sub-desc">UNKNOWN, FOR EXAMPLE: <code>"UNK"</code>. See table <a href="../ffirn/1220-1.0.html#fudn-14"><b>1220/14</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>FLIGHT STATUS</h3><span class="field-meta"><span class="chip chip-m">M</span> 5-6</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">FLIGHT STATUS</span><p class="sub-desc">SPECIFY THE AIRCRAFT LIGHT STATUS, FOR EXAMPLE: <code>"CANFLY"</code> OR <code>"NOFLY"</code>. See table <a href="../ffirn/1573-1.0.html#fudn-1"><b>1573/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>AEW OPSTAT</td><td class="code">F056</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/1NCRACFT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

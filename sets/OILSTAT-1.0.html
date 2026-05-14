@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OILSTAT · Oil Status</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/OILSTAT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>OILSTAT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">OIL STATUS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">OILSTAT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-6</td><td class="name"><a href="#field-1">LUBRICATION OIL TYPE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-2">REMAINING LUBE OIL IN PERCENT</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-3">PERCENTAGE USED IN LAST 24 HOURS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">OILSTAT<span class="slash">/</span>O117<span class="slash">/</span>76<span class="slash">/</span>03<span class="slash">/</span>O123<span class="slash">/</span>79<span class="slash">/</span>01<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>LUBRICATION OIL TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-6</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">LUBRICATION OIL TYPE</span><p class="sub-desc">ENTER THE LUBRICATION OIL TYPE, FOR EXAMPLE <code>"O117"</code>. See table <a href="../ffirn/1803-1.0.html#fudn-6"><b>1803/6</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>REMAINING LUBE OIL IN PERCENT</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">REMAINING LUBE OIL IN PERCENT</span><p class="sub-desc">ENTER THE REMAINING LUBRICATION OIL GIVEN AS A PERCENTAGE, FOR EXAMPLE <code>"76"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-23"><b>1064/23</b></a> a range [00 through 99]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>PERCENTAGE USED IN LAST 24 HOURS</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">PERCENTAGE USED IN LAST 24 HOURS</span><p class="sub-desc">ENTER THE AMOUNT OF LUBRICATION OIL THAT HAS BEEN USED IN THE PREVIOUS 24 HOURS AS A PERCENTAGE OF THE USABLE FUEL CAPACITY, FOR EXAMPLE <code>"03"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-58"><b>1064/58</b></a> a range [00 through 99]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>LOGSITREPMAR</td><td class="code">N100</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/OILSTAT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

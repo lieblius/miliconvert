@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACTRNG · Active Ranges</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/ACTRNG 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>ACTRNG</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ACTIVE RANGES</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">ACTRNG</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">5-8</td><td class="name"><a href="#field-1">SONOBUOY TYPE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-8</td><td class="name"><a href="#field-2">MAXIMUM ACTIVE DETECTION RANGE OF TARGET</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">2-5</td><td class="name"><a href="#field-3">MODE UTILIZED FOR MAXIMUM DETECTION RANGES</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">2-4</td><td class="name"><a href="#field-4">VARIABLE LINE ARRAY DIFAR MODE</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-7</td><td class="name"><a href="#field-5">HYDROPHONE DEPTH, FEET OR METRES, DECIMAL PERMITTED</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-5</td><td class="name"><a href="#field-6">TARGET ASPECT</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">ACTRNG<span class="slash">/</span>SSQ62B<span class="slash">/</span>4000YD<span class="slash">/</span>CW1.0<span class="slash">/</span>-<span class="slash">/</span>1000FT<span class="slash">/</span>BEAM<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>SONOBUOY TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 5-8</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">SONOBUOY TYPE</span><p class="sub-desc">ENTER THE TYPE OF EXPENDABLE UNDERWATER ACOUSTIC DETECTION DEVICE, FOR EXAMPLE: <code>"SSQ62B"</code>. See table <a href="../ffirn/1444-1.0.html#fudn-1"><b>1444/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>MAXIMUM ACTIVE DETECTION RANGE OF TARGET</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-8</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">MAXIMUM ACTIVE DETECTION RANGE OF TARGET</span><p class="sub-desc">ENTER THE MAXIMUM ACTIVE DETECTION RANGE OF A TARGET MEASURED IN NAUTICAL MILES OR YARDS, FOR EXAMPLE: <code>"4000YD"</code>. See table <a href="../ffirn/2435-1.0.html"><b>2435</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>MODE UTILIZED FOR MAXIMUM DETECTION RANGES</h3><span class="field-meta"><span class="chip chip-c">C</span> 2-5</span></header><p class="field-summary">MODE UTILIZED FOR MAXIMUM DETECTION RANGE</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">MODE UTILIZED FOR MAXIMUM DETECTION RANGES</span><p class="sub-desc">ENTER THE TYPE OF MODULATION UTILIZED FOR MAXIMUM DETECTION RANGE OF A TARGET, FOR EXAMPLE: <code>"FM"</code>. See table <a href="../ffirn/1498-1.0.html#fudn-3"><b>1498/3</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">CW MODE UTILIZED FOR MAXIMUM DETECTION</span><p class="sub-desc">ENTER THE CW MODE UTILIZED FOR MAXIMUM DETECTION, FOR EXAMPLE, <code>"CW0.3"</code>. See table <a href="../ffirn/2007-1.0.html"><b>2007</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>VARIABLE LINE ARRAY DIFAR MODE</h3><span class="field-meta"><span class="chip chip-c">C</span> 2-4</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">VARIABLE LINE ARRAY DIFAR MODE</span><p class="sub-desc">ENTER THE CODE TO INDICATE IF BOTTOM BOUNCE OR CONVERGENCE ZONE IS PRESENT, FOR EXAMPLE: <code>"BTMB"</code>. See table <a href="../ffirn/1443-1.0.html#fudn-2"><b>1443/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>HYDROPHONE DEPTH, FEET OR METRES, DECIMAL PERMITTED</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-7</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">HYDROPHONE DEPTH, FEET OR METRES, DECIMAL PERMITTED</span><p class="sub-desc">ENTER THE DEPTH TO WHICH A HYDROPHONE IS LOWERED, FOR EXAMPLE: <code>"1000FT"</code>. See table <a href="../ffirn/2264-1.0.html"><b>2264</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>TARGET ASPECT</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-5</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">TARGET ASPECT</span><p class="sub-desc">ENTER THE TARGET ASPECT TO THE RECEIVER, FOR EXAMPLE: <code>"BEAM"</code>. See table <a href="../ffirn/1707-1.0.html#fudn-2"><b>1707/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F3 RP ([^]F1 !EQ /SSQ110/) [^]F4 RP ([^]F1 EQ /SSQ110/)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>FIELD 3 IN SET ^ (ACTRNG) IS REQUIRED IF FIELD 1 IN SET ^ (ACTRNG) DOES NOT EQUAL /SSQ110/, OTHERWISE IT IS PROHIBITED. FIELD 4 IN SET ^ (ACTRNG) IS REQUIRED IF FIELD 1 IN SET ^ (ACTRNG) EQUALS /SSQ110/, OTHERWISE IT IS PROHIBITED.</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>PURPLE</td><td class="code">N024</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/ACTRNG%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

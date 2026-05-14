@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMSNDAT · Aircraft Mission Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/AMSNDAT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>AMSNDAT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">AIRCRAFT MISSION DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">AMSNDAT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="sep">/</span><a class="slot" href="#field-12">12</a><span class="sep">/</span><a class="slot" href="#field-13">13</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-1">RESIDUAL MISSION INDICATOR</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-8</td><td class="name"><a href="#field-2">MISSION NUMBER</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-12</td><td class="name"><a href="#field-3">AIRLIFT MISSION NUMBER OR EVENT NUMBER</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-5</td><td class="name"><a href="#field-4">PACKAGE IDENTIFICATION</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-5">MISSION COMMANDER DESIGNATOR</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-15</td><td class="name"><a href="#field-6">COMPOSITE AIR OPERATIONS (COMAO) IDENTIFIER</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-6</td><td class="name"><a href="#field-7">PRIMARY AERIAL MISSION TYPE</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-6</td><td class="name"><a href="#field-8">SECONDARY AERIAL MISSION TYPE</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">2-4</td><td class="name"><a href="#field-9">AIRCRAFT ALERT STATUS</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-22</td><td class="name"><a href="#field-10">DEPARTURE LOCATION</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">10-10</td><td class="name"><a href="#field-11">DEPARTURE DATE</a></td></tr>
+<tr><td class="num">12</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-22</td><td class="name"><a href="#field-12">RECOVERY LOCATION</a></td></tr>
+<tr><td class="num">13</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">10-10</td><td class="name"><a href="#field-13">RECOVERY DATE</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">AMSNDAT<span class="slash">/</span>R<span class="slash">/</span>X107<span class="slash">/</span>-<span class="slash">/</span>ZZ<span class="slash">/</span>MC<span class="slash">/</span>ABC-123<span class="slash">/</span>CAS<span class="slash">/</span>SEAD<span class="term">//</span></span>
+<span class="row">AMSNDAT<span class="slash">/</span>R<span class="slash">/</span>X107<span class="slash">/</span>AMC:JJXD123HA045<span class="slash">/</span>ZZ<span class="slash">/</span>MC<span class="slash">/</span>ABC-123<span class="slash">/</span>CAS<span class="slash">/</span>SEAD<span class="slash">/</span>-<span class="term">/</span></span>
+<span class="row">DEPLOC:KGZ6<span class="slash">/</span>281030ZFEB<span class="slash">/</span>ARRLOC:KDZ7<span class="slash">/</span>211045ZAPR<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>RESIDUAL MISSION INDICATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">RESIDUAL MISSION INDICATOR</span><p class="sub-desc">ENTER THE INDICATOR AS TO WHETHER THE MISSION BEGAN IN THE PREVIOUS ATO, IS ENTIRELY IN THIS ATO, OR WILL BE CARRIED OVER TO THE NEXT ATO, FOR EXAMPLE: <code>"R"</code>. See table <a href="../ffirn/1084-1.0.html#fudn-8"><b>1084/8</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>MISSION NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-8</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">MISSION NUMBER</span><p class="sub-desc">ENTER THE IDENTIFYING NUMBER ASSIGNED TO THE MISSION, FOR EXAMPLE: <code>"X107"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-69"><b>1012/69</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>AIRLIFT MISSION NUMBER OR EVENT NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-12</span></header><p class="field-summary">THE AIRLIFT MISSION NUMBER OR EVENT NUMBER ASSIGNED TO THE AIRLIFT MISSION.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">AIRLIFT MISSION NUMBER <span class="code">AMC</span></span><p class="sub-desc">ENTER <code>"AMC:"</code> FOLLOWED BY THE AIRLIFT MISSION NUMBER ASSIGNED TO THE AIRLIFT, FOR EXAMPLE: <code>"AMC:JJXD123HA045"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-241"><b>1012/241</b></a> which is an instructive entry</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">AIRCRAFT EVENT NUMBER <span class="code">EVT</span></span><p class="sub-desc">ENTER <code>"EVT:"</code> FOLLOWED BY THE NUMBER USED TO DESIGNATE THE AIRLIFT, FOR EXAMPLE: <code>"EVT:123"</code> See table <a href="../ffirn/1012-1.0.html#fudn-23"><b>1012/23</b></a> a range [001 through 999]</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>PACKAGE IDENTIFICATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-5</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">PACKAGE IDENTIFICATION</span><p class="sub-desc">ENTER THE PACKAGE IDENTIFIER THAT DESIGNATES THE COMPOSITE FORCE PACKAGE TO WHICH THE MISSION IS ASSIGNED, FOR EXAMPLE: <code>"ZZ"</code>. See table <a href="../ffirn/1028-1.0.html#fudn-38"><b>1028/38</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>MISSION COMMANDER DESIGNATOR</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">MISSION COMMANDER DESIGNATOR</span><p class="sub-desc">ENTER <code>"MC"</code> IF THE TASKED MISSION SERVES AS THE MISSION COMMANDER FOR THE PACKAGE IDENTIFIED IN FIELD 4. See table <a href="../ffirn/1515-1.0.html#fudn-5"><b>1515/5</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>COMPOSITE AIR OPERATIONS (COMAO) IDENTIFIER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-15</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">COMPOSITE AIR OPERATIONS (COMAO) IDENTIFIER</span><p class="sub-desc">ENTER THE IDENTIFIER FOR THE COMPOSITE AIR OPERATIONS (COMAO), FOR EXAMPLE: <code>"ABC-123"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-277"><b>1012/277</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>PRIMARY AERIAL MISSION TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-6</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">PRIMARY AERIAL MISSION TYPE</span><p class="sub-desc">ENTER THE CODE FOR THE TYPE OF AIR MISSION TASKED, FOR EXAMPLE: <code>"CAS"</code>. See table <a href="../ffirn/1285-1.0.html#fudn-31"><b>1285/31</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>SECONDARY AERIAL MISSION TYPE</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-6</span></header><p class="field-summary">IT PROVIDES THE CODE FOR THE ALTERNATE TYPE OF AIR MISSION TASKED.</p><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">SECONDARY AERIAL MISSION TYPE</span><p class="sub-desc">ENTER THE CODE FOR THE ALTERNATE TYPE OF AIR MISSION TASKED, FOR EXAMPLE: <code>"SEAD"</code>. See table <a href="../ffirn/1285-1.0.html#fudn-32"><b>1285/32</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>AIRCRAFT ALERT STATUS</h3><span class="field-meta"><span class="chip chip-c">C</span> 2-4</span></header><p class="field-summary">PROVIDES THE READINESS STATUS EXPRESSED AS AN INDICATION OF THE TIME FOR AN AIRCRAFT TO BE AIRBORNE AFTER THE LAUNCH ORDER IS RECEIVED. CAN ONLY BE USED IN CONJUNCTION WITH GROUND ALERT MISSION TYPES WITHIN THIS SET.</p><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">AIRCRAFT ALERT STATUS, HOURS</span><p class="sub-desc">IF REQUIRED, ENTER THE READINESS STATUS EXPRESSED AS AN INDICATION OF THE TIME IN HOURS FOR AN AIRCRAFT TO BE AIRBORNE AFTER THE LAUNCH ORDER IS RECEIVED, FOR EXAMPLE <code>"12H"</code>. See table <a href="../ffirn/2139-1.0.html"><b>2139</b></a> which is a composite</p></div><div class="subfield" id="field-9b"><span class="sub-id">9B</span><span class="sub-name">AIRCRAFT ALERT STATUS, MINUTES</span><p class="sub-desc">IF REQUIRED, ENTER THE READINESS STATUS EXPRESSED AS AN INDICATION OF THE TIME IN MINUTES FOR AN AIRCRAFT TO BE AIRBORNE AFTER THE LAUNCH ORDER IS RECEIVED, FOR EXAMPLE <code>"30M"</code>. See table <a href="../ffirn/2142-1.0.html"><b>2142</b></a> which is a composite</p></div><div class="subfield" id="field-9c"><span class="sub-id">9C</span><span class="sub-name">AIRCRAFT ALERT CODE</span><p class="sub-desc">ENTER THE APPROPRIATE READINESS STATUS CODE, FOR EXAMPLE <code>"RED"</code>. See table <a href="../ffirn/1798-1.0.html#fudn-2"><b>1798/2</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-9d"><span class="sub-id">9D</span><span class="sub-name">AIRCRAFT ALERT READINESS STATE</span><p class="sub-desc">ENTER THE AIRCRAFT ALERT READINESS STATE,<code>"RS"</code> FOLLOWED BY A 2-DIGIT NUMBER, FOR EXAMPLE: <code>"RS10"</code>. See table <a href="../ffirn/1798-1.0.html#fudn-3"><b>1798/3</b></a> which is an alphanumeric range</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>DEPARTURE LOCATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-22</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OF DEPARTURE OF THE MISSION.</p><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">ICAO DEPARTURE LOCATION <span class="code">DEPLOC</span></span><p class="sub-desc">ENTER <code>"DEPLOC:"</code> FOLLOWED BY THE ICAO INDICATOR OF THE BASE FROM WHICH THE AIRCRAFT WILL DEPART, FOR EXAMPLE: <code>"DEPLOC:KGZ6"</code>. See table <a href="../ffirn/1125-1.0.html#fudn-4"><b>1125/4</b></a> which is an instructive entry</p></div><div class="subfield" id="field-10b"><span class="sub-id">10B</span><span class="sub-name">DEPARTURE LOCATION NAME <span class="code">DEPNAME</span></span><p class="sub-desc">ENTER <code>"DEPNAME:"</code> FOLLOWED BY THE NAME OF THE DESIGNATED PLACE, FOR EXAMPLE: <code>"DEPNAME:TUZLOC"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-84"><b>1022/84</b></a> which is an instructive entry</p></div><div class="subfield" id="field-10c"><span class="sub-id">10C</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-10d"><span class="sub-id">10D</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>DEPARTURE DATE</h3><span class="field-meta"><span class="chip chip-o">O</span> 10-10</span></header><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">DAY-TIME AND MONTH OF DEPARTURE</span><p class="sub-desc">ENTER THE DAY-TIME AND MONTH OF DEPARTURE FOR THE MISSION, FOR EXAMPLE: <code>"281030ZFEB"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+<article class="field" id="field-12"><header><span class="num">12</span><h3>RECOVERY LOCATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-22</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OF RECOVERY FOR THE MISSION.</p><div class="subfield" id="field-12a"><span class="sub-id">12A</span><span class="sub-name">ICAO RECOVERY BASE <span class="code">ARRLOC</span></span><p class="sub-desc">ENTER <code>"ARRLOC:"</code> FOLLOWED BY THE ICAO INDICATOR OF THE BASE AT WHICH AIRCRAFT WILL LAND, FOR EXAMPLE: <code>"ARRLOC:KDZ7"</code>. See table <a href="../ffirn/1125-1.0.html#fudn-5"><b>1125/5</b></a> which is an instructive entry</p></div><div class="subfield" id="field-12b"><span class="sub-id">12B</span><span class="sub-name">RECOVERY LOCATION NAME <span class="code">ARRNAME</span></span><p class="sub-desc">ENTER <code>"ARRNAME:"</code> FOLLOWED BY THE NAME OF DESIGNATED PLACE, FOR EXAMPLE: <code>"ARRNAME:CV96"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-10"><b>1022/10</b></a> which is an instructive entry</p></div><div class="subfield" id="field-12c"><span class="sub-id">12C</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-12d"><span class="sub-id">12D</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div></article>
+<article class="field" id="field-13"><header><span class="num">13</span><h3>RECOVERY DATE</h3><span class="field-meta"><span class="chip chip-o">O</span> 10-10</span></header><div class="subfield" id="field-13a"><span class="sub-id">13A</span><span class="sub-name">DAY-TIME AND MONTH OF RECOVERY</span><p class="sub-desc">ENTER THE DAY-TIME AND MONTH OF RECOVERY, FOR EXAMPLE: <code>"211045ZAPR"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F9 RP (([^]F7 EQ /G/*) | ([^]F8 EQ /G/*))</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>-</dd>
+      <dt>Related documents</dt><dd><ul><li>AJP-1 Allied Joint Doctrine</li><li>AJP-3 Allied Joint Operations</li><li>AJP-3.3 Joint Air Space Operations Doctrine</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (AIR) AIR OPERATIONS WORKING GROUP (AOWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>ATO</td><td class="code">F058</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/AMSNDAT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

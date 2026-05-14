@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SECTOR · Sector Description</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/SECTOR 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>SECTOR</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">SECTOR DESCRIPTION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">SECTOR</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-38</td><td class="name"><a href="#field-1">AREA NAME</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-54</td><td class="name"><a href="#field-2">GEOGRAPHIC LOCATION</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-3">INNER RADIUS</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-4">OUTER RADIUS</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-5">LEFT AREA BOUNDARY</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-6">RIGHT AREA BOUNDARY</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">SECTOR<span class="slash">/</span>GREENFIELD11<span class="slash">/</span>PLACE:BUOY 10A<span class="slash">/</span>12NM<span class="slash">/</span>30NM<span class="slash">/</span>235<span class="slash">/</span>300<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>AREA NAME</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-38</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">AREA NAME</span><p class="sub-desc">ENTER THE NAME OF THE AREA DEFINED BY THE SECTOR, FOR EXAMPLE: <code>"GREENFIELD 11"</code>. IF THE AREA IS UNDESIGNATED, ENTER <code>"UNNAMED AREA"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-69"><b>1022/69</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>GEOGRAPHIC LOCATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-54</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OR OTHER POINT UPON WHICH THE SECTOR IS CENTRED.</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-2c"><span class="sub-id">2C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-2d"><span class="sub-id">2D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-2e"><span class="sub-id">2E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-2f"><span class="sub-id">2F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-2g"><span class="sub-id">2G</span><span class="sub-name">GEOGRAPHIC POSITION, GEOREF, CENTIMINUTE <span class="code">GEO</span></span><p class="sub-desc">ENTER <code>"GEO:"</code> FOLLOWED BY THE SECTOR CENTRE LOCATION AS GEOREF, CENTIMINUTE, FOR EXAMPLE: <code>"GEO:ABAB11223344"</code>. See table <a href="../ffirn/2018-1.0.html"><b>2018</b></a> which is a composite</p></div><div class="subfield" id="field-2h"><span class="sub-id">2H</span><span class="sub-name">POSITION OR POINT NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER <code>"NAME:"</code> FOLLOWED BY THE PRE-DEFINED NAME OR DESIGNATOR FOR THE SECTOR CENTRE, FOR EXAMPLE: <code>"NAME:AA"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-18"><b>1022/18</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2i"><span class="sub-id">2I</span><span class="sub-name">TRUE BEARING AND DISTANCE IN NM FROM REFERENCE POINT <span class="code">TBRN</span></span><p class="sub-desc">ENTER <code>"TBRN:"</code> FOLLOWED BY A LOCATION EXPRESSED AS A TRUE BEARING AND DISTANCE IN NAUTICAL MILES FROM A SPECIFIED REFERENCE POINT, FOR EXAMPLE: <code>"TBRN:205-PORTLAND BILL LT-34.5"</code>. See table <a href="../ffirn/2016-1.0.html"><b>2016</b></a> which is a composite</p></div><div class="subfield" id="field-2j"><span class="sub-id">2J</span><span class="sub-name">UNIT NAME <span class="code">UNIT</span></span><p class="sub-desc">ENTER <code>"UNIT:"</code> FOLLOWED BY THE NAME OR IDENTIFIER OF THE UNIT UPON WHICH THE SECTOR IS CENTRED, FOR EXAMPLE: <code>"UNIT:JOHAN DE WITT"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-48"><b>1022/48</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2k"><span class="sub-id">2K</span><span class="sub-name">ATP-1 POSITION DESIGNATOR <span class="code">RP</span></span><p class="sub-desc">ENTER <code>"RP:"</code> FOLLOWED BY THE ATP-1 POSITION DESIGNATOR, FOR EXAMPLE: <code>"RP:ZZ"</code>. See table <a href="../ffirn/1612-1.0.html#fudn-1"><b>1612/1</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2l"><span class="sub-id">2L</span><span class="sub-name">PLACE NAME, EXTENDED <span class="code">PLACE</span></span><p class="sub-desc">ENTER <code>"PLACE:"</code> FOLLOWED BY THE EXTENDED NAME OF THE ASSOCIATED PLACE, FOR EXAMPLE: <code>"PLACE:BUOY 10A"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-261"><b>1022/261</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2m"><span class="sub-id">2M</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES VERIFIED <span class="code">SUB</span></span><p class="sub-desc">ENTER <code>"SUB:"</code> FOLLOWED BY THE LATITUDE AND LONGITUDE UP TO 1/10,000 OF A MINUTE, VERIFIED, FOR EXAMPLE: <code>"SUB:2010.30N6-01040.20W7"</code>. See table <a href="../ffirn/2577-1.0.html"><b>2577</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>INNER RADIUS</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">INNER RADIUS, NAUTICAL MILES</span><p class="sub-desc">ENTER THE SECTOR INNER RADIUS FOLLOWED BY <code>"NM"</code> TO INDICATE MEASUREMENT IN NAUTICAL MILES, FOR EXAMPLE: <code>"12NM"</code>. See table <a href="../ffirn/2276-1.0.html"><b>2276</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>OUTER RADIUS</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">OUTER RADIUS, NAUTICAL MILES</span><p class="sub-desc">ENTER THE SECTOR OUTER RADIUS FOLLOWED BY <code>"NM"</code> TO INDICATE MEASUREMENT IN NAUTICAL MILES, FOR EXAMPLE: <code>"30NM"</code>. See table <a href="../ffirn/2276-1.0.html"><b>2276</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>LEFT AREA BOUNDARY</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">LEFT AREA BOUNDARY IN DEGREES TRUE</span><p class="sub-desc">ENTER THE LEFT-MOST SECTOR BEARING IN DEGREES TRUE, FOR EXAMPLE: <code>"235"</code>. See table <a href="../ffirn/1791-1.0.html#fudn-7"><b>1791/7</b></a> a range [000 through 360]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>RIGHT AREA BOUNDARY</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">RIGHT AREA BOUNDARY IN DEGREES TRUE</span><p class="sub-desc">ENTER THE RIGHT-MOST SECTOR BEARING IN DEGREES TRUE, FOR EXAMPLE: <code>"300"</code>. See table <a href="../ffirn/1791-1.0.html#fudn-8"><b>1791/8</b></a> a range [000 through 360]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>GREEN</td><td class="code">N023</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OPTASK AAW</td><td class="code">N065</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OPTASK ASUW</td><td class="code">N010</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OPTASK ASW</td><td class="code">N069</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>PURPLE</td><td class="code">N024</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>RMPSITSUM</td><td class="code">N022</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUBDANGER</td><td class="code">N005</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUBFORSUM</td><td class="code">N044</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/SECTOR%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

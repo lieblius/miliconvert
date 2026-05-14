@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LOGASREQ · Logistics Assistance Request</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/LOGA~187.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>LOGASREQ</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">A027</span></div>
+    </div>
+    <p class="subtitle">LOGISTICS ASSISTANCE REQUEST</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE LOGASREQ IS USED BY LAND FORCES TO REQUEST LOGISTICS ASSISTANCE.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">9 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/DTG-1.0.html">DTG</a></td><td>6</td><td>DATE-TIME GROUP</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ORGIDDFT-1.0.html">ORGIDDFT</a></td><td>7</td><td>ORGANIZATION DESIGNATOR OF DRAFTER/RELEASER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/MAPNOGD-1.0.html">MAPNOGD</a></td><td>8</td><td>MAP DATA WITHOUT GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td>ü</td><td>M</td><td class="setid"><a class="set-link" href="../sets/POCDATA-1.0.html">POCDATA</a></td><td>9</td><td>POINT OF CONTACT</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">LOGISTIC ASSISTANCE REQUEST SEGMENT</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/RQITEM-1.0.html">RQITEM</a></td><td>10</td><td>REQUEST ITEMS</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/STOCKSOH-1.0.html">STOCKSOH</a></td><td>11</td><td>STOCKS ON HAND</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ORGID-1.0.html">ORGID</a></td><td>12</td><td>ORGANIZATION DESIGNATOR</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TGTDATE-1.0.html">TGTDATE</a></td><td>13</td><td>TARGET DATE FOR DELIVERY</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TRANREQ-1.0.html">TRANREQ</a></td><td>14</td><td>TRANSPORT REQUIRED</td></tr><tr><td>1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/TRANSDES-1.0.html">TRANSDES</a></td><td>15</td><td>TRANSPORTATION DESTINATION</td></tr><tr><td>1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/OBSTRUCT-1.0.html">OBSTRUCT</a></td><td>16</td><td>OBSTRUCTION</td></tr><tr><td>1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/REFUELOC-1.0.html">REFUELOC</a></td><td>17</td><td>MISSION REFUELLING LOCATION AND FUEL INFORMATION</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>18</td><td>ADDITIONAL SERVICES REQUIRED</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>19</td><td>IMPACT OF NONSUPPLY</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/PAYMENT-1.0.html">PAYMENT</a></td><td>20</td><td>METHOD OF REIMBURSEMENT</td></tr><tr><td>1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>21</td><td>REIMBURSEMENT INFORMATION</td></tr></tbody></table></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>A027</dd>
+      <dt>Related documents</dt><dd><ul><li>STANAG 2034</li><li>STANAG 2135</li><li>STANAG 2434</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (ARMY) LAND FORCES LOGISTICS DOCTRINE WORKING GROUP (LOGWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/LOGA~187.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

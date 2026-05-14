@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OPSTAT READINESS (SUBMARINE OPERATION CAPABILITY STATUS)</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/OPST~223.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>OPSTAT READINESS (SUBMARINE OPERATION CAPABILITY STATUS)</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">N125</span></div>
+    </div>
+    <p class="subtitle"></p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE OPSTAT READINESS IS A MESSAGE EXCHANGED BETWEEN SUBOPAUTHS PRIOR TO TACON BEING TRANSFERRED.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">14 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SUBRED-1.0.html">SUBRED</a></td><td>4</td><td>SUBMARINE READINESS</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ASWCAP-1.0.html">ASWCAP</a></td><td>5</td><td>SUBMARINE ASW CAPABILITY</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ASUWCAP-1.0.html">ASUWCAP</a></td><td>6</td><td>SUBMARINE ASUW CAPABILITY</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/AAWCAP-1.0.html">AAWCAP</a></td><td>7</td><td>SUBMARINE AAW CAPABILITY</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/STRIKCAP-1.0.html">STRIKCAP</a></td><td>8</td><td>SUBMARINE STRIKE CAPABILITY</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SUPPCAP-1.0.html">SUPPCAP</a></td><td>9</td><td>SUBMARINE SUPPORT CAPABILITY</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MINECAP-1.0.html">MINECAP</a></td><td>10</td><td>SUBMARINE MINE WARFARE CAPABILITY</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/CSARCAP-1.0.html">CSARCAP</a></td><td>11</td><td>SUBMARINE COMBAT SEARCH AND RESCUE CAPABILITY</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MIOCAP-1.0.html">MIOCAP</a></td><td>12</td><td>SUBMARINE MARITIME INTERDICTION CAPABILITY</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SPECCAP-1.0.html">SPECCAP</a></td><td>13</td><td>SUBMARINE SPECIAL OPERATIONS CAPABILITY</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SURVCAP-1.0.html">SURVCAP</a></td><td>14</td><td>SUBMARINE SURVEILLANCE CAPABILITY</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>N125</dd>
+      <dt>Related documents</dt><dd><ul><li>ATP-18</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (NAVY) MARITIME OPERATIONS WORKING GROUP (MAROPS WG)</dd>
+      <dt>Notes</dt><dd>THE OPSTAT READINESS SHOULD BE READ IN CONJUNCTION WITH THE OPSTAT UNIT MESSAGE SENT BY THE SUBMARINE IAW THE INSTRUCTIONS IN ATP-18. THE STRUCTURE PROVIDES THE SUBOPAUTH ASSUMING TACON WITH INFORMATION ABOUT THE CAPABILITY OF THE SUBMARINE IN THE WARFARE AREAS IDENTIFIED. A POSITIVE STATEMENT IS REQUIRED IF THE SUBMARINE DOES NOT HAVE A CAPABILITY IN ONE OF THE AREAS OF WARFARE IDENTIFIED. A SEPARATE MESSAGE IS REQUIRED FOR EACH SUBMARINE.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/OPST~223.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NNFP.FP · Non-Nuclear Fire Planning-Fire Plan</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/NNFP.FP 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>NNFP.FP</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">A040</span></div>
+    </div>
+    <p class="subtitle">NON-NUCLEAR FIRE PLANNING-FIRE PLAN</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE NNFP.FP IS USED TO TRANSMIT OR DELETE A TARGET AND/OR ORDERS CONCERNING A TARGET FOR A FIRE PLAN OR SPECIFIED TARGET LIST, OR TO DELETE AN ENTIRE FIRE PLAN.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">23 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/OPT-1.0.html">OPT</a></td><td>6</td><td>OPTION</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/FPN-1.0.html">FPN</a></td><td>7</td><td>FIRE PLAN NAME</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/TNO-1.0.html">TNO</a></td><td>8</td><td>TARGET NUMBER</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TGINST-1.0.html">TGINST</a></td><td>9</td><td>TARGET INSTANCE</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GRIDTG-1.0.html">GRIDTG</a></td><td>10</td><td>TARGET LOCATION</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TST-1.0.html">TST</a></td><td>11</td><td>TARGET TYPE AND SUB-TYPE</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/STR-1.0.html">STR</a></td><td>12</td><td>TARGET STRENGTH</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/RVA-1.0.html">RVA</a></td><td>13</td><td>REPORT VALUE ACCURACY</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/SIZ-1.0.html">SIZ</a></td><td>14</td><td>TARGET SIZE</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/RHR-1.0.html">RHR</a></td><td>15</td><td>TIME RELATIVE TO H-HOUR</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/PRI-1.0.html">PRI</a></td><td>16</td><td>TARGET PRIORITY</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GRP-1.0.html">GRP</a></td><td>17</td><td>TARGET GROUP</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TLD-1.0.html">TLD</a></td><td>18</td><td>TARGET LIST DESIGNATOR</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/TRJ-1.0.html">TRJ</a></td><td>24</td><td>TRAJECTORY TYPE</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/VOLS-1.0.html">VOLS</a></td><td>25</td><td>VOLLEYS</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/SHL-1.0.html">SHL</a></td><td>26</td><td>PROJECTILES (SHELLS)</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/FUZE-1.0.html">FUZE</a></td><td>27</td><td>FUZE</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/EFR-1.0.html">EFR</a></td><td>28</td><td>EFFECTS REQUIRED</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">FIRE UNIT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (5 times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/UNT-1.0.html">UNT</a></td><td>19</td><td>FIRE UNIT</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TRJ-1.0.html">TRJ</a></td><td>20</td><td>TRAJECTORY TYPE</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/VOLS-1.0.html">VOLS</a></td><td>21</td><td>VOLLEYS</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/SHL-1.0.html">SHL</a></td><td>22</td><td>PROJECTILES (SHELLS)</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/FUZE-1.0.html">FUZE</a></td><td>23</td><td>FUZE</td></tr></tbody></table></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>A040</dd>
+      <dt>Related documents</dt><dd><ul><li>ASCA-012 02 CTIDP</li><li>STANAG 2432</li><li>STANAG 2434</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (ARMY) ARTILLERY WORKING GROUP (ARTYWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/NNFP.FP%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

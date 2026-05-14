@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADSIGHT · Additional Target Sightings</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/ADSIGHT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>ADSIGHT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ADDITIONAL TARGET SIGHTINGS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">ADSIGHT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-1">TARGET CATEGORY CODE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">5-29</td><td class="name"><a href="#field-2">TARGET CATEGORY DESIGNATOR</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-3">TARGET DESCRIPTION</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-4</td><td class="name"><a href="#field-4">NUMBER OF TARGET ELEMENTS</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-5">GEOGRAPHICAL ENTITY</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-48</td><td class="name"><a href="#field-6">TARGET LOCATION</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-7">TARGET ACTIVITY DESCRIPTION</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-7</td><td class="name"><a href="#field-8">DAY-TIME</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-4</td><td class="name"><a href="#field-9">TARGET COURSE</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-7</td><td class="name"><a href="#field-10">TARGET SPEED</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">ADSIGHT<span class="slash">/</span>01<span class="slash">/</span>AIRFIELD<span class="slash">/</span>EQPT:FIGHTER AIRCRAFT<span class="slash">/</span>5<span class="slash">/</span>RS<span class="slash">/</span>5010.20N-01530.40E</span>
+<span class="row"><span class="slash">/</span>ARMING<span class="slash">/</span>201200Z<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>TARGET CATEGORY CODE</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">TARGET CATEGORY CODE</span><p class="sub-desc">ENTER THE TARGET CATEGORY CODE, FOR EXAMPLE: <code>"01"</code>. See table <a href="../ffirn/1309-1.0.html#fudn-2"><b>1309/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>TARGET CATEGORY DESIGNATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 5-29</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">TARGET CATEGORY DESIGNATOR</span><p class="sub-desc">ENTER THE TARGET CATEGORY DESIGNATOR, FOR EXAMPLE: <code>"AIRFIELD"</code>. See table <a href="../ffirn/1309-1.0.html#fudn-4"><b>1309/4</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>TARGET DESCRIPTION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><p class="field-summary">ENTER A DESCRIPTION OF THE TARGET OF THE TARGET BY GIVING EITHER ON OF THE FOLLOWING:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">TARGET ELEMENT DESCRIPTION</span><p class="sub-desc">ENTER THE TARGET ELEMENT DESCRIPTION, LITERAL ENTRY, FOR EXAMPLE: "POL TANKS". See table <a href="../ffirn/1363-1.0.html#fudn-7"><b>1363/7</b></a> which is an instructive entry</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">EQUIPMENT TYPE <span class="code">EQPT</span></span><p class="sub-desc">ENTER <code>"EQPT:"</code> FOLLOWED BY THE EQUIPMENT TYPE, FOR EXAMPLE: <code>"EQPT:FIGHTER AIRCRAFT"</code>. See table <a href="../ffirn/1135-1.0.html#fudn-1"><b>1135/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>NUMBER OF TARGET ELEMENTS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-4</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">NUMBER OF TARGET ELEMENTS</span><p class="sub-desc">ENTER NUMBER OF TARGET ELEMENTS, FOR EXAMPLE: <code>"5"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-83"><b>1044/83</b></a> a range [1 through 9999]</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>GEOGRAPHICAL ENTITY</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">GEOGRAPHICAL ENTITY</span><p class="sub-desc">IF USED, ENTER CODE FROM STANAG 1059 THAT INDICATES THE NATIONALITY OF THE TARGET, FOR EXAMPLE: <code>"RS"</code>. See table <a href="../ffirn/1026-1.0.html#fudn-1"><b>1026/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>TARGET LOCATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-48</span></header><p class="field-summary">THE GEOGRAPHICAL POSITION OF THE TARGET.</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-6b"><span class="sub-id">6B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-6c"><span class="sub-id">6C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-6d"><span class="sub-id">6D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-6e"><span class="sub-id">6E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-6f"><span class="sub-id">6F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-6g"><span class="sub-id">6G</span><span class="sub-name">TARGET POSITION, TRUE BEARING AND DISTANCE IN NM <span class="code">BAR</span></span><p class="sub-desc">ENTER <code>"BAR:"</code> FOLLOWED BY THE BEARING AND RANGE OF THE TARGET, FOR EXAMPLE: <code>"BAR:090REGENSBURG100.5"</code>. See table <a href="../ffirn/2016-1.0.html"><b>2016</b></a> which is a composite</p></div><div class="subfield" id="field-6h"><span class="sub-id">6H</span><span class="sub-name">ACTIVITY LOCATION NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER <code>"NAME:"</code> FOLLOWED BY THE TARGET LOCATION NAME, FOR EXAMPLE: <code>"NAME:REGENSBURG"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-103"><b>1022/103</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>TARGET ACTIVITY DESCRIPTION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">TARGET ACTIVITY DESCRIPTION</span><p class="sub-desc">ENTER TARGET ACTIVITY DESCRIPTION [LITERAL], FOR EXAMPLE: <code>"ARMING"</code>. See table <a href="../ffirn/1299-1.0.html#fudn-15"><b>1299/15</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>DAY-TIME</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-7</span></header><p class="field-summary">ENTER DAY-TIME IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">DAY-TIME OF POSITION</span><p class="sub-desc">ENTER TIME INFORMATION IN THE FORM: DAY [01-31], HOUR [00-23], MINUTE [00-59], AND TIME ZONE INDICATOR [1A], FOR EXAMPLE: <code>"201200Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>TARGET COURSE</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-4</span></header><p class="field-summary">IF USED, ENTER THE TARGET COURSE IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">TARGET COURSE IN DEGREES</span><p class="sub-desc">ENTER DIRECTION INFORMATION IN DEGREES [000-359] FOLLOWED BY A ONE LETTER CODE INDICATING THE ANGULAR MEASUREMENT REFERENCE, FOR EXAMPLE: <code>"180T"</code>. See table <a href="../ffirn/2065-1.0.html"><b>2065</b></a> which is a composite</p></div><div class="subfield" id="field-9b"><span class="sub-id">9B</span><span class="sub-name">DIRECTION OF MOVEMENT (COMPASS POINT)</span><p class="sub-desc">ENTER THE DIRECTION OF MOVEMENT BY COMPASS POINT, FOR EXAMPLE: <code>"SSW"</code>. See table <a href="../ffirn/1161-1.0.html#fudn-1"><b>1161/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>TARGET SPEED</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-7</span></header><p class="field-summary">SPECIFY THE TARGET SPEED IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">TARGET SPEED <span class="code">TGTSPEED</span></span><p class="sub-desc">ENTER <code>"TGTSPEED:"</code> FOLLOWED BY THE TARGET SPEED AND A UNIT OF SPEED MEASUREMENT, FOR EXAMPLE: <code>"TGTSPEED:500KTS"</code>. See table <a href="../ffirn/2063-1.0.html"><b>2063</b></a> which is a composite</p></div><div class="subfield" id="field-10b"><span class="sub-id">10B</span><span class="sub-name">SPEED QUALIFIER <span class="code">SPDQUAL</span></span><p class="sub-desc">ENTER <code>"SPDQUAL:"</code> FOLLOWED BY THE CODE FOR A SPEED QUALIFIER, FOR EXAMPLE: <code>"SPDQUAL:STAT"</code>. See table <a href="../ffirn/1672-1.0.html#fudn-1"><b>1672/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>RECEXREP</td><td class="code">J103</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/ADSIGHT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

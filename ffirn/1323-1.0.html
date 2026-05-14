@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1323 · Tactical Unit Designator</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1323 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1323</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">TACTICAL UNIT DESIGNATOR</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">A DESIGNATOR USED TO SPECIFY A TACTICAL UNIT.</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (7)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">SECTION</a></td><td class="code">1-1</td><td>Alphanumeric</td><td>THE DESIGNATION OF A SECTION OR LAUNCHER.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-3">3</a></td><td><a href="#fudn-3">PLATOON</a></td><td class="code">1-1</td><td>Alphanumeric</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-4">4</a></td><td><a href="#fudn-4">BATTERY COMPANY</a></td><td class="code">1-1</td><td>Alphanumeric</td><td>REFERS TO AN ARTILLERY BATTERY OR INFANTRY, MECH, ARMOUR OR TANK COMPANY, WHICH ARE ORGANISATIONALLY ON THE SAME LEVEL: SOME NATIONS MAY REFER TO COMPANY AS A SQUADRON WHICH IS OPERATIONALLY THE SAME.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-5">5</a></td><td><a href="#fudn-5">BATTALION REGIMENT</a></td><td class="code">1-3</td><td>Instructive</td><td>REFERS TO AN ARTILLERY BATTALION IN MANY NATIONAL ARMIES OR ARTILLERY REGIMENT IN THE BRITISH AND CANADIAN ARMIES, WHICH ARE ORGANIZATIONALLY ON THE SAME LEVEL. MAY ALSO BE USED TO REFER TO MANOEUVRE UNITS TO WHICH ARTILLERY OBSERVERS AND LIAISON TEAMS MAY BE ASSIGNED.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-6">6</a></td><td><a href="#fudn-6">REGIMENT BRIGADE DIVISION</a></td><td class="code">1-3</td><td>Instructive</td><td>REFERS TO ARTILLERY REGIMENTS IN NATIONS OTHER THEN THE UK AND CA, ARTILLERY BRIGADES AND DIVISION ARTILLERY WHICH ARE ORGANIZATIONALLY ON THE SAME LEVEL (CONTAINING 2 OR MORE ARTILLERY BATTALIONS OR ARTILLERY REGIMENTS (UK &amp; CA)). MAY ALSO BE USED TO REFER TO MANOEUVRE UNITS TO WHICH ARTILLERY OBSERVERS AND LIAISON TEAMS MAY BE ASSIGNED.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-7">7</a></td><td><a href="#fudn-7">CORPS TROOPS OR DIVISION DESIGNATOR</a></td><td class="code">1-1</td><td>Alphanumeric</td><td>A DESIGNATOR ASSIGNED BY CORPS TO UNIQUELY IDENTIFY EACH OF ITS CORPS LEVEL ASSETS OR DIVISIONS.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-8">8</a></td><td><a href="#fudn-8">DIVISION TROOPS OR BRIGADE DESIGNATOR</a></td><td class="code">1-1</td><td>Integer</td><td>A DESIGNATOR ASSIGNED BY A DIVISION TO UNIQUELY IDENTIFY EACH OF ITS DIVISION LEVEL ASSETS OR BRIGADES.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1323/2 - SECTION (1-1)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th colspan="2">SECTION</th><th colspan="2">Range - Alphanumeric (1-1)</th><th>Explanation</th></tr></thead><tbody><tr><td>First Value</td><td>Second Value</td><td>Last Value</td><td>Omit</td><td rowspan="4">None</td></tr><tr><td>A</td><td>B</td><td>Z</td><td></td></tr><tr><td>0</td><td>1</td><td>9</td><td></td></tr><tr><td colspan="2">Regular Expression</td><td colspan="2">([A-Z])|(([0-9]))</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-3"><summary><span class="fudn-title">Table 1323/3 - PLATOON (1-1)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th colspan="2">PLATOON</th><th colspan="2">Range - Alphanumeric (1-1)</th><th>Explanation</th></tr></thead><tbody><tr><td>First Value</td><td>Second Value</td><td>Last Value</td><td>Omit</td><td rowspan="4">None</td></tr><tr><td>A</td><td>B</td><td>Z</td><td></td></tr><tr><td>0</td><td>1</td><td>9</td><td></td></tr><tr><td colspan="2">Regular Expression</td><td colspan="2">([A-Z])|(([0-9]))</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-4"><summary><span class="fudn-title">Table 1323/4 - BATTERY COMPANY (1-1)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th colspan="2">BATTERY COMPANY</th><th colspan="2">Range - Alphanumeric (1-1)</th><th>Explanation</th></tr></thead><tbody><tr><td>First Value</td><td>Second Value</td><td>Last Value</td><td>Omit</td><td rowspan="4">None</td></tr><tr><td>A</td><td>B</td><td>Z</td><td></td></tr><tr><td>0</td><td>1</td><td>9</td><td></td></tr><tr><td colspan="2">Regular Expression</td><td colspan="2">([A-Z])|(([0-9]))</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-5"><summary><span class="fudn-title">Table 1323/5 - BATTALION REGIMENT (1-3)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>BATTALION REGIMENT</th><th>Instructive - Allowable Entries (1-3)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Numeric (0-9)</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[A-Z0-9]{1,3}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-6"><summary><span class="fudn-title">Table 1323/6 - REGIMENT BRIGADE DIVISION (1-3)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>REGIMENT BRIGADE DIVISION</th><th>Instructive - Allowable Entries (1-3)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Numeric (0-9)</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[A-Z0-9]{1,3}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-7"><summary><span class="fudn-title">Table 1323/7 - CORPS TROOPS OR DIVISION DESIGNATOR (1-1)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th colspan="2">CORPS TROOPS OR DIVISION DESIGNATOR</th><th colspan="2">Range - Alphanumeric (1-1)</th><th>Explanation</th></tr></thead><tbody><tr><td>First Value</td><td>Second Value</td><td>Last Value</td><td>Omit</td><td rowspan="3">None</td></tr><tr><td>A</td><td>B</td><td>Z</td><td></td></tr><tr><td colspan="2">Regular Expression</td><td colspan="2">[A-Z]</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-8"><summary><span class="fudn-title">Table 1323/8 - DIVISION TROOPS OR BRIGADE DESIGNATOR (1-1)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>DIVISION TROOPS OR BRIGADE DESIGNATOR</th><th colspan="2">Range - Integer (1-1)</th><th>Explanation</th></tr></thead><tbody><tr><td></td><td>MIN Value</td><td>MAX Value</td><td rowspan="2">None</td></tr><tr><td></td><td>0</td><td>9</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>2</td><td>UNT</td><td>1.0</td><td>In Service</td></tr><tr><td>3</td><td>UNT</td><td>1.0</td><td>In Service</td></tr><tr><td>4</td><td>FSP</td><td>1.0</td><td>In Service</td></tr><tr><td>4</td><td>UNT</td><td>1.0</td><td>In Service</td></tr><tr><td>5</td><td>FSP</td><td>1.0</td><td>In Service</td></tr><tr><td>5</td><td>UNR</td><td>1.0</td><td>In Service</td></tr><tr><td>5</td><td>UNT</td><td>1.0</td><td>In Service</td></tr><tr><td>6</td><td>FSP</td><td>1.0</td><td>In Service</td></tr><tr><td>6</td><td>UNR</td><td>1.0</td><td>In Service</td></tr><tr><td>6</td><td>UNT</td><td>1.0</td><td>In Service</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FFIRN</th><th>FUDN</th><th>Field Format Name</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>2015</td><td>7</td><td>OBSTACLE NUMBER</td><td>1.0</td><td>In Service</td></tr><tr><td>2015</td><td>8</td><td>OBSTACLE NUMBER</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">10 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">2</td><td>UNT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">3</td><td>UNT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">4</td><td>FSP</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">4</td><td>UNT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">5</td><td>FSP</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">5</td><td>UNR</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">5</td><td>UNT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">6</td><td>FSP</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">6</td><td>UNR</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">6</td><td>UNT</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><span class="muted">None</span></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1323%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

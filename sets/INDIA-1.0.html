@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INDIA · Release Information On Chemical/Biological//Radiological/Nuclear Incident</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/INDIA 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>INDIA</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">RELEASE INFORMATION ON CHEMICAL/BIOLOGICAL//RADIOLOGICAL/NUCLEAR INCIDENT</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">INDIA</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-1">TYPE OF AGENT RELEASE HEIGHT</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-4</td><td class="name"><a href="#field-2">AGENT DEFINITION</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-3">TYPE OF PERSISTENCY</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-5</td><td class="name"><a href="#field-4">TYPE OF DETECTION</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">INDIA<span class="slash">/</span>SURF<span class="slash">/</span>TA:INCP<span class="slash">/</span>P<span class="slash">/</span>BIDS<span class="slash">/</span>FOX<span class="term">//</span></span>
+<span class="row">INDIA<span class="slash">/</span>AIR<span class="slash">/</span>AN:CLA<span class="slash">/</span>T<span class="slash">/</span>LSCAD<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>TYPE OF AGENT RELEASE HEIGHT</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">TYPE OF AGENT RELEASE HEIGHT</span><p class="sub-desc">ENTER THE TYPE OF AGENT-RELEASE HEIGHT, FOR EXAMPLE: <code>"AIR"</code>. See table <a href="../ffirn/1735-1.0.html#fudn-3"><b>1735/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>AGENT DEFINITION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-4</span></header><p class="field-summary">IF USED, PROVIDES THE IDENTIFICATION OF AGENT IN ONE OF THE THREE FOLLOWING WAYS:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">TYPE OF AGENT <span class="code">TA</span></span><p class="sub-desc">ENTER <code>"TA:"</code> FOLLOWED BY THE CATEGORY OF THE GROUP TO WHICH PERTAINS THE AGENT, FOR EXAMPLE: <code>"TA:NERV"</code>. See table <a href="../ffirn/1531-1.0.html#fudn-5"><b>1531/5</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">AGENT NAME <span class="code">AN</span></span><p class="sub-desc">ENTER <code>"AN:"</code> FOLLOWED BY THE NAME OF THE INDIVIDUAL AGENT, FOR EXAMPLE: <code>"AN:IO"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-9"><b>1022/9</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2c"><span class="sub-id">2C</span><span class="sub-name">UN NA IDENTIFICATION NUMBER</span><p class="sub-desc">ENTER THE FOUR DIGITS GIVING THE AGENT IDENTIFICATION AS DEFINED BY STANAG 2909, FOR EXAMPLE: <code>"4639"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-240"><b>1012/240</b></a> a range [0000 through 9999]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>TYPE OF PERSISTENCY</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">TYPE OF PERSISTENCY</span><p class="sub-desc">IF USED, ENTER THE TYPE OF PERSISTENCY, FOR EXAMPLE: <code>"NP"</code>. See table <a href="../ffirn/1531-1.0.html#fudn-2"><b>1531/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>TYPE OF DETECTION</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-5</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">TYPE OF DETECTION</span><p class="sub-desc">IF USED, ENTER THE TYPE OF DETECTOR, DETECTOR SYSTEM OR AGENT DETECTOR, REPEATING ONCE IF REQUIRED, FOR EXAMPLE: <code>"FOX"</code>. See table <a href="../ffirn/1736-1.0.html#fudn-1"><b>1736/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>ATP-45 (B), ANNEXES B AND C</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>BIOCHEM1</td><td class="code">J127</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>BIOCHEM2</td><td class="code">J128</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>BIOCHEM3</td><td class="code">J129</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>BIOCHEM4</td><td class="code">J130</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>BIOCHEM5</td><td class="code">J131</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>BIOCHEM6</td><td class="code">J132</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>NUC6</td><td class="code">J126</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ROTA1</td><td class="code">J133</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ROTA2</td><td class="code">J134</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ROTA3</td><td class="code">J135</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ROTA4</td><td class="code">J136</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ROTA5</td><td class="code">J137</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ROTA6</td><td class="code">J138</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/INDIA%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

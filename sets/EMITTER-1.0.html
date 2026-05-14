@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMITTER · Non-Acoustic Emission Intercept</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/EMITTER 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>EMITTER</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">NON-ACOUSTIC EMISSION INTERCEPT</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">EMITTER</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-15</td><td class="name"><a href="#field-1">STANDARD EMITTER DESIGNATION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-2">CREDIBILITY</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-5</td><td class="name"><a href="#field-3">ELINT NOTATION OR SORTING CODE</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-4">RADIO/RADAR FUNCTION</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-14</td><td class="name"><a href="#field-5">CRYSTAL FREQUENCY</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-6">CRYSTAL COUNTDOWN</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">EMITTER<span class="slash">/</span>HEADBAND<span class="slash">/</span>LOW<span class="slash">/</span>F24R<span class="slash">/</span>NA<span class="slash">/</span>123.5KHZ<span class="slash">/</span>34<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>STANDARD EMITTER DESIGNATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-15</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">STANDARD EMITTER DESIGNATION</span><p class="sub-desc">ENTER THE LITERAL NICKNAME OF INTERCEPTED EMITTER, FOR EXAMPLE: <code>"SMALL BEAR"</code>. See table <a href="../ffirn/1121-1.0.html#fudn-4"><b>1121/4</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>CREDIBILITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">CREDIBILITY</span><p class="sub-desc">ENTER THE LEVEL OF OPERATOR'S CONFIDENCE IN THE ACCURACY OF EMITTER EVALUATION, FOR EXAMPLE: <code>"LOW"</code>. See table <a href="../ffirn/1461-1.0.html#fudn-1"><b>1461/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>ELINT NOTATION OR SORTING CODE</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-5</span></header><p class="field-summary">PROVIDES THE ELINT NOTATION OR SORTING CODE IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">ELINT NOTATION</span><p class="sub-desc">ENTER A 5-CHARACTER ELINT NOTATION FOR NON-COMMUNICATIONS ELECTRONIC EMISSIONS RELATED TO SUCH EQUIPMENTS, FOR EXAMPLE: <code>"FG23R"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-34"><b>1012/34</b></a> which is an instructive entry</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">SORTING CODE</span><p class="sub-desc">ENTER A 4-CHARACTER CODE WHICH FACILITATES REPORTING EQUIPMENT TYPE THAT HAS NO ASSOCIATED ELINT NOTATION, FOR EXAMPLE: <code>"F34R"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-76"><b>1012/76</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>RADIO/RADAR FUNCTION</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">RADIO RADAR FUNCTION</span><p class="sub-desc">ENTER THE CODE SPECIFYING THE RADIO/RADAR FUNCTION, FOR EXAMPLE: <code>"AQ"</code>. See table <a href="../ffirn/1471-1.0.html#fudn-1"><b>1471/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>CRYSTAL FREQUENCY</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-14</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">CRYSTAL FREQUENCY</span><p class="sub-desc">ENTER THE CRYSTAL FREQUENCY, EXPRESSED AS ONE TO EIGHT NUMERALS PLUS <code>"HZ"</code>, <code>"KHZ"</code>, <code>"MHZ"</code> OR <code>"GHZ"</code>, DECIMAL ALLOWED, FOR EXAMPLE: <code>"1234.5KHZ"</code>. See table <a href="../ffirn/2064-1.0.html"><b>2064</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>CRYSTAL COUNTDOWN</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">CRYSTAL COUNTDOWN</span><p class="sub-desc">ENTER THE CHARACTERISTICS OF SOME RADARS RELATED TO PULSE REPETITION INTERVAL, EXPRESSED BY ONE TO THREE NUMERICS, FOR EXAMPLE: <code>"25"</code>. See table <a href="../ffirn/1472-1.0.html#fudn-1"><b>1472/1</b></a> a range [0 through 999]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>AEW MISREP</td><td class="code">F053</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>LOCATOR</td><td class="code">N025</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>PURPLE</td><td class="code">N024</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/EMITTER%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

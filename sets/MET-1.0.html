@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MET · Meteorological Information</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/MET 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>MET</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">METEOROLOGICAL INFORMATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">MET</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="sep">/</span><a class="slot" href="#field-12">12</a><span class="sep">/</span><a class="slot" href="#field-13">13</a><span class="sep">/</span><a class="slot" href="#field-14">14</a><span class="sep">/</span><a class="slot" href="#field-15">15</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">5-5</td><td class="name"><a href="#field-1">FLIGHT LEVEL</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-2">WIND DIRECTION</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-7</td><td class="name"><a href="#field-3">WIND SPEED, KNOTS</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-7</td><td class="name"><a href="#field-4">VISIBILITY, METRES, KILOMETRES OR NAUTICAL MILES</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-6</td><td class="name"><a href="#field-5">SIGNIFICANT WEATHER</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-6">AMOUNT OF TURBULENCE</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-7">CLOUD COVER</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-8">CLOUD TYPE</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-9">CLOUD BASE ALTITUDE IN HUNDREDS OF FEET</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-10">CLOUD TOP ALTITUDE IN HUNDREDS OF FEET</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-6</td><td class="name"><a href="#field-11">TEMPERATURE, DEGREES CELSIUS OR FAHRENHEIT</a></td></tr>
+<tr><td class="num">12</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-5</td><td class="name"><a href="#field-12">BAROMETRIC PRESSURE IN HECTOPASCALS (MILLIBARS)</a></td></tr>
+<tr><td class="num">13</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-5</td><td class="name"><a href="#field-13">SEA WAVE HEIGHT, FEET OR METRES</a></td></tr>
+<tr><td class="num">14</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-4</td><td class="name"><a href="#field-14">WAVE DIRECTION, DEGREES TRUE, MAGNETIC, GRID OR RELATIVE</a></td></tr>
+<tr><td class="num">15</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-1</td><td class="name"><a href="#field-15">SEA STATE</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">MET<span class="slash">/</span>FL210<span class="slash">/</span>210G<span class="slash">/</span>100KPH<span class="slash">/</span>200KM<span class="slash">/</span>WMO:XXSN<span class="slash">/</span>EXT<span class="slash">/</span>2<span class="slash">/</span>CU<span class="slash">/</span>BASE:200<span class="slash">/</span>TOP:250<span class="slash">/</span>66F<span class="slash">/</span>1013<span class="slash">/</span>20FT<span class="slash">/</span>235T<span class="slash">/</span>2<span class="term">//</span></span>
+<span class="row">MET<span class="slash">/</span>FL120<span class="slash">/</span>VRB<span class="slash">/</span>125MPH<span class="slash">/</span>130NM<span class="slash">/</span>CLR<span class="slash">/</span>LGT<span class="slash">/</span>7<span class="slash">/</span>CC<span class="slash">/</span>BASE:015<span class="slash">/</span>TOP:130<span class="slash">/</span>20C<span class="slash">/</span>29.92<span class="slash">/</span>6M<span class="slash">/</span>146G<span class="slash">/</span>5<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>FLIGHT LEVEL</h3><span class="field-meta"><span class="chip chip-m">M</span> 5-5</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">FLIGHT LEVEL</span><p class="sub-desc">ENTER <code>"FL"</code> FOLLOWED BY THE FLIGHT LEVEL OF THE OBSERVATION IN HUNDREDS OF FEET, FOR EXAMPLE: <code>"FL210"</code>. See table <a href="../ffirn/2129-1.0.html"><b>2129</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>WIND DIRECTION</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><p class="field-summary">ENTER WIND DIRECTION USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">WIND DIRECTION, DEGREES TRUE</span><p class="sub-desc">ENTER 3 DIGITS (001-360) TO INDICATE THE WIND DIRECTION FOLLOWED BY <code>"T"</code>, FOR EXAMPLE: <code>"210T"</code>. See table <a href="../ffirn/2261-1.0.html"><b>2261</b></a> which is a composite</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">WIND DIRECTION QUALIFIER</span><p class="sub-desc">ENTER THE WIND DIRECTION QUALIFIER, FOR EXAMPLE: <code>"VRB"</code>. See table <a href="../ffirn/1130-1.0.html#fudn-5"><b>1130/5</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>WIND SPEED, KNOTS</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-7</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">WIND SPEED, KNOTS</span><p class="sub-desc">ENTER THE WIND SPEED FOLLOWED BY <code>"KTS"</code>, FOR EXAMPLE: <code>"30KTS"</code>. See table <a href="../ffirn/2265-1.0.html"><b>2265</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>VISIBILITY, METRES, KILOMETRES OR NAUTICAL MILES</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-7</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">VISIBILITY, METRES, KILOMETRES OR NAUTICAL MILES</span><p class="sub-desc">ENTER THE VISIBILITY IN METRES, KILOMETRES OR NAUTICAL MILES, FOR EXAMPLE: <code>"200KM"</code>. See table <a href="../ffirn/2271-1.0.html"><b>2271</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>SIGNIFICANT WEATHER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-6</span></header><p class="field-summary">ENTER SIGNIFICANT WEATHER USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">WMO SIGNIFICANT PRESENT AND FORECAST WEATHER CODES <span class="code">WMO</span></span><p class="sub-desc">ENTER <code>"WMO:"</code> FOLLOWED BY THE FORECAST CODES, FOR EXAMPLE: <code>"WMO:XXSN"</code>. See table <a href="../ffirn/1386-1.0.html#fudn-7"><b>1386/7</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-5b"><span class="sub-id">5B</span><span class="sub-name">MOST SIGNIFICANT WEATHER CODE</span><p class="sub-desc">ENTER THE MOST SIGNIFICANT WEATHER CODE, FOR EXAMPLE: <code>"CLR"</code>. See table <a href="../ffirn/1386-1.0.html#fudn-8"><b>1386/8</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>AMOUNT OF TURBULENCE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">AMOUNT OF TURBULENCE</span><p class="sub-desc">ENTER THE CODE FOR THE AMOUNT OF TURBOLENCE, FOR EXAMPLE: <code>"EXT"</code>. See table <a href="../ffirn/1386-1.0.html#fudn-3"><b>1386/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>CLOUD COVER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">CLOUD COVER</span><p class="sub-desc">ENTER THE CLOUD COVER IN TWELVE PERCENT INCREMENTS, USING 0-9 WITH 8 MEANING OVERCAST AND 9 MEANING NOT OBSERVED, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1387-1.0.html#fudn-1"><b>1387/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>CLOUD TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">CLOUD TYPE</span><p class="sub-desc">ENTER THE CODE FOR THE CLOUD TYPE, FOR EXAMPLE: <code>"CU"</code>. See table <a href="../ffirn/1388-1.0.html#fudn-1"><b>1388/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>CLOUD BASE ALTITUDE IN HUNDREDS OF FEET</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">CLOUD BASE ALTITUDE IN HUNDREDS OF FEET <span class="code">BASE</span></span><p class="sub-desc">ENTER CLOUD BASE ALTITUDE IN HUNDREDS OF FEET USING 1-3 DIGITS, FOR EXAMPLE: <code>"BASE:200"</code>. See table <a href="../ffirn/1255-1.0.html#fudn-6"><b>1255/6</b></a> a range [0 through 999]</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>CLOUD TOP ALTITUDE IN HUNDREDS OF FEET</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">CLOUD TOP ALTITUDE IN HUNDREDS OF FEET <span class="code">TOP</span></span><p class="sub-desc">ENTER THE CLOUD TOP ALTITUDE IN HUNDREDS OF FEET IN 1-3 DIGITS, FOR EXAMPLE: <code>"TOP:250"</code>. See table <a href="../ffirn/1255-1.0.html#fudn-7"><b>1255/7</b></a> a range [0 through 999]</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>TEMPERATURE, DEGREES CELSIUS OR FAHRENHEIT</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-6</span></header><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">TEMPERATURE, DEGREES CELSIUS OR FAHRENHEIT</span><p class="sub-desc">ENTER THE OUTSIDE AIR TEMPERATURE IN DEGREES CELSIUS OR FAHRENHEIT, FOR EXAMPLE: <code>"66F"</code> OR <code>"20C"</code>. See table <a href="../ffirn/2131-1.0.html"><b>2131</b></a> which is a composite</p></div></article>
+<article class="field" id="field-12"><header><span class="num">12</span><h3>BAROMETRIC PRESSURE IN HECTOPASCALS (MILLIBARS)</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-5</span></header><p class="field-summary">ENTER THE BAROMETRIC PRESSURE USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-12a"><span class="sub-id">12A</span><span class="sub-name">ATMOSPHERIC PRESSURE IN MILLIBARS</span><p class="sub-desc">BAROMETRIC PRESSURE IN HECTOPASCALS (MILLIBARS), FOR EXAMPLE: <code>"1013"</code>. See table <a href="../ffirn/1087-1.0.html#fudn-8"><b>1087/8</b></a> which is a regular expression</p></div><div class="subfield" id="field-12b"><span class="sub-id">12B</span><span class="sub-name">BAROMETRIC PRESSURE IN INCHES OF MERCURY</span><p class="sub-desc">THE BAROMETRIC PRESSURE IN INCHES OF MERCURY IN THE RANGE 0 TO 35 INCHES, FOR EXAMPLE: <code>"17.00"</code>. See table <a href="../ffirn/1087-1.0.html#fudn-5"><b>1087/5</b></a> a range [00.00 through 99.99] (2 to 2 decimal places)</p></div></article>
+<article class="field" id="field-13"><header><span class="num">13</span><h3>SEA WAVE HEIGHT, FEET OR METRES</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-5</span></header><div class="subfield" id="field-13a"><span class="sub-id">13A</span><span class="sub-name">SEA WAVE HEIGHT, FEET OR METRES</span><p class="sub-desc">ENTER WAVE HEIGHT IN FEET OR METRES, FOR EXAMPLE: <code>"20FT"</code> OR <code>"6M"</code>. See table <a href="../ffirn/2132-1.0.html"><b>2132</b></a> which is a composite</p></div></article>
+<article class="field" id="field-14"><header><span class="num">14</span><h3>WAVE DIRECTION, DEGREES TRUE, MAGNETIC, GRID OR RELATIVE</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-4</span></header><div class="subfield" id="field-14a"><span class="sub-id">14A</span><span class="sub-name">WAVE DIRECTION, DEGREES TRUE, MAGNETIC, GRID OR RELATIVE</span><p class="sub-desc">ENTER WAVE DIRECTION IN DEGREES TRUE, MAGNETIC, GRID OR RELATIVE, FOR EXAMPLE: <code>"235T"</code> OR <code>"146G"</code>. See table <a href="../ffirn/2262-1.0.html"><b>2262</b></a> which is a composite</p></div></article>
+<article class="field" id="field-15"><header><span class="num">15</span><h3>SEA STATE</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-1</span></header><div class="subfield" id="field-15a"><span class="sub-id">15A</span><span class="sub-name">SEA STATE</span><p class="sub-desc">ENTER THE NUMBER THAT IDENTIFIES THE SEA STATE, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1392-1.0.html#fudn-1"><b>1392/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>PURPLE</td><td class="code">N024</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SARIR</td><td class="code">J012</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SARREQ</td><td class="code">J013</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/MET%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

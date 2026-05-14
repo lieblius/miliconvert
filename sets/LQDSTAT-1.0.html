@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LQDSTAT · Shipboard Liquids Status</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/LQDSTAT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>LQDSTAT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">SHIPBOARD LIQUIDS STATUS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">LQDSTAT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-1">UNIT</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">10-10</td><td class="name"><a href="#field-2">EFFECTIVE DAY-TIME AND MONTH</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-10</td><td class="name"><a href="#field-3">TYPE OF LIQUID</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-4">PERCENTAGE OF TOTAL CAPACITY HELD</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-5">PERCENTAGE CONSUMED DAILY</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">LQDSTAT<span class="slash">/</span>AJAX<span class="slash">/</span>230935ZJUL<span class="slash">/</span>F54<span class="slash">/</span>FEEDWATER<span class="slash">/</span>80<span class="slash">/</span>10<span class="term">//</span></span>
+<span class="row">LQDSTAT<span class="slash">/</span>AJAX<span class="slash">/</span>121030Z7JUL<span class="slash">/</span>F54<span class="slash">/</span>FRESHWATER<span class="slash">/</span>80<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>UNIT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">UNIT</span><p class="sub-desc">ENTER, AS A LITE4RAL, THE NAME OF UNIT FOR WHICH LIQUID(S) STATUS IS BEING REPORTED, FOR EXAMPLE: <code>"AJAX"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-57"><b>1022/57</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>EFFECTIVE DAY-TIME AND MONTH</h3><span class="field-meta"><span class="chip chip-m">M</span> 10-10</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">EFFECTIVE DAY-TIME AND MONTH</span><p class="sub-desc">ENTER THE DAY-TIME AND MONTH THAT THE REPORTED LIQUID STATUS IS EFFECTIVE, FOR EXAMPLE: <code>"230925Z"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>TYPE OF LIQUID</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-10</span></header><p class="field-summary">GIVES THE TYPE OF LIQUID BEING REPORTED IN ONE OF THE TWO FOLLOWING WAYS:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">NATO STANDARD FUEL TYPE</span><p class="sub-desc">ENTER THE TYPE OF FUEL, FOR EXAMPLE: <code>"F54"</code>. See table <a href="../ffirn/1172-1.0.html#fudn-1"><b>1172/1</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">WATER TYPE</span><p class="sub-desc">ENTER, AS A LITERAL, THE TYPE OF WATER, FOR EXAMPLE: <code>"FRESHWATER"</code>. See table <a href="../ffirn/1513-1.0.html#fudn-1"><b>1513/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>PERCENTAGE OF TOTAL CAPACITY HELD</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">PERCENTAGE OF TOTAL CAPACITY HELD</span><p class="sub-desc">ENTER THE PERCENTAGE OF TOTAL CAPACITY OF A REPORTED LIQUID REMAINING ON BOARD, FOR EXAMPLE: <code>"80"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-6"><b>1064/6</b></a> a range [0 through 100]</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>PERCENTAGE CONSUMED DAILY</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">PERCENTAGE CONSUMED DAILY</span><p class="sub-desc">ENTER THE PERCENTAGE OF REPORTED LIQUID CONSUMED PER DAY, FOR EXAMPLE: <code>"10"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-13"><b>1064/13</b></a> a range [0 through 99]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>MOVEREP</td><td class="code">N064</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/LQDSTAT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AOFDAT · Air Operations Timing Reference Point (Trp) Flow Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/AOFDAT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>AOFDAT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">AIR OPERATIONS TIMING REFERENCE POINT (TRP) FLOW DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">AOFDAT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-8</td><td class="name"><a href="#field-1">MISSION NUMBER</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-15</td><td class="name"><a href="#field-2">INGRESS ROUTE IDENTIFICATION</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-7</td><td class="name"><a href="#field-3">TRP DAY-TIME OVER</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">7-7</td><td class="name"><a href="#field-4">NOT EARLIER THAN DAY-TIME</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">7-7</td><td class="name"><a href="#field-5">TRP LATEST DAY-TIME</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-15</td><td class="name"><a href="#field-6">EGRESS ROUTE IDENTIFICATION</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">AOFDAT<span class="slash">/</span>0234D<span class="slash">/</span>BLUE 22<span class="slash">/</span>141325Z<span class="slash">/</span>141315Z<span class="slash">/</span>142000Z<span class="slash">/</span>RED 7<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>MISSION NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-8</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">MISSION NUMBER</span><p class="sub-desc">ENTER THE MISSION NUMBER OF THE MISSION USING THE TIMING REFERENCE POINT, FOR EXAMPLE: <code>"0234D"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-69"><b>1012/69</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>INGRESS ROUTE IDENTIFICATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-15</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">INGRESS ROUTE IDENTIFICATION</span><p class="sub-desc">ENTER THE NAME OR DESIGNATION USED TO IDENTIFY THE INBOUND ROUTE TO THE TIMING REFERENCE POINT, FOR EXAMPLE: <code>"BLUE 22"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-229"><b>1022/229</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>TRP DAY-TIME OVER</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-7</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">DAY-TIME OVER TIMING REFERENCE POINT</span><p class="sub-desc">ENTER THE SCHEDULED OR ACTUAL DAY-TIME OF ARRIVAL AT THE TIMING REFERENCE POINT (TRP), FOR EXAMPLE: <code>"141325Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>NOT EARLIER THAN DAY-TIME</h3><span class="field-meta"><span class="chip chip-o">O</span> 7-7</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">NOT EARLIER THAN DAY-TIME</span><p class="sub-desc">ENTER THE NOT EARLIER DAY-TIME OF ARRIVAL AT THE TIMING REFERENCE POINT, FOR EXAMPLE: <code>"141315Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>TRP LATEST DAY-TIME</h3><span class="field-meta"><span class="chip chip-o">O</span> 7-7</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">DAY-TIME OF LATEST TIMING REFERENCE POINT</span><p class="sub-desc">ENTER THE LATEST SCHEDULED OR ACTUAL DAY-TIME OF ARRIVAL AT THE TIMING REFERENCE POINT (TRP), FOR EXAMPLE: <code>"142000Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>EGRESS ROUTE IDENTIFICATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-15</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">EGRESS ROUTE IDENTIFICATION</span><p class="sub-desc">ENTER THE NAME OR DESIGNATION USED TO IDENTIFY THE OUTBOUND ROUTE FROM THE TIMING REFERENCE POINT, FOR EXAMPLE: <code>"RED 7"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-230"><b>1022/230</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>ATO</td><td class="code">F058</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/AOFDAT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

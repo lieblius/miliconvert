@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALZDESC · Air Landing Zone Description</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/ALZDESC 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>ALZDESC</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">AIR LANDING ZONE DESCRIPTION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">ALZDESC</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-1">RUNWAY LONG AXIS ORIENTATION IN DEGREES MAGNETIC</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-7</td><td class="name"><a href="#field-2">LENGTH OF USABLE RUNWAY (FEET, YARDS, METRES)</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-7</td><td class="name"><a href="#field-3">WIDTH OF USABLE RUNWAY (FEET, YARDS, METRES)</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-7</td><td class="name"><a href="#field-4">HEIGHT ABOVE MEAN SEA LEVEL (AMSL) OF RUNWAY</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-5">GRADIENT</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-5</td><td class="name"><a href="#field-6">SURFACE CONDITION OF THE LANDING/DROP ZONE</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-5</td><td class="name"><a href="#field-7">SURFACE COVERING OF THE LANDING OR DROP ZONE</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">3-5</td><td class="name"><a href="#field-8">SUB-SURFACE COVERING OF THE LANDING OR DROP ZONE</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">ALZDESC<span class="slash">/</span>020<span class="slash">/</span>800M<span class="slash">/</span>50M<span class="slash">/</span>100M<span class="slash">/</span>GRD:20<span class="slash">/</span>HARD<span class="slash">/</span>SNOW<span class="slash">/</span>EARTH<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>RUNWAY LONG AXIS ORIENTATION IN DEGREES MAGNETIC</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">RUNWAY LONG AXIS ORIENTATION IN DEGREES MAGNETIC</span><p class="sub-desc">ENTER THE LONG AXIS ORIENTATION OF THE RUNWAY IN DEGREES MAGNETIC, FOR EXAMPLE: <code>"020"</code>. See table <a href="../ffirn/1883-1.0.html#fudn-3"><b>1883/3</b></a> a range [000 through 359]</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>LENGTH OF USABLE RUNWAY (FEET, YARDS, METRES)</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-7</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">LENGTH OF USABLE RUNWAY (FEET, YARDS, METRES)</span><p class="sub-desc">ENTER THE USABLE LENGTH OF THE RUNWAY, FOR EXAMPLE: <code>"800M"</code>. See table <a href="../ffirn/2454-1.0.html"><b>2454</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>WIDTH OF USABLE RUNWAY (FEET, YARDS, METRES)</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-7</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">WIDTH OF USABLE RUNWAY (FEET, YARDS, METRES)</span><p class="sub-desc">ENTER THE USABLE WIDTH OF THE RUNWAY, FOR EXAMPLE: <code>"50M"</code>. See table <a href="../ffirn/2451-1.0.html"><b>2451</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>HEIGHT ABOVE MEAN SEA LEVEL (AMSL) OF RUNWAY</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-7</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">HEIGHT ABOVE MEAN SEA LEVEL (AMSL) OF RUNWAY</span><p class="sub-desc">ENTER THE ELEVATION OF THE RUNWAY ABOVE MEAN SEA LEVEL, FOR EXAMPLE: <code>"100M"</code>. See table <a href="../ffirn/2558-1.0.html"><b>2558</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>GRADIENT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">GRADIENT <span class="code">GRD</span></span><p class="sub-desc">ENTER <code>"GRD:"</code> AND THE INFORMATION DEFINING THE GRADIENT OF THE AIR LANDING ZONE, EXPRESSED AS A RATIO OF DROP OR RISE IN THE TERRAIN. THE NUMBER OF UNITS FORWARD TO ACHIEVE ONE UNIT OF DROP OR RISE (ZERO REPRESENTS A LEVEL LANDING ZONE), FOR EXAMPLE: <code>"GRD:20"</code>. See table <a href="../ffirn/1789-1.0.html#fudn-1"><b>1789/1</b></a> a range [0 through 99]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>SURFACE CONDITION OF THE LANDING/DROP ZONE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-5</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">SURFACE CONDITION OF THE LANDING DROP ZONE</span><p class="sub-desc">ENTER THE SURFACE CONDITION OF THE LANDING ZONE, FOR EXAMPLE:<code>"HARD"</code>. See table <a href="../ffirn/1782-1.0.html#fudn-1"><b>1782/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>SURFACE COVERING OF THE LANDING OR DROP ZONE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-5</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">SURFACE COVERING OF THE LANDING OR DROP ZONE</span><p class="sub-desc">ENTER THE TYPE OF SURFACE COVERING, FOR EXAMPLE: <code>"ASPH"</code>. See table <a href="../ffirn/1783-1.0.html#fudn-1"><b>1783/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>SUB-SURFACE COVERING OF THE LANDING OR DROP ZONE</h3><span class="field-meta"><span class="chip chip-c">C</span> 3-5</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">SUB-SURFACE COVERING OF THE LANDING OR DROP ZONE</span><p class="sub-desc">ENTER THE TYPE OF SUB-SURFACE COVERING FOUND AT THE LANDING ZONE, FOR EXAMPLE: <code>"EARTH"</code>. THIS FIELD IS MANDATORY IF THE ENTRY IN FIELD 7 IS <code>"SNOW"</code> OR <code>"ICE"</code>. See table <a href="../ffirn/1783-1.0.html#fudn-2"><b>1783/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F8 RP ([^]F7 EQ /SNOW/ | /ICE/ | /DUST/)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>FIELD 8 IN SET ^ (ALZDESC) IS REQUIRED IF FIELD 7 IN SET ^ (ALZDESC) EQUALS /SNOW/ OR /ICE/ OR /DUST/, OTHERWISE IT IS PROHIBITED.</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>FF-SEQ 8 IS MANDATORY IF FF-SEQ 7 IS &#x27;SNOW&#x27;, &#x27;DUST&#x27; OR &#x27;ICE&#x27;.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>ALZREP</td><td class="code">N088</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/ALZDESC%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RECERES · Reconnaissance Mission Results</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/RECERES 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>RECERES</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">RECONNAISSANCE MISSION RESULTS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">RECERES</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="sep">/</span><a class="slot" href="#field-12">12</a><span class="sep">/</span><a class="slot" href="#field-13">13</a><span class="sep">/</span><a class="slot" href="#field-14">14</a><span class="sep">/</span><a class="slot" href="#field-15">15</a><span class="sep">/</span><a class="slot" href="#field-16">16</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-1">TARGET MOBILITY CLASSIFICATION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-7</td><td class="name"><a href="#field-2">STATUS OF TARGET OPERABILITY</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-7</td><td class="name"><a href="#field-3">STATUS OF TARGET SERVICEABILITY</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-4</td><td class="name"><a href="#field-4">NUMBER OF TAGRGET ELEMENTS</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-5">TARGET PERCENTAGE COVERED</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-6">EVALUATION OF ACCURACY</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-7">DESCRIPTION OF TARGET ELEMENT OR EQUIPMENT</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-13</td><td class="name"><a href="#field-8">ACTIVITY TYPE, LITERAL</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-9">CHANGE SIGNIFICANCE</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-10">IMAGERY CONFIRMATION</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-30</td><td class="name"><a href="#field-11">TARGET DESIRED MEAN POINT OF IMPACT (DMPI) IDENTIFIER</a></td></tr>
+<tr><td class="num">12</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-22</td><td class="name"><a href="#field-12">WEAPON IMPACT POINT</a></td></tr>
+<tr><td class="num">13</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-13">DEGRADATION</a></td></tr>
+<tr><td class="num">14</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-38</td><td class="name"><a href="#field-14">TYPE OF REPAIR ON TARGET</a></td></tr>
+<tr><td class="num">15</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-38</td><td class="name"><a href="#field-15">EFFORT REQUIRED TO REPAIR</a></td></tr>
+<tr><td class="num">16</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-5</td><td class="name"><a href="#field-16">REASON TARGET OPERATIONAL STATUS IS DEGRADED</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">RECERES<span class="slash">/</span>PERM<span class="slash">/</span>PARTOPS<span class="slash">/</span>REP<span class="slash">/</span>EQPN:1<span class="slash">/</span>45<span class="slash">/</span>1<span class="slash">/</span>EQPT:BACKNET<span class="slash">/</span>STATIC<span class="slash">/</span>MIN<span class="slash">/</span>YES</span>
+<span class="row"><span class="slash">/</span>QRS 1236-RTY<span class="slash">/</span>GRID:SU654345<span class="slash">/</span>A<span class="slash">/</span>RESURFACING OF RUNWAY<span class="slash">/</span>100 MAN DAYS</span>
+<span class="row"><span class="slash">/</span>CONV<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>TARGET MOBILITY CLASSIFICATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">TARGET MOBILITY CLASSIFICATION</span><p class="sub-desc">ENTER TARGET MOBILITY CLASSIFICATION, FOR EXAMPLE: <code>"PERM"</code>. See table <a href="../ffirn/1732-1.0.html#fudn-2"><b>1732/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>STATUS OF TARGET OPERABILITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-7</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">STATUS OF TARGET OPERABILITY</span><p class="sub-desc">ENTER TARGET OPERABILITY STATUS, FOR EXAMPLE: <code>"PARTOPS"</code>. See table <a href="../ffirn/1236-1.0.html#fudn-24"><b>1236/24</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>STATUS OF TARGET SERVICEABILITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-7</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">STATUS OF TARGET SERVICEABILITY</span><p class="sub-desc">ENTER TARGET SERVICEABILITY STATUS, FOR EXAMPLE: <code>"REP"</code>. See table <a href="../ffirn/1236-1.0.html#fudn-25"><b>1236/25</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>NUMBER OF TAGRGET ELEMENTS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-4</span></header><p class="field-summary">GIVE TARGET INFORMATION USING ONE OF THE FOLLOWING FIELDS:</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">NUMBER OF TARGET ELEMENTS <span class="code">TEN</span></span><p class="sub-desc">ENTER <code>"TEN:"</code> FOLLOWED BY THE NUMBER OF TARGET ELEMENTS, FOR EXAMPLE: <code>"TEN:1"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-83"><b>1044/83</b></a> a range [1 through 9999]</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">NUMBER OF ITEMS OF EQUIPMENT COUNTED OBSERVED <span class="code">EQPN</span></span><p class="sub-desc">ENTER <code>"EQPN:"</code> FOLLOWED BY THE NUMBER OF PIECES OF EQUIPMENT WHICH WERE COUNTED OR OBSERVED, FOR EXAMPLE: <code>"EQPN:22"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-97"><b>1044/97</b></a> a range [0 through 9999]</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>TARGET PERCENTAGE COVERED</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">TARGET PERCENTAGE COVERED</span><p class="sub-desc">ENTER PERCENTAGE COVER OF TARGET OR DEPLOYED UNIT, FOR EXAMPLE: <code>"45"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-43"><b>1064/43</b></a> a range [0 through 100]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>EVALUATION OF ACCURACY</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">EVALUATION OF ACCURACY</span><p class="sub-desc">ENTER A ONE DIGIT NUMERIC CODE RATING THE ACCURACY OF THE RECONNAISSANCE MISSION RESULTS, FOR EXAMPLE: <code>"1"</code>. See table <a href="../ffirn/1251-1.0.html#fudn-1"><b>1251/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>DESCRIPTION OF TARGET ELEMENT OR EQUIPMENT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><p class="field-summary">ENTER EITHER A DESCRIPTION OF THE TARGET ELEMENT OR AN EQUIPMENT:</p><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">TARGET ELEMENT DESCRIPTION <span class="code">TED</span></span><p class="sub-desc">ENTER <code>"TED:"</code> FOLLOWED BY THE TARGET ELEMENT DESCRIPTION, FOR EXAMPLE: <code>"AMMO STORAGE"</code>. See table <a href="../ffirn/1363-1.0.html#fudn-7"><b>1363/7</b></a> which is an instructive entry</p></div><div class="subfield" id="field-7b"><span class="sub-id">7B</span><span class="sub-name">EQUIPMENT TYPE <span class="code">EQPT</span></span><p class="sub-desc">ENTER <code>"EQPT:"</code> FOLLOWED BY THE EQUIPMENT TYPE, FOR EXAMPLE: <code>"EQPT:BACKNET"</code>. See table <a href="../ffirn/1135-1.0.html#fudn-1"><b>1135/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>ACTIVITY TYPE, LITERAL</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-13</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">ACTIVITY TYPE, LITERAL</span><p class="sub-desc">ENTER A LITERAL GIVING THE TYPE OF ACTIVITY, FOR EXAMPLE: <code>"STATIC"</code>. See table <a href="../ffirn/1299-1.0.html#fudn-10"><b>1299/10</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>CHANGE SIGNIFICANCE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">CHANGE SIGNIFICANCE</span><p class="sub-desc">ENTER CHANGE SIGNIFICANCE, FOR EXAMPLE: <code>"MIN"</code>. See table <a href="../ffirn/1671-1.0.html#fudn-1"><b>1671/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>IMAGERY CONFIRMATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">IMAGERY CONFIRMATION</span><p class="sub-desc">ENTER POSITIVE OR NEGATIVE CONFIRMATION THAT TARGET WAS IMAGED, FOR EXAMPLE: <code>"YES"</code>. See table <a href="../ffirn/1027-1.0.html#fudn-7"><b>1027/7</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>TARGET DESIRED MEAN POINT OF IMPACT (DMPI) IDENTIFIER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-30</span></header><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">TARGET DESIRED MEAN POINT OF IMPACT (DMPI) IDENTIFIER</span><p class="sub-desc">ENTER THE DESIRED MEAN POINT OF IMPACT (DMPI) IDENTIFIER, FOR EXAMPLE: <code>"QRS 1236-RTY"</code>. See table <a href="../ffirn/1416-1.0.html#fudn-7"><b>1416/7</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-12"><header><span class="num">12</span><h3>WEAPON IMPACT POINT</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-22</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OF THE WEAPON POINT OF IMPACT.</p><div class="subfield" id="field-12a"><span class="sub-id">12A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-12b"><span class="sub-id">12B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-12c"><span class="sub-id">12C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-12d"><span class="sub-id">12D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-12e"><span class="sub-id">12E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-12f"><span class="sub-id">12F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-12g"><span class="sub-id">12G</span><span class="sub-name">TRUE BEARING AND DISTANCE <span class="code">TBR</span></span><p class="sub-desc">ENTER <code>"TBR:"</code> FOLLOWED BY THE LOCATION EXPRESSED AS A TRUE BEARING AND DISTANCE IN NAUTICAL MILES FROM A SPECIFIED REFERENCE POINT, FOR EXAMPLE: <code>"TBR: 205-PORTLAND BILL LT-34.5"</code>. See table <a href="../ffirn/2410-1.0.html"><b>2410</b></a> which is a composite</p></div><div class="subfield" id="field-12h"><span class="sub-id">12H</span><span class="sub-name">AUTOMATED TACTICAL TARGET GRAPHIC ANNOTATION <span class="code">NOT</span></span><p class="sub-desc">ENTER <code>"NOT:"</code> FOLLOWED BY THE AUTOMATED TACTICAL TARGET GRAPHIC ANNOTATION, FOR EXAMPLE: "NOT: <code>"A01"</code>. See table <a href="../ffirn/1411-1.0.html#fudn-2"><b>1411/2</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-13"><header><span class="num">13</span><h3>DEGRADATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><p class="field-summary">DESCRIBE THE EXTENT OF DEGRADATION EITHER WITH A CODE OR GIVING A PERCENTAGE:</p><div class="subfield" id="field-13a"><span class="sub-id">13A</span><span class="sub-name">EXTENT OF DEGRADATION</span><p class="sub-desc">ENTER A CODE DESCRIBING THE EXTENT OF DEGRADATION, FOR EXAMPLE: <code>"A"</code>. See table <a href="../ffirn/1088-1.0.html#fudn-8"><b>1088/8</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-13b"><span class="sub-id">13B</span><span class="sub-name">DEGRADATION PERCENTAGE</span><p class="sub-desc">ENTER AN ESTIMATE OF THE DEGRADATION OF TARGET AS A PERCENTAGE FIGURE [0-100], FOR EXAMPLE: <code>"20"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-42"><b>1064/42</b></a> a range [1 through 100]</p></div></article>
+<article class="field" id="field-14"><header><span class="num">14</span><h3>TYPE OF REPAIR ON TARGET</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-38</span></header><div class="subfield" id="field-14a"><span class="sub-id">14A</span><span class="sub-name">TYPE OF REPAIR ON TARGET</span><p class="sub-desc">ENTER A LITERAL DESCRIPTION OF THE TYPE OF REPAIR BEING CARRIED OUT ON THE TARGET, FOR EXAMPLE: "RESURFACING OF RUNWAY". See table <a href="../ffirn/1676-1.0.html#fudn-2"><b>1676/2</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-15"><header><span class="num">15</span><h3>EFFORT REQUIRED TO REPAIR</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-38</span></header><div class="subfield" id="field-15a"><span class="sub-id">15A</span><span class="sub-name">EFFORT REQUIRED TO REPAIR</span><p class="sub-desc">ENTER AN ESTIMATE OF TIME AND RESOURCES LIKELY TO BE REQUIRED TO GET THE TARGET RESTORED, FOR EXAMPLE: "100 MAN DAYS". See table <a href="../ffirn/1729-1.0.html#fudn-2"><b>1729/2</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-16"><header><span class="num">16</span><h3>REASON TARGET OPERATIONAL STATUS IS DEGRADED</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-5</span></header><div class="subfield" id="field-16a"><span class="sub-id">16A</span><span class="sub-name">REASON TARGET OPERATIONAL STATUS IS DEGRADED</span><p class="sub-desc">ENTER THE REASON WHY THE TARGET OPERATIONAL STATUS IS DEGRADED, FOR EXAMPLE: <code>"CONV"</code>. REPEATING AS NECESSARY. See table <a href="../ffirn/1235-1.0.html#fudn-2"><b>1235/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>RECEXREP</td><td class="code">J103</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/RECERES%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

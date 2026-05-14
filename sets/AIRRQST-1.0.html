@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIRRQST · Cross-Deck Aircraft Request</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/AIRRQST 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>AIRRQST</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">CROSS-DECK AIRCRAFT REQUEST</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">AIRRQST</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-1">PURPOSE OF CROSS-DECK OPS</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-38</td><td class="name"><a href="#field-2">NAME OF SHIP REQUESTING</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-38</td><td class="name"><a href="#field-3">NAME OF SHIP DECK REQUESTED</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-4">DTG OF START</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-5">DTG OF STOP</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">14-14</td><td class="name"><a href="#field-6">DTG OF ALTERNATE START</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">14-14</td><td class="name"><a href="#field-7">DTG OF ALTERNATE STOP</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-8">NUMBER OF AIRCRAFT, 1-99</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-9">AIRCRAFT TYPE</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">AIRRQST<span class="slash">/</span>EXER<span class="slash">/</span>LORD NELSON<span class="slash">/</span>MAIN DECK<span class="slash">/</span>281400AJAN1997<span class="slash">/</span>281730AJAN1997<span class="slash">/</span>281500AJAN1997<span class="slash">/</span>281830AJAN1997<span class="slash">/</span>9<span class="slash">/</span>HELL:SKJ<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>PURPOSE OF CROSS-DECK OPS</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">PURPOSE OF CROSS-DECK OPS</span><p class="sub-desc">ENTER THE PURPOSE OF CROSS-DECK OPERATIONS, FOR EXAMPLE: <code>"EXER"</code>. See table <a href="../ffirn/1455-1.0.html#fudn-2"><b>1455/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>NAME OF SHIP REQUESTING</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-38</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">NAME OF SHIP REQUESTING</span><p class="sub-desc">ENTER NAME OF SHIP REQUESTING [LITERAL], FOR EXAMPLE: <code>"LORD NELSON"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-204"><b>1022/204</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>NAME OF SHIP DECK REQUESTED</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-38</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">NAME OF SHIP DECK REQUESTED</span><p class="sub-desc">ENTER THE NAME OF SHIP DECK REQUESTED [LITERAL], FOR EXAMPLE: <code>"MAIN DECK"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-205"><b>1022/205</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>DTG OF START</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">DTG OF START</span><p class="sub-desc">ENTER THE START DATE-TIME GROUP IN THE FORM OF DATE [01-31], HOUR [00-23], MINUTE [00-59], TIME ZONE [A-Z], MONTH NAME [3A] AND YEAR [0001-9999], FOR EXAMPLE: <code>"281400AJAN1997"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>DTG OF STOP</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">DTG OF STOP</span><p class="sub-desc">ENTER THE STOP DATE-TIME GROUP IN THE FORM OF DATE [01-31], HOUR [00-23], MINUTE [00-59], TIME ZONE [A-Z], MONTH NAME [3A] AND YEAR [0001-9999], FOR EXAMPLE: <code>"281730AJAN1997"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>DTG OF ALTERNATE START</h3><span class="field-meta"><span class="chip chip-o">O</span> 14-14</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">DTG OF ALTERNATE START</span><p class="sub-desc">ENTER AN ALTERNATE START DATE-TIME GROUP IN THE FORM OF DATE [01-31], HOUR [00-23], MINUTE [00-59], TIME ZONE [A-Z], MONTH NAME [3A] AND YEAR [0001-9999], FOR EXAMPLE: <code>"281500AJAN1997"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>DTG OF ALTERNATE STOP</h3><span class="field-meta"><span class="chip chip-o">O</span> 14-14</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">DTG OF ALTERNATE STOP</span><p class="sub-desc">IF USED, ENTER AN ALTERNATE STOP DATE-TIME GROUP IN THE FORM OF DATE [01-31], HOUR [00-23], MINUTE [00-59], TIME ZONE [A-Z], MONTH NAME [3A] AND YEAR [0001-9999], FOR EXAMPLE: <code>"281830AJAN1997"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>NUMBER OF AIRCRAFT, 1-99</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">NUMBER OF AIRCRAFT, 1-99</span><p class="sub-desc">ENTER THE NUMBER [1-99] OF AIRCRAFTS INVOLVED IN THE OPERATION AND ASSOCIATED TO THE AIRCRAFT TYPE REPORTED IN FIELD 9 BELOW, FOR EXAMPLE: <code>"9"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-322"><b>1044/322</b></a> a range [1 through 99]</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>AIRCRAFT TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><p class="field-summary">ENTER VSTOL AIRCRAFT TYPE USING THE APPROPRIATE ALTERNATIVE:</p><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">VSTOL HELICOPTER TYPE <span class="code">HELI</span></span><p class="sub-desc">ENTER <code>"HELI:"</code> FOLLOWED BY THE VSTOL HELICOPTER TYPE, FOR EXAMPLE: <code>"SKJ"</code>. See table <a href="../ffirn/1015-1.0.html#fudn-17"><b>1015/17</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-9b"><span class="sub-id">9B</span><span class="sub-name">VSTOL AIRCRAFT TYPE <span class="code">VSTOL</span></span><p class="sub-desc">ENTER <code>"VSTOL:"</code> FOLLOWED BY THE VSTOL AIRCRAFT TYPE, FOR EXAMPLE: <code>"SHTM4"</code>. See table <a href="../ffirn/1015-1.0.html#fudn-16"><b>1015/16</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>CROSSDECKREQ</td><td class="code">N001</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>CROSSDECKRESP</td><td class="code">N002</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/AIRRQST%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

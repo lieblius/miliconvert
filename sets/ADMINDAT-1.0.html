@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADMINDAT · Administration Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/ADMINDAT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>ADMINDAT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ADMINISTRATION DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">ADMINDAT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-4</td><td class="name"><a href="#field-1">RECORD ORIGINATOR</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-2">INTELLIGENCE SECURITY CLASSIFICATION, ABBREVIATED</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-3">RECORD STATUS</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-4">DATE-TIME (Z) CREATED, YYYYMMDDHHMMSS</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-5">DATE-TIME (Z) OF FIRST INFORMATION, YYYYMMDDHHMMSS</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-6">DATE-TIME (Z) OF LAST INFORMATION, YYYYMMDDHHMMSS</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">8-8</td><td class="name"><a href="#field-7">REVIEW DATE (Z), YYYYMMDD</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-8">DATE-TIME (Z) OF LAST CHANGE, YYYYMMDDHHMMSS</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-9">VALIDITY</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">ADMINDAT<span class="slash">/</span>DA99<span class="slash">/</span>T<span class="slash">/</span>A<span class="slash">/</span>CREATED:19990710153211<span class="slash">/</span>FIRST:20000113174213</span>
+<span class="row"><span class="slash">/</span>LAST:20000116162334<span class="slash">/</span>REVIEW:20000122<span class="slash">/</span>LASTCHA:20000202122322<span class="slash">/</span>1<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>RECORD ORIGINATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-4</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">RECORD ORIGINATOR</span><p class="sub-desc">THIS FIELD IDENTIFIES THE ORIGINATOR OF THE DATA CONTAINED IN THE RELATED SET(S). ENTER A FOUR LETTER CODE, FOR EXAMPLE: <code>"DA99"</code>. See table <a href="../ffirn/1029-1.0.html#fudn-5"><b>1029/5</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>INTELLIGENCE SECURITY CLASSIFICATION, ABBREVIATED</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">INTELLIGENCE SECURITY CLASSIFICATION, ABBREVIATED</span><p class="sub-desc">ENTER THE HIGHEST CLASSIFICATION LEVEL OF DATA CONTAINED IN THE SEGMENT, SET OR NUMBER OF SETS THAT THE ADMINDAT SET REFERS TO. USE DATA CODES AS LAID DOWN IN AINTP-3, FOR EXAMPLE: <code>"T"</code>. See table <a href="../ffirn/1288-1.0.html#fudn-3"><b>1288/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>RECORD STATUS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">RECORD STATUS</span><p class="sub-desc">ENTER A CODE INDICATING THE FUNCTIONAL STATUS OF THE DATA IN THE RECORD, FOR EXAMPLE: <code>"A"</code>. See table <a href="../ffirn/1584-1.0.html#fudn-6"><b>1584/6</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>DATE-TIME (Z) CREATED, YYYYMMDDHHMMSS</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">DATE-TIME (Z) CREATED, YYYYMMDDHHMMSS <span class="code">CREATED</span></span><p class="sub-desc">ENTER <code>"CREATED:"</code> FOLLOWED BY A 14 DIGIT DATE OF THE STRUCTURE YYYYMMDDHHMMSS INDICATING WHEN THE DATA TO WHICH THIS ADMINISTRATION SET REFERS WAS CREATED, FOR EXAMPLE: <code>"CREATED:19990710011523"</code>. See table <a href="../ffirn/2417-1.0.html"><b>2417</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>DATE-TIME (Z) OF FIRST INFORMATION, YYYYMMDDHHMMSS</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">DATE-TIME (Z) OF FIRST INFORMATION, YYYYMMDDHHMMSS <span class="code">FIRST</span></span><p class="sub-desc">ENTER <code>"FIRST:"</code> FOLLOWED BY A 14 DIGIT DATE OF THE STRUCTURE YYYYMMDDHHMMSS INDICATING WHEN THE INTELLIGENCE DATA WAS FIRST MADE AVAILABLE FOR THE RECORD, FOR EXAMPLE: <code>"FIRST:19990710233422"</code>. See table <a href="../ffirn/2417-1.0.html"><b>2417</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>DATE-TIME (Z) OF LAST INFORMATION, YYYYMMDDHHMMSS</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">DATE-TIME (Z) OF LAST INFORMATION, YYYYMMDDHHMMSS <span class="code">LAST</span></span><p class="sub-desc">ENTER <code>"LAST:"</code> FOLLOWED BY A 14 DIGIT DATE OF THE STRUCTURE YYYYMMDDHHMMSS INDICATING THE DATE-TIME OF THE LATEST INFORMATION ON WHICH THE DATA IS BASED, FOR EXAMPLE: <code>"LAST:19990710163435"</code>. See table <a href="../ffirn/2417-1.0.html"><b>2417</b></a> which is a composite</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>REVIEW DATE (Z), YYYYMMDD</h3><span class="field-meta"><span class="chip chip-m">M</span> 8-8</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">REVIEW DATE (Z), YYYYMMDD <span class="code">REVIEW</span></span><p class="sub-desc">ENTER <code>"REVIEW:"</code> FOLLOWED BY AN 8 DIGIT DATE OF THE STRUCTURE YYYYMMDD INDICATING WHEN THE DATA IN THE RECORD WAS LAST REVIEWED BY THE RESPONSIBLE ANALYST FOR ACCURACY AND CURRENCY, FOR EXAMPLE: <code>"REVIEW:19990711"</code>. See table <a href="../ffirn/2053-1.0.html"><b>2053</b></a> which is a composite</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>DATE-TIME (Z) OF LAST CHANGE, YYYYMMDDHHMMSS</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">DATE-TIME (Z) OF LAST CHANGE, YYYYMMDDHHMMSS <span class="code">LASTCHA</span></span><p class="sub-desc">ENTER <code>"LASTCHA:"</code> FOLLOWED BY A 14 DIGIT DATE OF THE STRUCTURE YYYYMMDDHHMMSS INDICATING WHEN THE RECORD WAS LAST CHANGED, FOR EXAMPLE: <code>"LASTCHA:19990711194537"</code>. See table <a href="../ffirn/2417-1.0.html"><b>2417</b></a> which is a composite</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>VALIDITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">VALIDITY</span><p class="sub-desc">ENTER A CODE TAKEN FROM THE AINTP-3 DATA DICTIONARY EXPRESSING THE VALIDITY OF THE DATA TO WHICH THIS ADMINISTRATION SET REFERS, FOR EXAMPLE: <code>"1"</code>. See table <a href="../ffirn/1266-1.0.html#fudn-2"><b>1266/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>BIOINTREC</td><td class="code">J108</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EQUIPINTREC</td><td class="code">J105</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EVENTINTREC</td><td class="code">J107</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>IMAGEINTREC</td><td class="code">J149</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>INTRELREC</td><td class="code">J109</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>PLACEINTREC</td><td class="code">J104</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>TARGETINTREC</td><td class="code">J148</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>UNITINTREC</td><td class="code">J106</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/ADMINDAT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

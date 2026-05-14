@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDAL · Prioritised Defended Asset List</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/PDAL 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>PDAL</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">PRIORITISED DEFENDED ASSET LIST</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">PDAL</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-1">DEFENDED ASSET NAME</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-3</td><td class="name"><a href="#field-2">DEFENDED ASSET SPECIFICATION</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-3">DEFENDED ASSET PRIORITY</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-4">PLACE NAME</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">12-22</td><td class="name"><a href="#field-5">GEGRAPHIC POSITION</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-6">LEVEL OF PROTECTION</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">10-14</td><td class="name"><a href="#field-7">ENFORCEMENT START TIME</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">10-14</td><td class="name"><a href="#field-8">ENFORCEMENT CEASE TIME</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-30</td><td class="name"><a href="#field-9">DEFENDED ASSET LIMITATION</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-10">DEFENDED ASSET NOMINATING AUTHORITY</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-68</td><td class="name"><a href="#field-11">COMMENTS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">PDAL<span class="slash">/</span>3RD WING COMMAND BUNKER<span class="slash">/</span>CON<span class="slash">/</span>15<span class="slash">/</span>CHARLEROI AFB<span class="slash">/</span>UTM:32N2985945585243</span>
+<span class="row"><span class="slash">/</span>2<span class="slash">/</span>DTGFM:081000ZJAN2004<span class="slash">/</span>DTGTO:102040ZJAN2004</span>
+<span class="row"><span class="slash">/</span>NO FLIGHT OVER THE VERTICAL<span class="slash">/</span>JOC</span>
+<span class="row"><span class="slash">/</span>ASSET IS LOCATED NEAR INTERNATIONAL AIRPORT<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>DEFENDED ASSET NAME</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">DEFENDED ASSET NAME</span><p class="sub-desc">ENTER THE NAME OF THE DEFENDED ASSET, FOR EXAMPLE: <code>"3RD WING COMMAND BUNKER"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-36"><b>1022/36</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>DEFENDED ASSET SPECIFICATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-3</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DEFENDED ASSET SPECIFICATION</span><p class="sub-desc">ENTER THE APPROPRIATE THREE LETTER CODE TO SPECIFY WHETHER THE ASSET IS TO BE DEFENDED AGAINST CONVENTIONAL THREAT OR BALLISTIC AND CRUISE MISSILES, FOR EXAMPLE <code>"CON"</code>. See table <a href="../ffirn/1111-1.0.html#fudn-1"><b>1111/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>DEFENDED ASSET PRIORITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">DEFENDED ASSET PRIORITY</span><p class="sub-desc">ENTER THE PRIORITY OF THE DEFENDED ASSET, FOR EXAMPLE: <code>"13"</code>. See table <a href="../ffirn/1076-1.0.html#fudn-21"><b>1076/21</b></a> a range [1 through 999]</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>PLACE NAME</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">PLACE NAME</span><p class="sub-desc">ENTER THE NAME OF THE PLACE OF THE DEFENDED TARGET, FOR EXAMPLE: <code>"CHARLEROI AFB"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-170"><b>1022/170</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>GEGRAPHIC POSITION</h3><span class="field-meta"><span class="chip chip-m">M</span> 12-22</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OF PRIORITISED DEFENDED ASSETS.</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-5b"><span class="sub-id">5B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>LEVEL OF PROTECTION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">DEFENDED ASSET LEVEL OF PROTECTION</span><p class="sub-desc">ENTER THE LEVEL OF PROTECTION TO BE PROVIDED TO THE DEFENDED ASSET AS AGREED BY THE JDAWG, RATING FROM LEVEL ONE TO LEVEL FOUR, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1424-1.0.html#fudn-4"><b>1424/4</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>ENFORCEMENT START TIME</h3><span class="field-meta"><span class="chip chip-m">M</span> 10-14</span></header><p class="field-summary">THE TIME FROM WHICH DEFENSE NEEDS TO BE ACHIEVED, USING EITHER DTG OR DAY TIME AND MONTH.</p><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">EFFECTIVE DTG VALID FROM, ZULU <span class="code">DTGFM</span></span><p class="sub-desc">ENTER <code>"DTGFM:"</code> FOLLOWED BY THE EFFECTIVE DTG FROM WHICH DEFENSE NEEDS TO BE ACHIEVED, FOR EXAMPLE: <code>"DTGFM:052340ZNOV2004"</code>. See table <a href="../ffirn/2323-1.0.html"><b>2323</b></a> which is a composite</p></div><div class="subfield" id="field-7b"><span class="sub-id">7B</span><span class="sub-name">EFFECTIVE DAY-TIME AND MONTH <span class="code">DTMFM</span></span><p class="sub-desc">ENTER <code>"DTMFM:"</code> FOLLOWED BY THE EFFECTIVE DAY TIME AND MONTH FROM WHICH DEFENSE NEEDS TO BE ACHIEVED, FOR EXAMPLE:<code>"DTMFM:052340ZNOV"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>ENFORCEMENT CEASE TIME</h3><span class="field-meta"><span class="chip chip-o">O</span> 10-14</span></header><p class="field-summary">THE TIME AT WHICH DEFENSE NEEDS TO BE CEASED, USING EITHER DTG OR DAY TIME AND MONTH.</p><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">EFFECTIVE DTG VALID TO, ZULU <span class="code">DTGTO</span></span><p class="sub-desc">ENTER <code>"DTGTO:"</code> FOLLOWED BY THE DTG AT WHICH DEFENSE NEEDS TO BE CEASED, FOR EXAMPLE:<code>"DTGTO:061215ZNOV2004"</code>. See table <a href="../ffirn/2323-1.0.html"><b>2323</b></a> which is a composite</p></div><div class="subfield" id="field-8b"><span class="sub-id">8B</span><span class="sub-name">EFFECTIVE DAY-TIME AND MONTH <span class="code">DTMTO</span></span><p class="sub-desc">ENTER <code>"DTMTO:"</code> FOLLOWED BY THE TIME AT WHICH DEFENSE NEEDS TO BE CEASED, FOR EXAMPLE:<code>"DTMTO:061215ZNOV"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>DEFENDED ASSET LIMITATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-30</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">LIMITATIONS</span><p class="sub-desc">ENTER THE LIMITATIONS FOR THE DEFENDED ASSET, FOR EXAMPLE: <code>"NO FLIGHT OVER THE VERTICAL"</code>. See table <a href="../ffirn/1357-1.0.html#fudn-15"><b>1357/15</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>DEFENDED ASSET NOMINATING AUTHORITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">DEFENDED ASSET NOMINATING AUTHORITY</span><p class="sub-desc">ENTER THE COMMAND AND CONTROL AUTHORITY THAT PROVIDES THE DEFENDED ASSET NOMINATION, FOR EXAMPLE :<code>"NAC"</code>. See table <a href="../ffirn/1874-1.0.html#fudn-12"><b>1874/12</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>COMMENTS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-68</span></header><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">COMMENTS</span><p class="sub-desc">ENTER ADDITIONAL ESSENTIAL INFORMATION RELATED SPECIFICALLY TO THE DEFENDED ASSET, FOR EXAMPLE: "ASSET IS LOCATED NEAR INTERNATIONAL AIRPORT". See table <a href="../ffirn/1357-1.0.html#fudn-1"><b>1357/1</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>IT PROVIDES THE LIST OF ASSETS TO BE DEFENDED BY THE AIR COMPONENT COMMAND. ASSETS MAY INCLUDE VOLUMES BY NAME AS SPECIFIED IN ACO.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>AOD</td><td class="code">F072</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/PDAL%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

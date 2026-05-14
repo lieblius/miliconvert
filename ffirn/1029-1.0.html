@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1029 · Originator</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1029 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1029</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ORIGINATOR</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">ANY COMBINATION OF CHARACTERS WHICH UNIQUELY IDENTIFIES THE ORIGINATOR OF A MESSAGE.</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (4)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-1">1</a></td><td><a href="#fudn-1">ORIGINATOR</a></td><td class="code">1-30</td><td>Instructive</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">PLAN ORIGINATOR</a></td><td class="code">3-20</td><td>Instructive</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-3">3</a></td><td><a href="#fudn-3">CODE FOR ORIGINATOR</a></td><td class="code">1-6</td><td>Instructive</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-5">5</a></td><td><a href="#fudn-5">RECORD ORIGINATOR</a></td><td class="code">4-4</td><td>Instructive</td><td>A FOUR CHARACTER ENTRY, CONTAINING THE COUNTRY CODE AND A TWO CHARACTER IDENTIFYING CODE FOR THE PRODUCTION ENTITY WITHIN THE COUNTRY CONCERNED.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-1"><summary><span class="fudn-title">Table 1029/1 - ORIGINATOR (1-30)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>ORIGINATOR</th><th>Instructive - Allowable Entries (1-30)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9]{1,30}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1029/2 - PLAN ORIGINATOR (3-20)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>PLAN ORIGINATOR</th><th>Instructive - Allowable Entries (3-20)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9]{3,20}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-3"><summary><span class="fudn-title">Table 1029/3 - CODE FOR ORIGINATOR (1-6)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>CODE FOR ORIGINATOR</th><th>Instructive - Allowable Entries (1-6)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9]{1,6}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-5"><summary><span class="fudn-title">Table 1029/5 - RECORD ORIGINATOR (4-4)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>RECORD ORIGINATOR</th><th>Instructive - Allowable Entries (4-4)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Numeric (0-9)</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[A-Z0-9]{4,4}</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>1</td><td>ATOID</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>CANX</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>INCNUMB</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>MSGID</td><td>1.0</td><td>In Service</td></tr><tr><td>1</td><td>REF</td><td>1.0</td><td>In Service</td></tr><tr><td>3</td><td>ALFA</td><td>1.0</td><td>In Service</td></tr><tr><td>5</td><td>ADMINDAT</td><td>1.0</td><td>In Service</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FFIRN</th><th>FUDN</th><th>Field Format Name</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>2404</td><td>2</td><td>PLAN ORIGINATOR AND NUMBER</td><td>1.0</td><td>In Service</td></tr><tr><td>2441</td><td>5</td><td>PLACE KEY</td><td>1.0</td><td>In Service</td></tr><tr><td>2442</td><td>5</td><td>EQUIPMENT KEY</td><td>1.0</td><td>In Service</td></tr><tr><td>2443</td><td>5</td><td>UNIT KEY</td><td>1.0</td><td>In Service</td></tr><tr><td>2444</td><td>5</td><td>EVENT KEY</td><td>1.0</td><td>In Service</td></tr><tr><td>2445</td><td>5</td><td>BIOGRAPHIC KEY</td><td>1.0</td><td>In Service</td></tr><tr><td>2584</td><td>5</td><td>TARGET KEY</td><td>1.0</td><td>In Service</td></tr><tr><td>2585</td><td>5</td><td>IMAGERY KEY</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">7 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">1</td><td>ATOID</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>CANX</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>INCNUMB</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>MSGID</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">1</td><td>REF</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">3</td><td>ALFA</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">5</td><td>ADMINDAT</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><span class="muted">None</span></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1029%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

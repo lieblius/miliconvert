@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACLOSS · Aircraft Loss Information</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/ACLOSS 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>ACLOSS</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">AIRCRAFT LOSS INFORMATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">ACLOSS</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-38</td><td class="name"><a href="#field-1">CALL SIGN</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-10</td><td class="name"><a href="#field-2">AIRCRAFT BY TYPE, MODEL OR CODE</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-22</td><td class="name"><a href="#field-3">INCIDENT POSITION</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-4">DTG OF AIRCRAFT LOSS EVENT</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-11</td><td class="name"><a href="#field-5">CAUSE OF INFLIGHT AIRCRAFT LOSS</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-6">SEARCH AND RESCUE UNIT NOTIFIED INDICATOR</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-5</td><td class="name"><a href="#field-7">METHOD OF AIRCRAFT LOSS OBSERVATION</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">12-22</td><td class="name"><a href="#field-8">REPORTING AIRCRAFT POSITION</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-9">TOTAL PERSONNEL ON BOARD</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-10">COUNT OF PERSONNEL BY STATUS</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-4</td><td class="name"><a href="#field-11">LOST CREW STATUS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">ACLOSS<span class="slash">/</span>NN14<span class="slash">/</span>ACTYP:MRC<span class="slash">/</span>4520.3500N-02126.1500E<span class="slash">/</span>081529Z<span class="slash">/</span>AD-SAM<span class="slash">/</span>YES<span class="slash">/</span>VISUAL</span>
+<span class="row"><span class="slash">/</span>4520.2500N-02127.1400E<span class="slash">/</span>4<span class="slash">/</span>2<span class="slash">/</span>CHUT<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>CALL SIGN</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-38</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">CALL SIGN</span><p class="sub-desc">ENTER THE CALL SIGN OF AIRCRAFT LOST, FOR EXAMPLE: <code>"NN14"</code> See table <a href="../ffirn/1129-1.0.html#fudn-1"><b>1129/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>AIRCRAFT BY TYPE, MODEL OR CODE</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-10</span></header><p class="field-summary">PPROVIDES THE TYPE, MODEL OR CODE OF THE LOST AIRCRAFT.</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">AIRCRAFT BY TYPE, MODEL OR CODE <span class="code">ACTYP</span></span><p class="sub-desc">ENTER <code>"ACTYP:"</code> FOLLOWED BY THE AIRCRAFT CODE FOR THE AIRCRAFT LOST, FOR EXAMPLE: <code>"ACTYP:MRC"</code>. See table <a href="../ffirn/1015-1.0.html#fudn-20"><b>1015/20</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">AIRCRAFT TYPE AND MODEL, OTHER <span class="code">OTHAC</span></span><p class="sub-desc">ENTER <code>"OTHAC:"</code>, FOLLOWED BY THE AIRCRAFT CODE FOR THE AIRCRAFT LOST, FOR EXAMPLE: <code>"OTHAC:SU47"</code>. See table <a href="../ffirn/1015-1.0.html#fudn-18"><b>1015/18</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>INCIDENT POSITION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-22</span></header><p class="field-summary">PROVIDES THE GEOGRAPHIC POSITION OF THE INCIDENT.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-3c"><span class="sub-id">3C</span><span class="sub-name">TRUE BEARING AND DISTANCE IN NM FROM REF PT (ABBREV) <span class="code">TBR</span></span><p class="sub-desc">ENTER <code>"TBR:"</code> FOLLOWED BY THE TRUE BEARING AND DISTANCE IN NM FROM REFERENCE POINT, FOR EXAMPLE: <code>"TBR:050EDNT15"</code>. See table <a href="../ffirn/2431-1.0.html"><b>2431</b></a> which is a composite</p></div><div class="subfield" id="field-3d"><span class="sub-id">3D</span><span class="sub-name">ACTIVITY LOCATION NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER <code>"NAME:"</code> FOLLOWED BY THE LOCATION NAME, FOR EXAMPLE: <code>"NAME:TUSOLOG"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-103"><b>1022/103</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>DTG OF AIRCRAFT LOSS EVENT</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">DTG OF AIRCRAFT LOSS EVENT</span><p class="sub-desc">ENTER THE DTG OF THE AIRCRAFT LOSS EVENT, FOR EXAMPLE: <code>"120600ZFEB2004"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>CAUSE OF INFLIGHT AIRCRAFT LOSS</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-11</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">CAUSE OF INFLIGHT AIRCRAFT LOSS</span><p class="sub-desc">ENTER THE CAUSE OF THE INFLIGHT AIRCRAFT LOSS, FOR EXAMPLE: <code>"AD-SAM"</code>. See table <a href="../ffirn/1374-1.0.html#fudn-2"><b>1374/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>SEARCH AND RESCUE UNIT NOTIFIED INDICATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">SEARCH AND RESCUE UNIT NOTIFIED</span><p class="sub-desc">INDICATE WHETHER A SEARCH AND RESCUE UNIT HAS BEEN NOTIFIED, FOR EXAMPLE: <code>"YES"</code>. See table <a href="../ffirn/1027-1.0.html#fudn-60"><b>1027/60</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>METHOD OF AIRCRAFT LOSS OBSERVATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-5</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">METHOD OF AIRCRAFT LOSS OBSERVATION</span><p class="sub-desc">ENTER THE METHOD OF AIRCRAFT LOSS OBSERVATION, FOR EXAMPLE: <code>"VISUAL"</code>. See table <a href="../ffirn/1866-1.0.html#fudn-4"><b>1866/4</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>REPORTING AIRCRAFT POSITION</h3><span class="field-meta"><span class="chip chip-m">M</span> 12-22</span></header><p class="field-summary">PROVIDES THE POSITION OF THE REPORTING AIRCRAFT.</p><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGTITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>TOTAL PERSONNEL ON BOARD</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">PERSONNEL COUNT</span><p class="sub-desc">ENTER THE NUMBER OF PERSONNEL ON BOARD, FOR EXAMPLE: <code>"4"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-133"><b>1044/133</b></a> a range [0 through 999]</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>COUNT OF PERSONNEL BY STATUS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">PERSONNEL COUNT</span><p class="sub-desc">ENTER THE NUMBER OF PERSONNEL BY STATUS, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-133"><b>1044/133</b></a> a range [0 through 999]</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>LOST CREW STATUS</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-4</span></header><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">LOST CREW STATUS</span><p class="sub-desc">ENTER THE STATUS OF THE LOST CREW, FOR EXAMPLE: <code>"CHUT"</code>. See table <a href="../ffirn/1376-1.0.html#fudn-2"><b>1376/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>MISREP</td><td class="code">F031</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/ACLOSS%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RECEXREP · Reconnaissance Exploitation Report</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/RECE~28B.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>RECEXREP</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">J103</span></div>
+    </div>
+    <p class="subtitle">RECONNAISSANCE EXPLOITATION REPORT</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE RECEXREP IS USED TO REPORT THE RESULTS OF AN AIR RECONNAISSANCE MISSION BY THE INTERPRETATION OF SENSOR DATA.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">5 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MISNID-1.0.html">MISNID</a></td><td>5</td><td>MISSION TYPE, REQUEST AND REPORT IDENTIFICATION</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">RECCE MISSION DETAILS SEGMENT</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/RECETASK-1.0.html">RECETASK</a></td><td>6</td><td>TASK AND AREA IDENTIFICATION</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/MAPNOGD-1.0.html">MAPNOGD</a></td><td>7</td><td>MAP DATA WITHOUT GEODETIC DATUM</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>8</td><td>GEODETIC DATUM</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/RPTCONF-1.0.html">RPTCONF</a></td><td>25</td><td>FOLLOWING REPORT AND CONFIRMATION DATA</td></tr></tbody></table><details class="msg-segment" data-depth="1" open><summary><span class="seg-path">[1.1.1]</span><span class="seg-name">RECCE TARGET DETAILS SEGMENT</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TGTDESC-1.0.html">TGTDESC</a></td><td>9</td><td>TARGET DESCRIPTION</td></tr><tr><td>1.1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/INFRAST-1.0.html">INFRAST</a></td><td>10</td><td>IDENTIFICATION OF INFRASTRUCTURE IN THE TARGET AREA</td></tr><tr><td>1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TARWI-1.0.html">TARWI</a></td><td>20</td><td>TARGET WEATHER INFORMATION</td></tr><tr><td>1.1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/CLIMHAZ-1.0.html">CLIMHAZ</a></td><td>21</td><td>SEA STATE AND CLIMATE HAZARDS</td></tr></tbody></table><details class="msg-segment" data-depth="2" open><summary><span class="seg-path">[1.1.1.1]</span><span class="seg-name">RECONNAISSANCE RESULTS SEGMENT</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/RECERES-1.0.html">RECERES</a></td><td>11</td><td>RECONNAISSANCE MISSION RESULTS</td></tr><tr><td>1.1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/DTOT-1.0.html">DTOT</a></td><td>12</td><td>DAY-TIME ON TARGET</td></tr><tr><td>1.1.1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/TGTCHAR-1.0.html">TGTCHAR</a></td><td>13</td><td>TARGET CHARACTERISTICS</td></tr><tr><td>1.1.1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/TGTSPEC-1.0.html">TGTSPEC</a></td><td>14</td><td>TARGET ADDITIONAL SPECIFICATION</td></tr><tr><td>1.1.1.1</td><td></td><td>ü</td><td>C</td><td class="setid"><a class="set-link" href="../sets/TERRDES-1.0.html">TERRDES</a></td><td>15</td><td>DESCRIPTION OF TERRAIN</td></tr><tr><td>1.1.1.1</td><td></td><td>ü</td><td>C</td><td class="setid"><a class="set-link" href="../sets/ACCESS-1.0.html">ACCESS</a></td><td>16</td><td>ACCESS TO TARGET AREA</td></tr><tr><td>1.1.1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/OBSTRUC-1.0.html">OBSTRUC</a></td><td>17</td><td>OBSTRUCTIONS</td></tr><tr><td>1.1.1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>18</td><td>RESULTS AMPLIFICATION</td></tr><tr><td>1.1.1.1</td><td></td><td>ü</td><td>M</td><td class="setid"><a class="set-link" href="../sets/IMREFDAT-1.0.html">IMREFDAT</a></td><td>19</td><td>IMAGERY REFERENCE DATA</td></tr></tbody></table></div></details></div></details><details class="msg-segment" data-depth="1" open><summary><span class="seg-path">[1.1.2]</span><span class="seg-name">ADDITIONAL RECCE TARGET DETAILS SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.2</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ADSIGHT-1.0.html">ADSIGHT</a></td><td>22</td><td>ADDITIONAL TARGET SIGHTINGS</td></tr><tr><td>1.1.2</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/IMREFDAT-1.0.html">IMREFDAT</a></td><td>23</td><td>IMAGERY REFERENCE DATA</td></tr><tr><td>1.1.2</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>24</td><td>ADDITIONAL TARGET DETAILS</td></tr></tbody></table></div></details></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>J103</dd>
+      <dt>Related documents</dt><dd><ul><li>STANAG 3377</li><li>STANAG 3596</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (AIR) AIR RECONNAISSANCE WORKING GROUP (ARWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/RECE~28B.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

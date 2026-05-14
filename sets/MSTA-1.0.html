@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MSTA · Met Station Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/MSTA 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>MSTA</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">MET STATION DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">MSTA</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-1">GLOBAL OCTANT</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">6-6</td><td class="name"><a href="#field-2">MET STATION LOCATION</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">6-6</td><td class="name"><a href="#field-3">MET VALIDITY</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">6-6</td><td class="name"><a href="#field-4">MET STATION HEIGHT AND PRESSURE</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">MSTA<span class="slash">/</span>1<span class="slash">/</span>453795<span class="slash">/</span>241202<span class="slash">/</span>137362<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>GLOBAL OCTANT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">GLOBAL OCTANT</span><p class="sub-desc">SPECIFIES THE GLOBAL OCTANT IN WHICH THE MET STATION IS LOCATED, FOR EXAMPLE: <code>"1"</code>. See table <a href="../ffirn/1691-1.0.html#fudn-1"><b>1691/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>MET STATION LOCATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 6-6</span></header><p class="field-summary">PROVIDES THE MET STATION LOCATION INFORMATION.</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">GEOGRAPHIC POSITION, LAT/LONG, TENTHS OF DEGREES (MET)</span><p class="sub-desc">ENTER THREE DIGITS (000-900) INDICATING THE LATITUDE TO THE NEAREST TENTH OF A DEGREE, FOLLOWED BY THREE DIGITS (000-999) INDICATING THE LONGITUDE TO THE NEAREST TENTH OF A DEGREE, FOR EXAMPLE: <code>"453795"</code>. FOR LONGITUDES 100 DEGREES AND ABOVE, THE ENTRY IN FIELD 1, WILL DETERMINE WHETHER A HUNDREDTH DIGIT IS TO BE ASSUMED BY MAN OR MACHINE. IN THE EXAMPLE, WITH AN OCTANT OF <code>"1"</code> IN FIELD 1, <code>"453795"</code> IS 45.3 DEGREES NORTH LATITUDE AND 179.5 DEGREES WEST AS <code>"795"</code> IS OUTSIDE THE LONGITUDINAL RANGE FOR THE OCTANT (SEE SET NOTES BELOW) AND THEREFORE A HUNDREDTH DIGIT IS ASSUMED. See table <a href="../ffirn/2428-1.0.html"><b>2428</b></a> which is a composite</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">CODED LOCATION NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER 6 ALPHANUMERICS TO SPECIFY A CODED MET STATION LOCATION, FOR EXAMPLE: <code>"NAME:MET23A"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-223"><b>1022/223</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>MET VALIDITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 6-6</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">MET VALIDITY</span><p class="sub-desc">ENTER THE DAY (01-31), THE HOUR TO THE NEAREST TENTH (000-239) OF THE METEOROLOGICAL OBSERVATION (ZULU TIME ZONE ASSUMED), AND THE PERIOD OF VALIDITY IN HOURS FOR THE MESSAGE, FOR EXAMPLE: <code>"241202"</code>. NOTE: A PERIOD OF VALIDITY VALUE OF <code>"0"</code> MEANS INDEFINITE (UNTIL THE NEXT MET MESSAGE IS RECEIVED) AND <code>"9"</code> IS FOR 12 HOURS. ALL OTHER PERIOD OF VALIDITY VALUES CONVERT TO HOURS DIRECTLY. See table <a href="../ffirn/2429-1.0.html"><b>2429</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>MET STATION HEIGHT AND PRESSURE</h3><span class="field-meta"><span class="chip chip-m">M</span> 6-6</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">MET STATION HEIGHT AND PRESSURE</span><p class="sub-desc">ENTER THE MET STATION ALTITUDE ABOVE MEAN SEA LEVEL IN TENS OF METRES (000-999), FOLLOWED BY THE SURFACE ATMOSPHERIC PRESSURE IN MILLIBARS (000-999), FOR EXAMPLE: <code>"137363"</code>. SURFACE PRESSURES ENTRIES OF 000-100 REPRESENT 1000-1100. See table <a href="../ffirn/2430-1.0.html"><b>2430</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F2 = FF2428-1 ([^]F1 !EQ /9/) [^]F2 = FF1022-223 ([^]F1 EQ /9/)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>FIELD 2 IN SET ^ (MSTA) MUST USE ALTERNATIVE FF2428-001 IF FIELD 1 IN SET ^ (MSTA) DOES NOT EQUAL /9/. FIELD 2 IN SET ^ (MSTA) MUST USE ALTERNATIVE FF1022-223 IF FIELD 1 IN SET ^ (MSTA) EQUALS /9/.</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>MET.CM</td><td class="code">A060</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>MET.TA</td><td class="code">A062</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/MSTA%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

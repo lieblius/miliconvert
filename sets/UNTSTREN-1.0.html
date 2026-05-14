@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNTSTREN · Unit Strength</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/UNTSTREN 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>UNTSTREN</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">UNIT STRENGTH</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">UNTSTREN</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-1">STRENGTH TYPE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-2">PERSONNEL STRENGTH</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-6</td><td class="name"><a href="#field-3">QUANTITY ON HAND</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-4">QUANTITY ON HAND VALIDITY</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-6</td><td class="name"><a href="#field-5">QUANTITY AUTHORISED IN PEACETIME</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-1</td><td class="name"><a href="#field-6">QUANTITY PEACE AUTHORISED VALIDITY</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-6</td><td class="name"><a href="#field-7">QUANTITY AUTHORISED IN WARTIME</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-1</td><td class="name"><a href="#field-8">QUANTITY WAR AUTHORISED VALIDITY</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-68</td><td class="name"><a href="#field-9">REMARKS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">UNTSTREN<span class="slash">/</span>MIX<span class="slash">/</span>M<span class="slash">/</span>324<span class="slash">/</span>1<span class="slash">/</span>600<span class="slash">/</span>2<span class="slash">/</span>860<span class="slash">/</span>3<span class="slash">/</span>REMARKS(LITERAL)<span class="term">//</span></span>
+<span class="row">UNTSTREN<span class="slash">/</span>MIL<span class="slash">/</span>-<span class="slash">/</span>324<span class="slash">/</span>1<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>STRENGTH TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">STRENGTH TYPE</span><p class="sub-desc">ENTER A CODE IDENTIFYING THE TYPE OF PERSONNEL FORMING THE UNIT, FOR EXAMPLE: <code>"MIX"</code>. See table <a href="../ffirn/1286-1.0.html#fudn-12"><b>1286/12</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>PERSONNEL STRENGTH</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><p class="field-summary">ONE OF THE FOLLOWING ALTERNATIVES COULD BE ENTERED:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">COMBAT EXPERIENCE</span><p class="sub-desc">ENTER A CODE TO IDENTIFY THE COMBAT EXPEREINCE OF THE PERSONNEL MAKING UP THE UNIT, FOR EXAMPLE: <code>"R"</code>. See table <a href="../ffirn/1884-1.0.html#fudn-2"><b>1884/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>QUANTITY ON HAND</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-6</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">QUANTITY ON HAND</span><p class="sub-desc">ENTER THE NUMBER OF PERSONNEL COUNTED AT THAT TIME, FOR EXAMPLE: <code>"324"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-110"><b>1044/110</b></a> a range [0 through 999999]</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>QUANTITY ON HAND VALIDITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">QUANTITY ON HAND VALIDITY</span><p class="sub-desc">ENTER A ONE DIGIT NUMERICAL CODE RATING THE VALIDITY OF THE <code>"QUANTITY ON HAND FIGURE"</code>, FOR EXAMPLE: <code>"1"</code>. See table <a href="../ffirn/1266-1.0.html#fudn-5"><b>1266/5</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>QUANTITY AUTHORISED IN PEACETIME</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-6</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">QUANTITY AUTHORISED IN PEACETIME</span><p class="sub-desc">ENTER THE NUMBER OF PERSONNEL THAT THE UNIT IS AUTHORISED TO HOLD DURING PEACE TIME, FOR EXAMPLE: <code>"324"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-377"><b>1044/377</b></a> a range [0 through 999999]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>QUANTITY PEACE AUTHORISED VALIDITY</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-1</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">QUANTITY PEACE AUTHORISED VALIDITY</span><p class="sub-desc">ENTER A ONE DIGIT NUMERICAL CODE RATING THE VALIDITY OF THE <code>"QUANTITY PEACE AUTHORISED FIGURE"</code> GIVEN, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1266-1.0.html#fudn-6"><b>1266/6</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>QUANTITY AUTHORISED IN WARTIME</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-6</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">QUANTITY AUTHORISED IN WARTIME</span><p class="sub-desc">ENTER THE NUMBER OF PERSONNEL THAT THE UNIT IS AUTHORISED TO HOLD DURING WAR TIME, FOR EXAMPLE: <code>"812"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-378"><b>1044/378</b></a> a range [0 through 999999]</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>QUANTITY WAR AUTHORISED VALIDITY</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-1</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">QUANTITY WAR AUTHORISED VALIDITY</span><p class="sub-desc">ENTER A ONE DIGIT NUMERICAL CODE RATING THE VALIDITY OF THE <code>"QUANTITY WAR AUTHORISED FIGURE"</code>, FOR EXAMPLE: <code>"3"</code>. See table <a href="../ffirn/1266-1.0.html#fudn-7"><b>1266/7</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>REMARKS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-68</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">REMARKS</span><p class="sub-desc">ENTER ANY ADDITIONAL INFORMATION WHICH IS NOT ALREADY COVERED IN THE SPECIFIC FIELDS IN THIS SET. See table <a href="../ffirn/1357-1.0.html#fudn-28"><b>1357/28</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>UNITINTREC</td><td class="code">J106</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/UNTSTREN%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

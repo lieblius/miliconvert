@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TACANDAT · Tacan Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/TACANDAT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>TACANDAT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">TACAN DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">TACANDAT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-4</td><td class="name"><a href="#field-1">TACAN CHANNEL</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-2">TACAN IDENTIFIERS</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-3">CAPABILITY TO CHANGE AT SEA</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-10</td><td class="name"><a href="#field-4">TACAN NOMENCLATURE</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">TACANDAT<span class="slash">/</span>101X<span class="slash">/</span>ABC<span class="slash">/</span>YES<span class="slash">/</span>XXX<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>TACAN CHANNEL</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-4</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">TACAN CHANNEL</span><p class="sub-desc">ENTER TACAN CHANNEL [LITERAL], FOR EXAMPLE: <code>"101X"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-14"><b>1012/14</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>TACAN IDENTIFIERS</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">TACAN IDENTIFIERS</span><p class="sub-desc">ENTER TACAN IDENTIFIERS [AA-ZZ, AAA-ZZZ], FOR EXAMPLE: <code>"ABC"</code>. See table <a href="../ffirn/1620-1.0.html#fudn-1"><b>1620/1</b></a> which is an alphanumeric range</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>CAPABILITY TO CHANGE AT SEA</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">CAPABILITY TO CHANGE AT SEA</span><p class="sub-desc">ENTER <code>"YES"</code> OR <code>"NO"</code> DEPENDING ON WHETHER OR NOT THE SHIP HAS THE CAPABILITY TO CHANGE CHANNELS AT SEA, FOR EXAMPLE: <code>"YES"</code>. See table <a href="../ffirn/1027-1.0.html#fudn-42"><b>1027/42</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>TACAN NOMENCLATURE</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-10</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">TACAN NOMENCLATURE</span><p class="sub-desc">IF USED, ENTER TACAN NOMENCLATURE [3-10 ANBS, LITERAL], FOR EXAMPLE: <code>"ARN-21"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-211"><b>1022/211</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>CROSSDECKREQ</td><td class="code">N001</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>CROSSDECKRESP</td><td class="code">N002</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OPSTAT UNIT</td><td class="code">N016</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/TACANDAT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

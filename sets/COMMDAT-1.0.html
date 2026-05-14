@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COMMDAT · Portable Communications Equipment Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/COMMDAT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>COMMDAT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">PORTABLE COMMUNICATIONS EQUIPMENT DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">COMMDAT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-1">TYPE OF PORTABLE RADIO</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-2">NUMBER OF PORTABLE RADIOS</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">5-10</td><td class="name"><a href="#field-3">BAND LIMITATIONS</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-14</td><td class="name"><a href="#field-4">FREQUENCY SEPARATION</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-5">BATTERY LIFE IN HOURS</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-4</td><td class="name"><a href="#field-6">NUMBER OF SPARE BATTERIES</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-7">PORTABLE CHARGING EQUIPMENT AVAILABLE</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">COMMDAT<span class="slash">/</span>RAD123<span class="slash">/</span>10<span class="slash">/</span>250-400MHZ<span class="slash">/</span>500KHZ<span class="slash">/</span>10<span class="slash">/</span>30<span class="slash">/</span>YES<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>TYPE OF PORTABLE RADIO</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">EQUIPMENT TYPE</span><p class="sub-desc">ENTER THE TYPE OF PORTABLE RADIO EQUIPMENT HELD, FOR EXAMPLE: <code>"RAD123"</code>. See table <a href="../ffirn/1135-1.0.html#fudn-1"><b>1135/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>NUMBER OF PORTABLE RADIOS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">NUMBER OF PORTABLE RADIOS</span><p class="sub-desc">ENTER THE NUMBER OF PORTABLE RADIOS OF THE SPECIFIED TYPE, FOR EXAMPLE: <code>"10"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-52"><b>1044/52</b></a> a range [1 through 99]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>BAND LIMITATIONS</h3><span class="field-meta"><span class="chip chip-m">M</span> 5-10</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">BAND LIMITATIONS</span><p class="sub-desc">ENTER THE LOWER AND UPPER LIMITS OF THE FREQUENCY RANGE WHICH MAY BE USED BY THE RADIO(S), FOLLOWED BY THE UNIT OF FREQUENCY MEASUREMENT, FOR EXAMPLE: <code>"250-400MHZ"</code>. See table <a href="../ffirn/2377-1.0.html"><b>2377</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>FREQUENCY SEPARATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-14</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">FREQUENCY SEPARATION, KILOHERTZ OR MEGAHERTZ</span><p class="sub-desc">ENTER THE FREQUENCY SEPARATION AND UNIT OF FREQUENCY MEASUREMENT, FOR EXAMPLE: <code>"500KHZ"</code>. See table <a href="../ffirn/2385-1.0.html"><b>2385</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>BATTERY LIFE IN HOURS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">DURATION IN HOURS, 1-999</span><p class="sub-desc">ENTER THE BATTERY LIFE IN HOURS FOR THE SPECIFIED TYPE OF RADIO, FOR EXAMPLE: <code>"10"</code>. See table <a href="../ffirn/1047-1.0.html#fudn-30"><b>1047/30</b></a> a range [1 through 999]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>NUMBER OF SPARE BATTERIES</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-4</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">NUMBER OF SPARE BATTERIES</span><p class="sub-desc">ENTER THE NUMBER OF SPARE BATTERIES AVAILABLE FOR THE SPECIFIED TYPE OF RADIO, FOR EXAMPLE: <code>"30"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-53"><b>1044/53</b></a> a range [0 through 9999]</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>PORTABLE CHARGING EQUIPMENT AVAILABLE</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">AVAILABILITY OF CHARGING EQUIPMENT</span><p class="sub-desc">ENTER <code>"YES"</code> OR <code>"NO"</code> TO INDICATE WHETHER OR NOT PORTABLE CHARGING EQUIPMENT IS AVAILABLE FOR THE SPECIFIED TYPE OF RADIO, FOR EXAMPLE: <code>"YES"</code>. See table <a href="../ffirn/1027-1.0.html#fudn-82"><b>1027/82</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPSTAT UNIT</td><td class="code">N016</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/COMMDAT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

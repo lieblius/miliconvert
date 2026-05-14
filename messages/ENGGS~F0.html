@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ENGGSREP · General Engineer Support Completion Report</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/ENGGS~F0.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>ENGGSREP</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">A118</span></div>
+    </div>
+    <p class="subtitle">GENERAL ENGINEER SUPPORT COMPLETION REPORT</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE ENGGSREP IS USED TO REPORT THE COMPLETION OF GENERAL ENGINEER SUPPORT TASKS OR THOSE TASKS WHICH DO NOT FALL UNDER THE CATEGORIES OF MOBILITY, COUNTER-MOBILITY AND SURVIVABILITY.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">11 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/DTG-1.0.html">DTG</a></td><td>6</td><td>DATE-TIME GROUP</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ORGIDDFT-1.0.html">ORGIDDFT</a></td><td>7</td><td>ORGANIZATION DESIGNATOR OF DRAFTER/RELEASER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/MAP-1.0.html">MAP</a></td><td>8</td><td>MAP DATA</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TSKSERNO-1.0.html">TSKSERNO</a></td><td>9</td><td>TASK SERIAL NUMBER</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ACTUCOMP-1.0.html">ACTUCOMP</a></td><td>10</td><td>ACTUAL COMPLETION TIME</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/AKNLDG-1.0.html">AKNLDG</a></td><td>15</td><td>ACKNOWLEDGE</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">GENERAL ENGINEER SUPPORT DATA</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GESDATA-1.0.html">GESDATA</a></td><td>11</td><td>GENERAL ENGINEER SUPPORT DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>12</td><td>SCOPE OF SUPPORT TASK</td></tr></tbody></table><details class="msg-segment" data-depth="1" open><summary><span class="seg-path">[1.1.1]</span><span class="seg-name">LOCATION OF TASK</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/LOCTASK-1.0.html">LOCTASK</a></td><td>13</td><td>LOCATION OF TASK</td></tr><tr><td>1.1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/NEARFEAT-1.0.html">NEARFEAT</a></td><td>14</td><td>NEAR BY FEATURE</td></tr></tbody></table></div></details></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>A118</dd>
+      <dt>Related documents</dt><dd><ul><li>STANAG 2430 (AENGRP-2 (A))</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (ARMY) COMBAT ENGINEER WORKING GROUP (ENGRWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/ENGGS~F0.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

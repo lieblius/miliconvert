@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROEAUTH · Rules Of Engagement Authorization</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/ROEAUTH 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>ROEAUTH</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">J060</span></div>
+    </div>
+    <p class="subtitle">RULES OF ENGAGEMENT AUTHORIZATION</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE ROEAUTH IS USED BY THE NORTH ATLANTIC COUNCIL (NAC)/DEFENCE PLANNING COMMITTEE (DPC) TO AUTHORIZE IMPLEMENTATION OR CANCELLATION OF SPECIFIC RULES OF ENGAGEMENT (ROE(S)).</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">8 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/OPERATIN-1.0.html">OPERATIN</a></td><td>5</td><td>OPERATION IDENTIFIER OR NICKNAME</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/PPI-1.0.html">PPI</a></td><td>15</td><td>POLITICAL POLICY INDICATOR</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>16</td><td>PPI GUIDANCE</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>17</td><td>PUBLIC INFORMATION GUIDANCE</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">RULES OF ENGAGEMENT AUTHORISATION SEGMENT</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ACTMNC-1.0.html">ACTMNC</a></td><td>6</td><td>ACTION MNC</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/ROEDENY-1.0.html">ROEDENY</a></td><td>9</td><td>RULE(S) OF ENGAGEMENT DENIED</td></tr><tr><td>1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>10</td><td>EXPLANATION OF DENIAL</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/ROECANX-1.0.html">ROECANX</a></td><td>11</td><td>RULE(S) OF ENGAGEMENT CANCELLED</td></tr><tr><td>1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>12</td><td>EXPLANATION OF CANCELLATION</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/ROEVETO-1.0.html">ROEVETO</a></td><td>13</td><td>ROE VETOED</td></tr><tr><td>1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>14</td><td>EXPLANATION OF VETO</td></tr></tbody></table><details class="msg-segment" data-depth="1" open><summary><span class="seg-path">[1.1.1]</span><span class="seg-name">APPROVED RULES OF ENGAGEMENT SEGMENT</span><span class="seg-modality">CONDITIONAL</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ROEAPPR-1.0.html">ROEAPPR</a></td><td>7</td><td>RULE(S) OF ENGAGEMENT APPROVED</td></tr><tr><td>1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>8</td><td>ROE TEXT</td></tr></tbody></table></div></details></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>J060</dd>
+      <dt>Related documents</dt><dd><ul><li>BI-SC REPORTING DIRECTIVE, VOL. III</li><li>MC 362</li></ul></dd>
+      <dt>Sponsor</dt><dd>BI-SC OPERATIONS REPORTS WORKING GROUP (ORWG).</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/ROEAUTH%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

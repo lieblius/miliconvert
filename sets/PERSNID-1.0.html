@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PERSNID · Personal Identification</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/PERSNID 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>PERSNID</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">PERSONAL IDENTIFICATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">PERSNID</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="sep">/</span><a class="slot" href="#field-12">12</a><span class="sep">/</span><a class="slot" href="#field-13">13</a><span class="sep">/</span><a class="slot" href="#field-14">14</a><span class="sep">/</span><a class="slot" href="#field-15">15</a><span class="sep">/</span><a class="slot" href="#field-16">16</a><span class="sep">/</span><a class="slot" href="#field-17">17</a><span class="sep">/</span><a class="slot" href="#field-18">18</a><span class="sep">/</span><a class="slot" href="#field-19">19</a><span class="sep">/</span><a class="slot" href="#field-20">20</a><span class="sep">/</span><a class="slot" href="#field-21">21</a><span class="sep">/</span><a class="slot" href="#field-22">22</a><span class="sep">/</span><a class="slot" href="#field-23">23</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">12-12</td><td class="name"><a href="#field-1">BIOGRAPHIC KEY</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">1-54</td><td class="name"><a href="#field-2">LAST NAME</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">1-54</td><td class="name"><a href="#field-3">FIRST NAME(S)</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">1-54</td><td class="name"><a href="#field-4">MIDDLE NAME(S)/INITIAL(S)</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-54</td><td class="name"><a href="#field-5">BIRTH NAME</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-54</td><td class="name"><a href="#field-6">PERSONAL TITLE</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-7">GENDER, ABBREVIATED</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">5-6</td><td class="name"><a href="#field-8">HEIGHT OF PERSON, FEET OR METRES</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-6</td><td class="name"><a href="#field-9">COLOUR OF EYES</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">8-8</td><td class="name"><a href="#field-10">DATE OF BIRTH, YYYYMMDD</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-54</td><td class="name"><a href="#field-11">PLACE OF BIRTH</a></td></tr>
+<tr><td class="num">12</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-12">COUNTRY OF BIRTH</a></td></tr>
+<tr><td class="num">13</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">8-8</td><td class="name"><a href="#field-13">DATE OF DEATH, YYYYMMDD</a></td></tr>
+<tr><td class="num">14</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-54</td><td class="name"><a href="#field-14">PLACE OF DEATH</a></td></tr>
+<tr><td class="num">15</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-15">COUNTRY</a></td></tr>
+<tr><td class="num">16</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">2-2</td><td class="name"><a href="#field-16">ALLEGIANCE</a></td></tr>
+<tr><td class="num">17</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-31</td><td class="name"><a href="#field-17">RELIGION</a></td></tr>
+<tr><td class="num">18</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-54</td><td class="name"><a href="#field-18">ETHNIC GROUP</a></td></tr>
+<tr><td class="num">19</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">1-1</td><td class="name"><a href="#field-19">MARITAL STATUS</a></td></tr>
+<tr><td class="num">20</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-20">NUMBER OF CHILDREN</a></td></tr>
+<tr><td class="num">21</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">12-12</td><td class="name"><a href="#field-21">IMAGERY KEY</a></td></tr>
+<tr><td class="num">22</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">14-14</td><td class="name"><a href="#field-22">DATE-TIME (Z) IMAGERY COLLECTED, YYYYMMDDHHMMSS</a></td></tr>
+<tr><td class="num">23</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-68</td><td class="name"><a href="#field-23">REMARKS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">PERSNID<span class="slash">/</span>B-DA99-12345<span class="slash">/</span>POMMEROY<span class="slash">/</span>PAUL<span class="slash">/</span>HENRY,JAMES<span class="slash">/</span>MILLER<span class="slash">/</span>COLONEL<span class="slash">/</span>M<span class="slash">/</span>1.86M</span>
+<span class="row"><span class="slash">/</span>BLUE<span class="slash">/</span>19201226<span class="slash">/</span>BUTTERMERE, STUKELEY MEADOWS<span class="slash">/</span>UK<span class="slash">/</span>20000214<span class="slash">/</span>BELET HUEN<span class="slash">/</span>SO</span>
+<span class="row"><span class="slash">/</span>UK<span class="slash">/</span>BAPTIST<span class="slash">/</span>ETHNIC ALBANIEN<span class="slash">/</span>M<span class="slash">/</span>2<span class="slash">/</span>I-UK22-12345<span class="slash">/</span>20001213164734</span>
+<span class="row"><span class="slash">/</span>REMARKS(LITERAL)<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>BIOGRAPHIC KEY</h3><span class="field-meta"><span class="chip chip-m">M</span> 12-12</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">BIOGRAPHIC KEY</span><p class="sub-desc">ENTER THE CONCATENATED KEY (BIOGRAPHIC INDICATOR, RECORD ORIGINATOR AND ACCESSION NUMBER) TO IDENTIFY A CERTAIN BIOGRAPHIC RECORD, FOR EXAMPLE: <code>"B-DA99-12345"</code>. See table <a href="../ffirn/2445-1.0.html"><b>2445</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>LAST NAME</h3><span class="field-meta"><span class="chip chip-c">C</span> 1-54</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">LAST NAME</span><p class="sub-desc">ENTER THE SURNAME OR GIVEN NAME OF THE INDIVIDUAL THAT THE BIOGRAPHIC RECORD RELATES TO, FOR EXAMPLE: <code>"POMMEROY"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-255"><b>1022/255</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>FIRST NAME(S)</h3><span class="field-meta"><span class="chip chip-c">C</span> 1-54</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">FIRST NAME(S)</span><p class="sub-desc">ENTER THE INDIVIDUALS FIRST NAME, FOR EXAMPLE: <code>"PAUL."</code> See table <a href="../ffirn/1022-1.0.html#fudn-256"><b>1022/256</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>MIDDLE NAME(S)/INITIAL(S)</h3><span class="field-meta"><span class="chip chip-c">C</span> 1-54</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">MIDDLE NAME(S) INITIAL(S)</span><p class="sub-desc">IF USED, ENTER THE INDIVIDUAL'S MIDDLE NAME(S), FOR EXAMPLE: <code>"HENRY, JAMES"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-257"><b>1022/257</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>BIRTH NAME</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-54</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">BIRTH NAME</span><p class="sub-desc">IF USED, ENTER THE GIVEN NAME THAT WAS CONFERRED UPON THE INDIVIDUAL AT BIRTH, FOR EXAMPLE: <code>"MILLER"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-258"><b>1022/258</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>PERSONAL TITLE</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-54</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">PERSONAL TITLE</span><p class="sub-desc">IF USED, ENTER THE INDIVIDUAL'S PERSONAL TITLE, FOR EXAMPLE: <code>"COLONEL"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-259"><b>1022/259</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>GENDER, ABBREVIATED</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">GENDER, ABBREVIATED</span><p class="sub-desc">ENTER <code>"M"</code> OR <code>"F"</code> TO IDENTIFY IF THE INDIVIDUAL IS MALE OR FEMALE. See table <a href="../ffirn/1286-1.0.html#fudn-13"><b>1286/13</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>HEIGHT OF PERSON, FEET OR METRES</h3><span class="field-meta"><span class="chip chip-o">O</span> 5-6</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">HEIGHT OF PERSON, FEET OR METRES</span><p class="sub-desc">IF USED, ENTER THE PERSON'S HEIGHT IN FOOT OR METRE, FOR EXAMPLE: <code>"1.86M"</code>. See table <a href="../ffirn/2596-1.0.html"><b>2596</b></a> which is a composite</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>COLOUR OF EYES</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-6</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">COLOUR OF EYES</span><p class="sub-desc">IF USED, ENTER THE COLOUR OF EYES, FOR EXAMPLE: BLUE". See table <a href="../ffirn/1138-1.0.html#fudn-11"><b>1138/11</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>DATE OF BIRTH, YYYYMMDD</h3><span class="field-meta"><span class="chip chip-c">C</span> 8-8</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">DATE OF BIRTH, YYYYMMDD</span><p class="sub-desc">ENTER THE DATE OF BIRTH IN THE FORM YYYYMMDD, FOR EXAMPLE: <code>"19201226"</code>. See table <a href="../ffirn/2053-1.0.html"><b>2053</b></a> which is a composite</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>PLACE OF BIRTH</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-54</span></header><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">PLACE OF BIRTH</span><p class="sub-desc">IF USED, MAKE A LITERAL ENTRY TO IDENTIFY THE PLACE WHERE THE INDIVIDUAL WAS BORN, FOR EXAMPLE: "BUTTERMERE, STUKELEY MEADOWS". See table <a href="../ffirn/1022-1.0.html#fudn-309"><b>1022/309</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-12"><header><span class="num">12</span><h3>COUNTRY OF BIRTH</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-12a"><span class="sub-id">12A</span><span class="sub-name">COUNTRY OF BIRTH</span><p class="sub-desc">IF USED, ENTER A CODE TO IDENTIFY THE COUNTRY IN WHICH THE INDIVIDUAL WAS BORN, FOR EXAMPLE: <code>"UK"</code>. See table <a href="../ffirn/1026-1.0.html#fudn-13"><b>1026/13</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-13"><header><span class="num">13</span><h3>DATE OF DEATH, YYYYMMDD</h3><span class="field-meta"><span class="chip chip-o">O</span> 8-8</span></header><div class="subfield" id="field-13a"><span class="sub-id">13A</span><span class="sub-name">DATE OF DEATH, YYYYMMDD</span><p class="sub-desc">IF USED, ENTER THE DATE (YYYYMMDD) WHEN THE INDIVIDUAL DIED, FOR EXAMPLE: <code>"20000214"</code>. See table <a href="../ffirn/2053-1.0.html"><b>2053</b></a> which is a composite</p></div></article>
+<article class="field" id="field-14"><header><span class="num">14</span><h3>PLACE OF DEATH</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-54</span></header><div class="subfield" id="field-14a"><span class="sub-id">14A</span><span class="sub-name">PLACE OF DEATH</span><p class="sub-desc">IF USED, MAKE A LITERAL ENTRY TO IDENTIFY THE PLACE WHERE THE INDIVIDUAL DIED, FOR EXAMPLE: <code>"BELET HUEN"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-310"><b>1022/310</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-15"><header><span class="num">15</span><h3>COUNTRY</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-15a"><span class="sub-id">15A</span><span class="sub-name">COUNTRY</span><p class="sub-desc">IF USED, ENTER A CODE IDENTIFYING THE COUNTRY OF DEATH, FOR EXAMPLE: <code>"SO"</code>. See table <a href="../ffirn/1026-1.0.html#fudn-18"><b>1026/18</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-16"><header><span class="num">16</span><h3>ALLEGIANCE</h3><span class="field-meta"><span class="chip chip-c">C</span> 2-2</span></header><div class="subfield" id="field-16a"><span class="sub-id">16A</span><span class="sub-name">ALLEGIANCE</span><p class="sub-desc">ENTER A CODE IDENTIFYING THE COUNTRY OR POLITICAL ENTITY TO WHICH THE INDIVIDUAL OWES ITS ALLEGIANCE, FOR EXAMPLE: <code>"UK"</code>. See table <a href="../ffirn/1026-1.0.html#fudn-17"><b>1026/17</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-17"><header><span class="num">17</span><h3>RELIGION</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-31</span></header><div class="subfield" id="field-17a"><span class="sub-id">17A</span><span class="sub-name">RELIGION</span><p class="sub-desc">IF USED, ENTER THE RELIGION OF THE INDIVIDUAL, FOR EXAMPLE: <code>"BAPTIST"</code>. See table <a href="../ffirn/1016-1.0.html#fudn-1"><b>1016/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-18"><header><span class="num">18</span><h3>ETHNIC GROUP</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-54</span></header><div class="subfield" id="field-18a"><span class="sub-id">18A</span><span class="sub-name">ETHNIC GROUP</span><p class="sub-desc">IF USED, ENTER THE ETHNIC GROUP THE INDIVIDUAL BELONGS TO, FOR EXAMPLE: <code>"ETHNIC ALBANIEN"</code>. See table <a href="../ffirn/1646-1.0.html#fudn-1"><b>1646/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-19"><header><span class="num">19</span><h3>MARITAL STATUS</h3><span class="field-meta"><span class="chip chip-c">C</span> 1-1</span></header><div class="subfield" id="field-19a"><span class="sub-id">19A</span><span class="sub-name">MARITAL STATUS</span><p class="sub-desc">ENTER THE MARITAL STAE OF THE INDIVIDUAL, FOR EXAMPLE: <code>"D"</code>. See table <a href="../ffirn/1727-1.0.html#fudn-1"><b>1727/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-20"><header><span class="num">20</span><h3>NUMBER OF CHILDREN</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-20a"><span class="sub-id">20A</span><span class="sub-name">NUMBER OF CHILDREN</span><p class="sub-desc">IF USED, ENTER THE NUMBER OF CHILDREN THE INDIVIDUAL HAS, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-337"><b>1044/337</b></a> a range [0 through 99]</p></div></article>
+<article class="field" id="field-21"><header><span class="num">21</span><h3>IMAGERY KEY</h3><span class="field-meta"><span class="chip chip-o">O</span> 12-12</span></header><div class="subfield" id="field-21a"><span class="sub-id">21A</span><span class="sub-name">IMAGERY KEY</span><p class="sub-desc">IF USED, ENTER THE KEY OF ANY IMAGERY THAT MAY BE RELATED TO THE INDIVIDUAL, FOR EXAMPLE: <code>"I-UK22-12345"</code>. See table <a href="../ffirn/2585-1.0.html"><b>2585</b></a> which is a composite</p></div></article>
+<article class="field" id="field-22"><header><span class="num">22</span><h3>DATE-TIME (Z) IMAGERY COLLECTED, YYYYMMDDHHMMSS</h3><span class="field-meta"><span class="chip chip-o">O</span> 14-14</span></header><div class="subfield" id="field-22a"><span class="sub-id">22A</span><span class="sub-name">DATE-TIME (Z) IMAGERY COLLECTED, YYYYMMDDHHMMSS</span><p class="sub-desc">IF USED, ENTER THE DATE/TIME (YYYYMMDDHHMMSS) WHEN THE IMAGERY WAS COLLECTED, FOR EXAMPLE: <code>"20001213164734"</code>. REPEATING AS NECESSARY. See table <a href="../ffirn/2417-1.0.html"><b>2417</b></a> which is a composite</p></div></article>
+<article class="field" id="field-23"><header><span class="num">23</span><h3>REMARKS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-68</span></header><div class="subfield" id="field-23a"><span class="sub-id">23A</span><span class="sub-name">REMARKS</span><p class="sub-desc">ENTER ANY ADDITIONAL INFORMATION IN FREE TEXT. See table <a href="../ffirn/1357-1.0.html#fudn-28"><b>1357/28</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>THE CONTIONALITY STATEMENTS THAT GOVERN THE USE CONDITIONAL FIELDS IN THIS SET ARE TO BE FOUND ON MESSAGE LEVEL.</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>BIOINTREC</td><td class="code">J108</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/PERSNID%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

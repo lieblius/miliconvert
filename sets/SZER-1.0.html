@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SZER · Surfacing Zero</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/SZER 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>SZER</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">SURFACING ZERO</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">SZER</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">11-11</td><td class="name"><a href="#field-1">DATE-TIME MONTH, VERIFIED</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-24</td><td class="name"><a href="#field-2">ZERO START LOCATION</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">SZER<span class="slash">/</span>071800Z6APR<span class="slash">/</span>4520.3500N-02126.1500E<span class="term">//</span></span>
+<span class="row">SZER<span class="slash">/</span>041345Z7JUN<span class="slash">/</span>PORT:OSTENDE<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>DATE-TIME MONTH, VERIFIED</h3><span class="field-meta"><span class="chip chip-m">M</span> 11-11</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">DATE-TIME MONTH, VERIFIED</span><p class="sub-desc">SPECIFY THE SURFACING ZERO TIME, WHICH IS NORMALLY 6 HOURS AFTER THE CONCLUSION OF A MOVEMENT, I.E. IF THE MOVESUM SET SHOWS ARRIVAL AT CARTAGENA AT 0712200Z2APR, THE ASSOCIATED SZER TIME WOULD BE, FOR EXAMPLE: <code>"071800Z6APR"</code>, WHICH MEANS THAT THE SURFACING SIGNAL MUST BE RECEIVED BY THE OPERATIONAL CONTROL AUTHORITY BEFORE THAT TIME, FAILURE TO MEET THIS REQUIREMENT WILL RESULT IN ACTIONS IN ACCORDANCE WITH ATP 10. See table <a href="../ffirn/2032-1.0.html"><b>2032</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>ZERO START LOCATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-24</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION AT WHICH THE SUBMARINE PLANS TO TRANSMIT A SURFACING SIGNAL.</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-2c"><span class="sub-id">2C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-2d"><span class="sub-id">2D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-2e"><span class="sub-id">2E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-2f"><span class="sub-id">2F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-2g"><span class="sub-id">2G</span><span class="sub-name">DESIGNATED AREA NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER <code>"NAME:"</code> FOLLOWED BY THE DESIGNATED AREA NAME, FOR EXAMPLE: <code>"NAME:DESSAU 1"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-102"><b>1022/102</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2h"><span class="sub-id">2H</span><span class="sub-name">PORT NAME <span class="code">PORT</span></span><p class="sub-desc">ENTER <code>"PORT:"</code> FOLLOWED BY THE PORT NAME, FOR EXAMPLE: <code>"PORT:OSTENDE"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-74"><b>1022/74</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2i"><span class="sub-id">2I</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES VERIFIED <span class="code">SUB</span></span><p class="sub-desc">ENTER <code>"SUB:"</code> FOLLOWED BY THE LATITUDE AND LONGITUDE UP TO 1/10,000 OF A MINUTE, VERIFIED, FOR EXAMPLE: <code>"SUB:2010.30N6-01040.20W7"</code>. See table <a href="../ffirn/2577-1.0.html"><b>2577</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>SUBNOTE</td><td class="code">N006</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUBNOTE CHANGE</td><td class="code">N061</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUBNOTE CHANGE REQ</td><td class="code">N062</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUBNOTE REQ</td><td class="code">N060</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/SZER%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

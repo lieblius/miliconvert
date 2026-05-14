@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MNOP · Mcm Type Of Operation</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/MNOP 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>MNOP</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">MCM TYPE OF OPERATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">MNOP</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">5-7</td><td class="name"><a href="#field-1">MINE OPERATION DIRECTIVE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-2">ENEMY THREAT</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-15</td><td class="name"><a href="#field-3">MINE COUNTERMEASURES OPERATION STANDARD LETTER SUFFIXES</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-3</td><td class="name"><a href="#field-4">MCM OPERATION STAGE FIRST NUMBER</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-3</td><td class="name"><a href="#field-5">MCM OPERATION STAGE SECOND NUMBER</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">MNOP<span class="slash">/</span>CHARLIE<span class="slash">/</span>SURF<span class="slash">/</span>ECHO-MIKE<span class="slash">/</span>51<span class="slash">/</span>52<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>MINE OPERATION DIRECTIVE</h3><span class="field-meta"><span class="chip chip-m">M</span> 5-7</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">MINE OPERATION DIRECTIVE</span><p class="sub-desc">ENTER MINE OPERATION DIRECTIVE, FOR EXAMPLE: <code>"CHARLIE"</code>. See table <a href="../ffirn/1133-1.0.html#fudn-2"><b>1133/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>ENEMY THREAT</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">ENEMY THREAT</span><p class="sub-desc">ENTER ENEMY THREAT, FOR EXAMPLE: <code>"SURF"</code>. See table <a href="../ffirn/1209-1.0.html#fudn-1"><b>1209/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>MINE COUNTERMEASURES OPERATION STANDARD LETTER SUFFIXES</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-15</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">MINE COUNTERMEASURES OPERATION STANDARD LETTER SUFFIXES</span><p class="sub-desc">ENTER OPERATION TYPE (TAKEN FROM ATP 24) GIVEN AS STANDARD LETTER SUFFIX SPELLED PHONETICALLY, PLUS HYPHEN, FOR EXAMPLE: <code>"ECHO-MIKE"</code>, REPEATING AS NECESSARY. See table <a href="../ffirn/1598-1.0.html#fudn-1"><b>1598/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>MCM OPERATION STAGE FIRST NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-3</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">MCM OPERATION STAGE FIRST NUMBER</span><p class="sub-desc">IF USED, ENTER FIRST MCM OPERATION STAGE NUMBER TAKEN FROM ATP 24, FOR EXAMPLE: <code>"51"</code>, REPEATING AS NECESSARY. See table <a href="../ffirn/1012-1.0.html#fudn-182"><b>1012/182</b></a> which is an alphanumeric range</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>MCM OPERATION STAGE SECOND NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-3</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">MCM OPERATION STAGE SECOND NUMBER</span><p class="sub-desc">IF USED, ENTER SECOND MCM OPERATION STAGE NUMBER TAKEN FROM ATP 24, FOR EXAMPLE: <code>"52"</code>, REPEATING AS NECESSARY. See table <a href="../ffirn/1012-1.0.html#fudn-206"><b>1012/206</b></a> which is an alphanumeric range</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>MTRANSIT</td><td class="code">N011</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/MNOP%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

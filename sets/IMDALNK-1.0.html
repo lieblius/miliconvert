@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IMDALNK · Imagery Data Link Information</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/IMDALNK 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>IMDALNK</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">IMAGERY DATA LINK INFORMATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">IMDALNK</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-16</td><td class="name"><a href="#field-1">FREQUENCY</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-2">IMAGERY RECEIVER CALL SIGN</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-22</td><td class="name"><a href="#field-3">REPORT-IN POINT</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">7-7</td><td class="name"><a href="#field-4">DAY-TIME OF LINK START</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">7-7</td><td class="name"><a href="#field-5">DAY-TIME OF LINK STOP</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-22</td><td class="name"><a href="#field-6">IMAGERY RECEIVER LOCATION</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">IMDALNK<span class="slash">/</span>FREQ:244.0<span class="slash">/</span>JOHANN23<span class="slash">/</span>4520.3500N-02126.1500E<span class="slash">/</span>141325Z<span class="slash">/</span>141330Z<span class="slash">/</span>LOC:FORT BENNINGS<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>FREQUENCY</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-16</span></header><p class="field-summary">THE FREQUENCY FOR THE IMAGERY DATA LINK.</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">FREQUENCY IN MEGAHERTZ <span class="code">FREQ</span></span><p class="sub-desc">ENTER <code>"FREQ:"</code> FOLLOWED BY THE SPECIFIED DATA LINK FREQUENCY IN MEGAHERTZ USED TO TRANSMIT IMAGERY PRODUCTS, FOR EXAMPLE: <code>"FREQ:244.0"</code>. See table <a href="../ffirn/1068-1.0.html#fudn-1"><b>1068/1</b></a> a range [0.0000001 through 99999999.0000000] (0 to 7 decimal places)</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">FREQUENCY DESIGNATOR <span class="code">DESIG</span></span><p class="sub-desc">ENTER <code>"DESIG:"</code> FOLLOWED BY THE FREQUENCY DESIGNATOR FOR TRANSMITTING THE IMAGERY, FOR EXAMPLE: <code>"DESIG:PINK"</code>. See table <a href="../ffirn/1396-1.0.html#fudn-1"><b>1396/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>IMAGERY RECEIVER CALL SIGN</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">IMAGERY RECEIVER CALL SIGN</span><p class="sub-desc">ENTER THE CALL SIGN OF THE IMAGERY RECEIVER, FOR EXAMPLE: <code>"JOHANN23"</code>. See table <a href="../ffirn/1129-1.0.html#fudn-32"><b>1129/32</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>REPORT-IN POINT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-22</span></header><p class="field-summary">THE REPORT IN POINT LOCATION FOR THE IMAGERY DOWN LINK.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-3c"><span class="sub-id">3C</span><span class="sub-name">LOCATION NAME <span class="code">LOC</span></span><p class="sub-desc">ENTER <code>"LOC:"</code> FOLLOWED BY THE NAME OF THE LOCATION, FOR EXAMPLE: <code>"LOC:FORT BRAGG"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-4"><b>1022/4</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>DAY-TIME OF LINK START</h3><span class="field-meta"><span class="chip chip-o">O</span> 7-7</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">DAY-TIME OF LINK START</span><p class="sub-desc">ENTER THE SCHEDULED OR ACTUAL DAY-TIME TO BEGIN A DATA LINK ACTIVITY, FOR EXAMPLE: <code>"141325Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>DAY-TIME OF LINK STOP</h3><span class="field-meta"><span class="chip chip-c">C</span> 7-7</span></header><p class="field-summary">CAN ONLY BE USED IN CONJUNCTION WITH A SPECIFIED DAY-TIME OF LINK START.</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">DAY-TIME OF LINK STOP</span><p class="sub-desc">ENTER THE SCHEDULED OR ACTUAL DAY-TIME TO END A DATA LINK ACTIVITY, FOR EXAMPLE: <code>"141330Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>IMAGERY RECEIVER LOCATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-22</span></header><p class="field-summary">PROVIDES THE IMAGERY RECEIVER LOCATION.</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-6b"><span class="sub-id">6B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-6c"><span class="sub-id">6C</span><span class="sub-name">LOCATION NAME <span class="code">LOC</span></span><p class="sub-desc">ENTER <code>"LOC:"</code> FOLLOWED BY THE NAME OF THE RECEIVER LOCATION, FOR EXAMPLE: <code>"LOC:FORT BENNINGS"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-4"><b>1022/4</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F5 RP ([^]F4 @)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>-</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>AIRSUPREQ</td><td class="code">F091</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/IMDALNK%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

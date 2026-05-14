@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AFU.DCMD · Ammunition Fire Unit-Deployment Command</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/AFUDC~26.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>AFU.DCMD</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">A038</span></div>
+    </div>
+    <p class="subtitle">AMMUNITION FIRE UNIT-DEPLOYMENT COMMAND</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE AFU.DCMD IS USED TO TRANSMIT ASSIGNMENTS AND CHANGES TO PREPLANNED FIRE POSITIONS AND MOVEMENT ORDERS FOR BATTALION, REGIMENT, OR FIRE UNITS.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">17 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/OPT-1.0.html">OPT</a></td><td>6</td><td>OPTION</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ORDNAM-1.0.html">ORDNAM</a></td><td>7</td><td>ORDER NAME</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/UNT-1.0.html">UNT</a></td><td>8</td><td>FIRE UNIT</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/LSNLOC-1.0.html">LSNLOC</a></td><td>9</td><td>LIAISON LOCATION</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/LSNDTG-1.0.html">LSNDTG</a></td><td>10</td><td>LIAISON TIME</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/FUMSN-1.0.html">FUMSN</a></td><td>11</td><td>TACTICAL FIRE UNIT MISSION</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/MSNDTG-1.0.html">MSNDTG</a></td><td>12</td><td>MISSION TIME</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/FSP-1.0.html">FSP</a></td><td>13</td><td>MANOEUVRE UNIT SUPPORTED</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/UNR-1.0.html">UNR</a></td><td>14</td><td>ARTILLERY UNIT REINFORCED</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/PNT-1.0.html">PNT</a></td><td>15</td><td>MOVE LOCATION POINT OR ROUTE</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/AZF-1.0.html">AZF</a></td><td>16</td><td>AZIMUTH OF FIRE</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/MVTIM-1.0.html">MVTIM</a></td><td>17</td><td>MOVE TIME</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>A038</dd>
+      <dt>Related documents</dt><dd><ul><li>ASCA-012 02 CTIDP</li><li>STANAG 2432</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (ARMY) ARTILLERY WORKING GROUP (ARTYWG)</dd>
+      <dt>Notes</dt><dd>1. WHEN A ROUTE CROSSES INTO ANOTHER GRID ZONE, SEPARATE MESSAGES ARE TO BE SENT EACH TIME THE ROUTE CHANGES ZONES.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/AFUDC~26.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

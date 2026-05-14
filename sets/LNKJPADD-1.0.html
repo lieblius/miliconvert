@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LNKJPADD · Data Link Ju Pu Address</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/LNKJPADD 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>LNKJPADD</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">DATA LINK JU PU ADDRESS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">LNKJPADD</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-38</td><td class="name"><a href="#field-1">UNIT DESIGNATION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-38</td><td class="name"><a href="#field-2">CALL SIGN</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-5</td><td class="name"><a href="#field-3">PARTICIPATING/JTIDS UNIT IDENTIFIER</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">9-9</td><td class="name"><a href="#field-4">TRACK NUMBER BLOCK OR POOL ALLOCATION</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-7</td><td class="name"><a href="#field-5">SATELLITE LINK 16 EQUIPMENT TYPE</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-6">SATELLITE GATEWAY CONTROLLER</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-7">JU DATA SILENT</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">LNKJPADD<span class="slash">/</span>SHIP:STENNIS JC<span class="slash">/</span>CS:CHARLIE ONE<span class="slash">/</span>PU:27<span class="slash">/</span>BLOCK:2300-3500<span class="slash">/</span>ADSI<span class="slash">/</span>YES<span class="slash">/</span>NO<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>UNIT DESIGNATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-38</span></header><p class="field-summary">ENTER THE DESIGNATION OF THE UNIT PARTICIPATING IN THE DATA LINK USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">SHIP NAME <span class="code">SHIP</span></span><p class="sub-desc">ENTER <code>"SHIP:"</code> FOLLOWED BY THE SHIP NAME, OMITTING ANY GOVERNMENT DESIGNATION, FOR EXAMPLE: <code>"SHIP:STENNIS JC"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-49"><b>1022/49</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">BASE NAME <span class="code">BASE</span></span><p class="sub-desc">ENTER <code>"BASE:"</code> FOLLOWED BY THE BASE NAME, FOR EXAMPLE: <code>"BASE:AZORES"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-104"><b>1022/104</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1c"><span class="sub-id">1C</span><span class="sub-name">PLACE NAME <span class="code">PLACE</span></span><p class="sub-desc">ENTER <code>"PLACE:"</code> FOLLOWED BY THE PLACE NAME, FOR EXAMPLE: "PLACE:GULF OF TONKIN". See table <a href="../ffirn/1022-1.0.html#fudn-170"><b>1022/170</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1d"><span class="sub-id">1D</span><span class="sub-name">UNIT <span class="code">UNIT</span></span><p class="sub-desc">ENTER <code>"UNIT:"</code> FOLLOWED BY THE UNIT NAME AS A LITERAL, FOR EXAMPLE: <code>"UNIT:COLBERT"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-57"><b>1022/57</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1e"><span class="sub-id">1E</span><span class="sub-name">AIRCRAFT BY TYPE, MODEL OR CODE <span class="code">AC</span></span><p class="sub-desc">ENTER <code>"AC:"</code> FOLLOWED BY THE AIRCRAFT TYPE OR MODEL, FOR EXAMPLE: <code>"AC:E3"</code>. See table <a href="../ffirn/1015-1.0.html#fudn-20"><b>1015/20</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>CALL SIGN</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-38</span></header><p class="field-summary">ENTER THE SPECIFIC CALL SIGN OR THE CALL SIGN LINE NUMBER USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">CALL SIGN <span class="code">CS</span></span><p class="sub-desc">ENTER <code>"CS:"</code> FOLLOWED BY THE SPECIFIC CALL SIGN, FOR EXAMPLE: <code>"CS:CHARLIE ONE"</code>. See table <a href="../ffirn/1129-1.0.html#fudn-1"><b>1129/1</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">CALL SIGN LINE NUMBER <span class="code">CSLN</span></span><p class="sub-desc">ENTER <code>"CSLN:"</code> FOLLOWED BY THE CALL SIGN LINE NUMBER, FOR EXAMPLE: <code>"CSLN:9899"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-679"><b>1012/679</b></a> a range [0001 through 9999]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>PARTICIPATING/JTIDS UNIT IDENTIFIER</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-5</span></header><p class="field-summary">ENTER THE PARTICIPATING/JTIDS UNIT IDENTIFIER USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">PARTICIPATING UNIT (PU) ADDRESS NUMBER <span class="code">PU</span></span><p class="sub-desc">ENTER <code>"PU:"</code> FOLLOWED BY THE PARTICIPATING UNIT NUMBER, FOR EXAMPLE: <code>"PU:27"</code>. See table <a href="../ffirn/1625-1.0.html#fudn-23"><b>1625/23</b></a> which is an alphanumeric range</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">CRYPTO PUBLICATION LINE NUMBER <span class="code">LULN</span></span><p class="sub-desc">ENTER <code>"LULN:"</code> FOLLOWED BY THE CRYPTO PUBLICATION LINE NUMBER, FOR EXAMPLE: <code>"LULN:3456"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-181"><b>1012/181</b></a> a range [0001 through 9999]</p></div><div class="subfield" id="field-3c"><span class="sub-id">3C</span><span class="sub-name">PRIMARY JTIDS UNIT (JU) ADDRESS <span class="code">JU</span></span><p class="sub-desc">ENTER <code>"JU:"</code> FOLLOWED BY THE PRIMARY JTIDS UNIT ADDRESS, FOR EXAMPLE: <code>"JU:01345"</code>. See table <a href="../ffirn/1625-1.0.html#fudn-32"><b>1625/32</b></a> which is an alphanumeric range</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>TRACK NUMBER BLOCK OR POOL ALLOCATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 9-9</span></header><p class="field-summary">ENTER THE TRACK NUMBER BLOCK OR TRACK NUMBER POOL ASSIGNED TO THE UNIT USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">LINK 11/11B TRACK NUMBER BLOCK <span class="code">BLOCK</span></span><p class="sub-desc">ENTER <code>"BLOCK:"</code> FOLLOWED BY THE TRACK NUMBER BLOCK EXPRESSED AS THE BLOCK LOWER LIMIT, A HYPHEN AND THEN THE BLOCK UPPER LIMIT, FOR EXAMPLE: <code>"BLOCK:2300-3500"</code>. See table <a href="../ffirn/2611-1.0.html"><b>2611</b></a> which is a composite</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">LINK 11 TRACK NUMBER POOL <span class="code">POOL</span></span><p class="sub-desc">ENTER <code>"POOL:"</code> FOLLOWED BY THE TRACK NUMBER POOL EXPRESSED AS THE POOL LOWER LIMIT, A HYPHEN AND THEN THE POOL UPPER LIMIT, FOR EXAMPLE: <code>"POOL:2345-4500"</code>. See table <a href="../ffirn/2611-1.0.html"><b>2611</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>SATELLITE LINK 16 EQUIPMENT TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-7</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">SATELLITE LINK 16 EQUIPMENT TYPE</span><p class="sub-desc">ENTER THE DESIGNATION OF THE TYPE OF LINK 16 EQUIPMENT, FOR EXAMPLE: <code>"ADSI"</code>. See table <a href="../ffirn/1135-1.0.html#fudn-52"><b>1135/52</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>SATELLITE GATEWAY CONTROLLER</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">SATELLITE GATEWAY CONTROLLER</span><p class="sub-desc">ENTER THE INDICATION OF WHETHER OR NOT THE UNIT WILL SERVE AS THE SATELLITE GATEWAY CONTROLLER, FOR EXAMPLE: <code>"YES"</code>. See table <a href="../ffirn/1027-1.0.html#fudn-78"><b>1027/78</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>JU DATA SILENT</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">JU DATA SILENT</span><p class="sub-desc">ENTER THE INDICATION OF WHETHER OR NOT THE UNIT WILL OPERATE IN DATA SILENT MODE, FOR EXAMPLE: <code>"NO"</code>. See table <a href="../ffirn/1027-1.0.html#fudn-79"><b>1027/79</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK LINK</td><td class="code">N017</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/LNKJPADD%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

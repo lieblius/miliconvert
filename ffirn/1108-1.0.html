@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1108 · Equipment Status</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1108 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1108</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">EQUIPMENT STATUS</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">TERM DESCRIPTIVE OF EQUIPMENT OPERABILITY.</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (6)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">DEFECTIVE EQUIPMENT STATUS</a></td><td class="code">3-4</td><td>Individual</td><td>THE STATUS OF THE DEFECTIVE EQUIPMENT.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-3">3</a></td><td><a href="#fudn-3">AIRCRAFT STATUS</a></td><td class="code">3-4</td><td>Individual</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-4">4</a></td><td><a href="#fudn-4">AVIONICS STATUS</a></td><td class="code">3-4</td><td>Individual</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-5">5</a></td><td><a href="#fudn-5">EQUIPMENT STATUS, INTELLIGENCE</a></td><td class="code">1-3</td><td>Individual</td><td>PROVIDES SUBSTANTIAL INFORMATION FOR THE COMBAT READINESS ASSESSMENT OF A UNIT IN RELATION TO THE EQUIPMENT STATUS.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-6">6</a></td><td><a href="#fudn-6">PRESENT LIMITATIONS OF THE EQUIPMENT</a></td><td class="code">1-30</td><td>Instructive</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-7">7</a></td><td><a href="#fudn-7">DEFECT EFFECT CATEGORY</a></td><td class="code">1-1</td><td>Individual</td><td>OVERALL CATEGORISATION OF DEFECT.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1108/2 - DEFECTIVE EQUIPMENT STATUS (3-4)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>DEFECTIVE EQUIPMENT STATUS (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>DEGRADED</td><td>DEGR</td><td>None</td></tr><tr><td>EMERGENCY STANDBY</td><td>ESBY</td><td>THE EQUIPMENT IS NOT AVAILABLE FOR NORMAL OPERATIONAL USE BUT MAY BE USED IN AN EMERGENCY IF NO ALTERNATIVE EQUIPMENT IS AVAILABLE.</td></tr><tr><td>INOPERATIVE</td><td>INOP</td><td>None</td></tr><tr><td>RECTIFIED</td><td>RECT</td><td>None</td></tr><tr><td>STANDBY</td><td>SBY</td><td>THE EQUIPMENT IS NOT AVAILABLE FOR NORMAL OPERATIONAL USE BUT MAY BE USED IF NO ALTERNATIVE EQUIPMENT IS AVAILABLE.</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-3"><summary><span class="fudn-title">Table 1108/3 - AIRCRAFT STATUS (3-4)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>AIRCRAFT STATUS (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>FULLY MISSION CAPABLE</td><td>FMC</td><td>None</td></tr><tr><td>FULLY MISSION CAPABLE DEGRADED</td><td>FMCD</td><td>None</td></tr><tr><td>NON MISSION CAPABLE MAINTENANCE</td><td>NMCM</td><td>None</td></tr><tr><td>NON MISSION CAPABLE SPARE PARTS</td><td>NMCS</td><td>None</td></tr><tr><td>PARTIAL MISSION CAPABLE MAINTENANCE</td><td>PMCM</td><td>None</td></tr><tr><td>PARTIAL MISSION CAPABLE SPARE PARTS</td><td>PMCS</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-4"><summary><span class="fudn-title">Table 1108/4 - AVIONICS STATUS (3-4)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>AVIONICS STATUS (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>FULLY MISSION CAPABLE</td><td>FMC</td><td>None</td></tr><tr><td>FULLY MISSION CAPABLE DEGRADED</td><td>FMCD</td><td>None</td></tr><tr><td>NON MISSION CAPABLE MAINTENANCE</td><td>NMCM</td><td>None</td></tr><tr><td>NON MISSION CAPABLE SPARE PARTS</td><td>NMCS</td><td>None</td></tr><tr><td>PARTIAL MISSION CAPABLE MAINTENANCE</td><td>PMCM</td><td>None</td></tr><tr><td>PARTIAL MISSION CAPABLE SPARE PARTS</td><td>PMCS</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-5"><summary><span class="fudn-title">Table 1108/5 - EQUIPMENT STATUS, INTELLIGENCE (1-3)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>EQUIPMENT STATUS, INTELLIGENCE (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>OPERATIONS, LIMITED</td><td>LIM</td><td>None</td></tr><tr><td>OPERATIONS, NON-OPERATIONAL</td><td>NOP</td><td>None</td></tr><tr><td>OTHER. EXPLAIN IN REMARKS</td><td>O</td><td>None</td></tr><tr><td>OPERATIONS, OPERATIONAL</td><td>OPR</td><td>None</td></tr><tr><td>OPERATIONS, PEACETIME</td><td>P</td><td>None</td></tr><tr><td>OPERATIONS, PEACETIME AND WAR</td><td>PW</td><td>None</td></tr><tr><td>READY, 0 - NFI</td><td>RD0</td><td>READY, BUT THE DEGREE OF READINESS CANNOT BE DETERMINED.</td></tr><tr><td>READY, 1 - FULLY</td><td>RD1</td><td>FULLY CAPABLE OF CARRYING OUT ALL MISSION REQUIREMENTS AND/OR HAS 75 - 100 % OF WARTIME AUTHORISED EQUIPMENT ON-HAND.</td></tr><tr><td>READY, 2 - SUSTANTIALLY</td><td>RD2</td><td>CAPABLE OF CARRYING OUT MOST MISSION REQUIREMENTS BUT HAS SIGNIFICANT DEGRADATION DUE TO EITHER PERSONNEL OR EQUIPMENT PROBLEMS AND/OR 50 - 74 % OF WARTIME AUTHORISED EQUIP,MENT ON-HAND.</td></tr><tr><td>READY, 3 - MARGINALLY</td><td>RD3</td><td>CAPABLE OF CARRYING OUT LIMITED MISSION REQUIREMENTS BUT HAS SUBSTANTIAL EQUIPMENT PROBLEMS AND/OR HAS 25 - 49 % OF WARTIME AUTHORISED EQUIPMENT ON HAND.</td></tr><tr><td>READY, 4 - NOT</td><td>RD4</td><td>EXTENSIVE DEGRADATION DUE TO PERSONNEL AND EQUIPMENT PROBLEMS AND IS NOT CAPABLE OF PERFORMING ITS MISSION SATISFACTORILY AND/OR HAS 0 - 24 % OF WARTIME AUTHORISED EQUIPMENT ON HAND.</td></tr><tr><td>READY, 5 - NOT IMMEDIATELY</td><td>RD5</td><td>USED PRIMARILY BY NAVY ANALYSTS TO INDICATE THAT A UNIT IS NOT READY FOR OPERATIONS BUT COULD BE MADE READY ON SHORT NOTICE.</td></tr><tr><td>RESERVE</td><td>RES</td><td>NO PREPARATION REQUIRED FOR OPERATION.</td></tr><tr><td>SERVICEABLE</td><td>SRV</td><td>None</td></tr><tr><td>STORAGE</td><td>STR</td><td>PREPARATION REQUIRED PRIOR TO OPERATION.</td></tr><tr><td>UNKNOWN</td><td>U</td><td>None</td></tr><tr><td>OPERATIONS, WARTIME</td><td>W</td><td>None</td></tr><tr><td>INCONCLUSIVE ANALYSIS</td><td>Z</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-6"><summary><span class="fudn-title">Table 1108/6 - PRESENT LIMITATIONS OF THE EQUIPMENT (1-30)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>PRESENT LIMITATIONS OF THE EQUIPMENT</th><th>Instructive - Allowable Entries (1-30)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9]{1,30}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-7"><summary><span class="fudn-title">Table 1108/7 - DEFECT EFFECT CATEGORY (1-1)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>DEFECT EFFECT CATEGORY (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>MAJOR CAPABILITY INOPERATIVE</td><td>A</td><td>EG &quot;HELICOPTER AOG&quot; OR &quot;UNABLE TO CONDUCT NGFS&quot;</td></tr><tr><td>MINOR CAPABILITY SIGNIFICANTLY DEGRADED</td><td>B</td><td>EG &quot;STBY SPEY INOPERATIVE&quot; OR &quot;AWW DEGRADED BY DEFECTIVE FWD 911&quot;</td></tr><tr><td>ALL OTHER OPDEFS</td><td>C</td><td>None</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>2</td><td>DEFEQUIP</td><td>1.0</td><td>In Service</td></tr><tr><td>2</td><td>DEFPART</td><td>1.0</td><td>In Service</td></tr><tr><td>2</td><td>OPDF</td><td>1.0</td><td>In Service</td></tr><tr><td>5</td><td>EQSTATUS</td><td>1.0</td><td>In Service</td></tr><tr><td>6</td><td>OPDFRECT</td><td>1.0</td><td>In Service</td></tr><tr><td>7</td><td>OPDEFDET</td><td>1.0</td><td>In Service</td></tr><tr><td>3</td><td>1ACSTAT</td><td>1.0</td><td>In Service</td></tr><tr><td>4</td><td>1ACSTAT</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">8 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">2</td><td>DEFEQUIP</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">2</td><td>DEFPART</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">2</td><td>OPDF</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">5</td><td>EQSTATUS</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">6</td><td>OPDFRECT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">7</td><td>OPDEFDET</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">3</td><td>1ACSTAT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">4</td><td>1ACSTAT</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><ul><li>ACP 176, AIRCENT 80-50</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1108%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

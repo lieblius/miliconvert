@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CROSSDECKREQ · Cross-Deck Operations Request</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/CROSS~C4.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>CROSSDECKREQ</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">N001</span></div>
+    </div>
+    <p class="subtitle">CROSS-DECK OPERATIONS REQUEST</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE CROSSDECKREQ IS USED TO REQUEST NATO CROSS-DECK OPERATIONS TO TRANSFER CAPABLE AIRCRAFT TO OR FROM A MARITIME PLATFORM.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">5 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">CROSS-DECK AIRCRAFT REQUEST</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td>2</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/AIRRQST-1.0.html">AIRRQST</a></td><td>6</td><td>CROSS-DECK AIRCRAFT REQUEST</td></tr><tr><td>1.1</td><td>2</td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/SHIPRQST-1.0.html">SHIPRQST</a></td><td>7</td><td>CROSS-DECK SHIP REQUEST</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TACOMCON-1.0.html">TACOMCON</a></td><td>8</td><td>TACTICAL COMMMAND AND CONTROL</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ORDN-1.0.html">ORDN</a></td><td>9</td><td>ORDNANCE</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/ACCS-1.0.html">ACCS</a></td><td>10</td><td>AIRCRAFT CALLSIGN</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/AREA-1.0.html">AREA</a></td><td>11</td><td>AREA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/FYFCE-1.0.html">FYFCE</a></td><td>12</td><td>FRIENDLY FORCES</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/FYPOS-1.0.html">FYPOS</a></td><td>13</td><td>FRIENDLY FORCES POSITION</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TACANDAT-1.0.html">TACANDAT</a></td><td>14</td><td>TACAN DATA</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TYCON-1.0.html">TYCON</a></td><td>15</td><td>TYPE OF CONTROL</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EMCON-1.0.html">EMCON</a></td><td>16</td><td>EMISSION CONTROL INFORMATION</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/COMMS-1.0.html">COMMS</a></td><td>17</td><td>COMMUNICATIONS</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/CODES-1.0.html">CODES</a></td><td>18</td><td>CODES, CRYPTO AND AUTHENTICATION</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/SUPPRQM-1.0.html">SUPPRQM</a></td><td>19</td><td>SUPPORT REQUIREMENTS</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/PERSINF-1.0.html">PERSINF</a></td><td>20</td><td>PERSONNEL INFORMATION</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/NAVAID-1.0.html">NAVAID</a></td><td>21</td><td>NAVIGATION AID</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/LSO-1.0.html">LSO</a></td><td>22</td><td>LANDING SIGNAL OFFICER REQUIRED</td></tr></tbody></table></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>N001</dd>
+      <dt>Related documents</dt><dd><ul><li>APP-2</li><li>STANAG 3117</li><li>STANAG 3779</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (NAVY) HELICOPTER OPERATIONS FROM SHIPS OTHER THAN AIRCRAFT CARRIER TACTICAL WORKING GROUP (HOST</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/CROSS~C4.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

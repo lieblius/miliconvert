@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AAWPICK · Anti-Air Warfare Picket Unit Details</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/AAWPICK 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>AAWPICK</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ANTI-AIR WARFARE PICKET UNIT DETAILS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">AAWPICK</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-1">UNIT</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-2">ANTI-AIR WARFARE CALL SIGN</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">6-8</td><td class="name"><a href="#field-3">ANTI-AIR WARFARE FUNCTIONAL ACTIVITY</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-38</td><td class="name"><a href="#field-4">LOCATION</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">AAWPICK<span class="slash">/</span>HAMBURG<span class="slash">/</span>DC<span class="slash">/</span>WATCHDOG<span class="slash">/</span>4520.3500N-02126.1500E<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>UNIT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">UNIT</span><p class="sub-desc">ENTER THE LITERAL NAME OF THE UNIT ASSIGNED AAW PICKET DUTIES, FOR EXAMPLE: <code>"HAMBURG"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-57"><b>1022/57</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>ANTI-AIR WARFARE CALL SIGN</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">ANTI-AIR WARFARE CALL SIGN</span><p class="sub-desc">ENTER ONE OR TWO LETTERS INDICATING THE AAW CALLSIGN, FOR EXAMPLE: <code>"DC"</code>. See table <a href="../ffirn/1129-1.0.html#fudn-8"><b>1129/8</b></a> which is an alphanumeric range</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>ANTI-AIR WARFARE FUNCTIONAL ACTIVITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 6-8</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">ANTI-AIR WARFARE FUNCTIONAL ACTIVITY</span><p class="sub-desc">ENTER THE ANTI-AIRCRAFT FUNCTION THAT IS TO BE PERFORMED, FOR EXAMPLE: <code>"WATCHDOG"</code>. See table <a href="../ffirn/1299-1.0.html#fudn-13"><b>1299/13</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>LOCATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-38</span></header><p class="field-summary">THE AAW PICKET LOCATION.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-4c"><span class="sub-id">4C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-4d"><span class="sub-id">4D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-4e"><span class="sub-id">4E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-4f"><span class="sub-id">4F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-4g"><span class="sub-id">4G</span><span class="sub-name">GEOGRAPHIC POSITION, GEOREF, CENTIMINUTE <span class="code">GEO</span></span><p class="sub-desc">ENTER <code>"GEO:"</code> FOLLOWED BY THE GEOREF IN CENTIMINUTES, FOR EXAMPLE: <code>"GEO:KQAA24151224"</code>. See table <a href="../ffirn/2018-1.0.html"><b>2018</b></a> which is a composite</p></div><div class="subfield" id="field-4h"><span class="sub-id">4H</span><span class="sub-name">REFERENCE POINT NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER <code>"NAME:"</code> FOLLOWED BY THE NAME OF THE REFERENCE POINT, FOR EXAMPLE: <code>"NAME:ZULU ZULU"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-2"><b>1022/2</b></a> which is an instructive entry</p></div><div class="subfield" id="field-4i"><span class="sub-id">4I</span><span class="sub-name">BEARING AND DISTANCE IN NM FROM REFERENCE POINT <span class="code">BARN</span></span><p class="sub-desc">ENTER <code>"BARN:"</code> FOLLOWED BY THE BEARING AND DISTANCE FROM REFERENCE POINT, FOR EXAMPLE: <code>"BARN:270T-ZZ-2.5NM"</code>. See table <a href="../ffirn/2307-1.0.html"><b>2307</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK AAW</td><td class="code">N065</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/AAWPICK%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HELCOMM · Helicopter Task Communications Details</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/HELCOMM 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>HELCOMM</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">HELICOPTER TASK COMMUNICATIONS DETAILS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">HELCOMM</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">5-50</td><td class="name"><a href="#field-1">PICK-UP POINT CALL SIGN AND FREQUENCY</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">5-50</td><td class="name"><a href="#field-2">DESTINATION CALL SIGN AND FREQUENCY</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">5-50</td><td class="name"><a href="#field-3">BRIEFING CALL SIGN AND FREQUENCY</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-22</td><td class="name"><a href="#field-4">BRIEFING LOCATION</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">5-50</td><td class="name"><a href="#field-5">DEBRIEFING CALL SIGN AND FREQUENCY</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-22</td><td class="name"><a href="#field-6">DEBRIEFING LOCATION</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">HELCOMM<span class="slash">/</span>REDLEG20-59.2MHZ<span class="slash">/</span>DUSTOFF35-49MHZ<span class="slash">/</span>ECHO12-38.5MHZ<span class="term">//</span></span>
+<span class="row">HELCOMM<span class="slash">/</span>REDLEG20-59.2MHZ<span class="slash">/</span>DUSTOFF35-49MHZ<span class="slash">/</span>-<span class="slash">/</span>MGRS:32UKA9859485243<span class="term">//</span></span>
+<span class="row">HELCOMM<span class="slash">/</span>REDLEG20-59.2MHZ<span class="slash">/</span>DUSTOFF12-48.5MHZ<span class="slash">/</span>DELTA35-49MHZ<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>PICK-UP POINT CALL SIGN AND FREQUENCY</h3><span class="field-meta"><span class="chip chip-o">O</span> 5-50</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">PICK-UP POINT CALL SIGN AND FREQUENCY</span><p class="sub-desc">ENTER THE PICK-UP POINT CALL SIGN (1-38X), FOLLOWED BY A HYPHEN <code>"-"</code>, FOLLOWED BY THE FREQUENCY (1 TO 8 NUMBERS, DECIMAL POINT PERMITTED), FOLLOWED BY THE UNIT OF ELECTROMAGNETIC MEASUREMENT FOR EXAMPLE: <code>"20-59.2MH"</code>. See table <a href="../ffirn/2051-1.0.html"><b>2051</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>DESTINATION CALL SIGN AND FREQUENCY</h3><span class="field-meta"><span class="chip chip-o">O</span> 5-50</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DESTINATION CALL SIGN AND FREQUENCY</span><p class="sub-desc">IF USED, ENTER THE DESTINATION CALL SIGN (1-38X), FOLLOWED BY A HYPHEN <code>"-"</code>, FOLLOWED BY THE FREQUENCY (1-8 NUMBERS, DECIMAL POINT PERMITTED, FOLLOWED BY THE UNIT OF ELECTROMAGNETIC MEASUREMENT, FOR EXAMPLE: <code>"DUSTOFF35-59MHZ"</code>. See table <a href="../ffirn/2051-1.0.html"><b>2051</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>BRIEFING CALL SIGN AND FREQUENCY</h3><span class="field-meta"><span class="chip chip-o">O</span> 5-50</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">BRIEFING CALL SIGN AND FREQUENCY</span><p class="sub-desc">IF USED, ENTER THE BRIEFING CALL SIGN AND FREQUENCY, FOLLOWED BY A HYPHEN <code>"-"</code>, FOLLOWED BY THE FREQUENCY (1 TO 8 NUMBERS, DECIMAL POINT PERMITTED), FOLLOWED BY THE UNIT OF ELECTROMAGNETIC MEASUREMENT, FOR EXAMPLE: <code>"35-59MHZ"</code>. See table <a href="../ffirn/2051-1.0.html"><b>2051</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>BRIEFING LOCATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-22</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION WHERE THE BRIEFING TAKES PLACE.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-4c"><span class="sub-id">4C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-4d"><span class="sub-id">4D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-4e"><span class="sub-id">4E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-4f"><span class="sub-id">4F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-4g"><span class="sub-id">4G</span><span class="sub-name">BRIEFING LOCATION IDENTIFIER <span class="code">ID</span></span><p class="sub-desc">ENTER THE HELICOPTER TASK BRIEFING LOCATION IDENTIFIER, FOR EXAMPLE: "ID:RED 651". See table <a href="../ffirn/1261-1.0.html#fudn-5"><b>1261/5</b></a> which is an instructive entry</p></div><div class="subfield" id="field-4h"><span class="sub-id">4H</span><span class="sub-name">BRIEFING LOCATION NICKNAME <span class="code">NN</span></span><p class="sub-desc">ENTER THE HELICOPTER TASK BRIEFING LOCATION NICKNAME IDENTIFIER, FOR EXAMPLE: <code>"NN:SNAKE PIT"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-156"><b>1022/156</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>DEBRIEFING CALL SIGN AND FREQUENCY</h3><span class="field-meta"><span class="chip chip-c">C</span> 5-50</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">DEBRIEFING CALL SIGN AND FREQUENCY</span><p class="sub-desc">IF USED, ENTER THE DEBRIEFING CALL SIGN AND FREQUENCY, FOLLOWED BY A HYPHEN <code>"-"</code>, FOLLOWED BY THE FREQUENCY (1 TO 8 NUMBER, DECIMAL POINT PERMITTED), FOLLOWED BY THE UNIT OF ELECTROMAGNETIC MEASUREMENT, FOR EXAMPLE: <code>"35-49MHZ"</code>. See table <a href="../ffirn/2051-1.0.html"><b>2051</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>DEBRIEFING LOCATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-22</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION WHERE THE DEBRIEFING TAKES PLACE.</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-6b"><span class="sub-id">6B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-6c"><span class="sub-id">6C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-6d"><span class="sub-id">6D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-6e"><span class="sub-id">6E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-6f"><span class="sub-id">6F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-6g"><span class="sub-id">6G</span><span class="sub-name">DEBRIEFING LOCATION IDENTIFIER <span class="code">ID</span></span><p class="sub-desc">ENTER <code>"ID:"</code> FOLLOWED BY THE HELICOPTER TASK DEBRIEFING LOCATION IDENTIFIER, FOR EXAMPLE: <code>"ID:RED651"</code>. See table <a href="../ffirn/1261-1.0.html#fudn-4"><b>1261/4</b></a> which is an instructive entry</p></div><div class="subfield" id="field-6h"><span class="sub-id">6H</span><span class="sub-name">DEBRIEFING LOCATION NICKNAME <span class="code">NN</span></span><p class="sub-desc">ENTER <code>"NN:"</code> FOLLOWED BY THE HELICOPTER TASK DEBRIEFING LOCATION NICKNAME, FOR EXAMPLE: <code>"NN:SNAKEPIT"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-157"><b>1022/157</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F5 R (([^]F1 !@) &amp; (([^]F2 !@) &amp; ([^]F3 !@)))</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>FIELD 5 IN SET ^ (HELCOMM) IS REQUIRED IF FIELD 1 IN SET ^ (HELCOMM) DOES NOT OCCUR AND (FIELD 2 IN SET ^ (HELCOMM) DOES NOT OCCUR AND FIELD 3 IN SET ^ (HELCOMM) DOES NOT OCCUR).</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>HELQUEST</td><td class="code">A004</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>HELTASK</td><td class="code">A006</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/HELCOMM%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

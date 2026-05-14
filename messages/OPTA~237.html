@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OPTASK DIVE (OPERATIONAL TASKING DIVE)</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/OPTA~237.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>OPTASK DIVE (OPERATIONAL TASKING DIVE)</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">N018</span></div>
+    </div>
+    <p class="subtitle"></p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE OPTASK DIVE IS USED TO REPORT PLANNED AND/OR ONGOING DIVING OPERATIONS WHEN DIVING OPERATIONS ARE PREPARED IN WATERS UNDER COMMAND OF THE LOCAL AREA COMMANDER.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">21 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/OPTYPDUR-1.0.html">OPTYPDUR</a></td><td>6</td><td>OPERATION TYPE AND DURATION</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/DIVEPLAT-1.0.html">DIVEPLAT</a></td><td>7</td><td>DIVING PLATFORM</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/DISVESL-1.0.html">DISVESL</a></td><td>8</td><td>DISTRESSED VESSEL</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/COMMS-1.0.html">COMMS</a></td><td>9</td><td>COMMUNICATIONS</td></tr>
+<tr><td></td><td>2</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/DIVEAREA-1.0.html">DIVEAREA</a></td><td>10</td><td>DIVING AREA</td></tr>
+<tr><td></td><td>2</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/DIVECIRC-1.0.html">DIVECIRC</a></td><td>11</td><td>DIVING CIRCULAR AREA</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MAPNOGD-1.0.html">MAPNOGD</a></td><td>12</td><td>MAP DATA WITHOUT GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/PRIRCC-1.0.html">PRIRCC</a></td><td>13</td><td>PRIMARY RECOMPRESSION CHAMBER</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MEDASST-1.0.html">MEDASST</a></td><td>14</td><td>MEDICAL ASSISTANCE AVAILABLE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SECRCC-1.0.html">SECRCC</a></td><td>15</td><td>SECONDARY RECOMPRESSION CHAMBER</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MEDASST-1.0.html">MEDASST</a></td><td>16</td><td>MEDICAL ASSISTANCE AVAILABLE</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>17</td><td>SPECIAL INFORMATION</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>18</td><td>SAFETY INFORMATION</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>19</td><td>SIGNALS</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>20</td><td>REPORTING INSTRUCTIONS</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/AKNLDG-1.0.html">AKNLDG</a></td><td>21</td><td>ACKNOWLEDGE</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>N018</dd>
+      <dt>Related documents</dt><dd><ul><li>ADIVP-1</li><li>ADIVP-11</li><li>ATP-10</li><li>ATP-24</li><li>ATP6 VOL1 11</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (NAVY) UNDERWATER DIVING WORKING GROUP (UDWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/OPTA~237.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

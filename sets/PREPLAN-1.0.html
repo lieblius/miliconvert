@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PREPLAN · Pre-Planned Reactions</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/PREPLAN 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>PREPLAN</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">PRE-PLANNED REACTIONS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">PREPLAN</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-6</td><td class="name"><a href="#field-1">WARFARE CATEGORY</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-50</td><td class="name"><a href="#field-2">THREAT, WEAPON SYSTEM OR CODEWORD</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-67</td><td class="name"><a href="#field-3">TYPE OF RESPONSE OR REACTION</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">1-2</td><td class="name"><a href="#field-4">COLUMN</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">PREPLAN<span class="slash">/</span>AAW<span class="slash">/</span>ZIPPO 1,2,3<span class="slash">/</span>TURN MAINBODY DOWNWIND<span class="slash">/</span>F<span class="term">//</span></span>
+<span class="row">PREPLAN<span class="slash">/</span>ASW<span class="slash">/</span>ESM BEARING<span class="slash">/</span>ESTABLISH SEARCH CENTRE 8NM DOWN BEARING<span class="slash">/</span>NA<span class="term">//</span></span>
+<span class="row">PREPLAN<span class="slash">/</span>ASUW<span class="slash">/</span>SNOWBALL<span class="slash">/</span>TATTLETALES WILL IMMEDIATELY ENGAGE HOSTILE TARGETS<span class="slash">/</span>NA<span class="term">//</span></span>
+<span class="row">PREPLAN<span class="slash">/</span>EW<span class="slash">/</span>MULTIPLE PUFFBALL<span class="slash">/</span>CALL ZIPPO 4<span class="slash">/</span>NA<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>WARFARE CATEGORY</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-6</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">WARFARE CATEGORY</span><p class="sub-desc">ENTER THE WARFARE CATEGORY TO BE ADDRESSED, FOR EXAMPLE: <code>"AAW"</code>. See table <a href="../ffirn/1285-1.0.html#fudn-11"><b>1285/11</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>THREAT, WEAPON SYSTEM OR CODEWORD</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-50</span></header><p class="field-summary">ENTER EITHER THE THREAT, THE WEAPON SYSTEM OR THE CODEWORD IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">THREAT NAME <span class="code">THREAT</span></span><p class="sub-desc">ENTER <code>"THREAT:"</code> FOLLOWED BY THE EXPECTED THREAT, FOR EXAMPLE: <code>"THREAT:PUFFBALL"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-146"><b>1022/146</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">WEAPON SYSTEM <span class="code">WEAPON</span></span><p class="sub-desc">ENTER <code>"WEAPON:"</code> FOLLOWED BY THE EXPECTED WEAPON, FOR EXAMPLE: <code>"WEAPON:KELT"</code>. See table <a href="../ffirn/1407-1.0.html#fudn-10"><b>1407/10</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2c"><span class="sub-id">2C</span><span class="sub-name">CODE NAME</span><p class="sub-desc">ENTER THE CODEWORD FROM THE ZIPPO TABLE, FOR EXAMPLE: <code>"ZIPPO 1"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-96"><b>1022/96</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>TYPE OF RESPONSE OR REACTION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-67</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">TYPE OF RESPONSE OR REACTION</span><p class="sub-desc">ENTER A FREE TEXT RESPONSE OR REACTION THAT IS AUTHORIZED, FOR EXAMPLE: <code>"TURN MAINBODY DOWNWIND"</code>. See table <a href="../ffirn/1357-1.0.html#fudn-6"><b>1357/6</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>COLUMN</h3><span class="field-meta"><span class="chip chip-c">C</span> 1-2</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">COLUMN</span><p class="sub-desc">IF USED, ENTER THE LETTER DESIGNATOR FOR COLUMNS IN THE ZIPPO TABLE, FOR EXAMPLE: <code>"F"</code>. See table <a href="../ffirn/1246-1.0.html#fudn-24"><b>1246/24</b></a> which is an alphanumeric range</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]FG,AFS4 RP ([^]FG,AFS2 = FF1022-96)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>SIGNIFICANT FIELD 4 IN CORRESPONDING [A] FIELD GROUP IN SET ^ (PREPLAN) IS REQUIRED IF SIGNIFICANT FIELD 2 IN CORRESPONDING [A] FIELD GROUP IN SET ^ (PREPLAN) USES ALTERNATIVE FF1022-096, OTHERWISE IT IS PROHIBITED.</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>BARNSTORM</td><td class="code">N041</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OPGEN</td><td class="code">N063</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUBFORSUM</td><td class="code">N044</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUBSUPREQ</td><td class="code">N042</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUBTASK</td><td class="code">N043</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/PREPLAN%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

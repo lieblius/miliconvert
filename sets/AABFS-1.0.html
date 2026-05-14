@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AABFS · Amphibious Assault Bulk Fuel System</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/AABFS 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>AABFS</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">AMPHIBIOUS ASSAULT BULK FUEL SYSTEM</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">AABFS</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-1">EMPLOYMENT DESCRIPTION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-12</td><td class="name"><a href="#field-2">BEACH DESIGNATOR</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-3">DTG OF LAUNCH</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-4">DTG OF LAYING</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-5">DTG OF RECOVERY</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-6">NUMBER OF SUPPORT CRAFT</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-10</td><td class="name"><a href="#field-7">SUPPORT CRAFT TYPE</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-38</td><td class="name"><a href="#field-8">SUPPORTING UNIT NAME</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">AABFS<span class="slash">/</span>EMERGENCY RESERVE<span class="slash">/</span>RED TWO<span class="slash">/</span>LAUN:121400ZAUG2005</span>
+<span class="row"><span class="slash">/</span>LAY:121600ZAUG2005<span class="slash">/</span>RCOV:121900ZAUG2005<span class="slash">/</span>2<span class="slash">/</span>RIB<span class="slash">/</span>INCHON<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>EMPLOYMENT DESCRIPTION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">EMPLOYMENT DESCRIPTION</span><p class="sub-desc">ENTER A DESCRIPTION OF THE INTENDED EMPLOYMENT OF THE AABFS, FOR EXAMPLE: <code>"EMERGENCY RESERVE"</code>. See table <a href="../ffirn/1363-1.0.html#fudn-18"><b>1363/18</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>BEACH DESIGNATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-12</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">BEACH DESIGNATOR</span><p class="sub-desc">ENTER THE DESIGNATOR OF THE BEACH ON WHICH THE AABFS IS TO BE CONSTRUCTED, FOR EXAMPLE: <code>"RED TWO"</code>. See table <a href="../ffirn/1515-1.0.html#fudn-9"><b>1515/9</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>DTG OF LAUNCH</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">DTG OF LAUNCH <span class="code">LAUN</span></span><p class="sub-desc">ENTER <code>"LAUN:"</code> FOLLOWED BY THE DTG OF LAUNCH OF THE SYSTEM, FOR EXAMPLE: <code>"LAUN:121400ZAUG2005"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>DTG OF LAYING</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">DTG OF LAYING <span class="code">LAY</span></span><p class="sub-desc">ENTER <code>"LAY:"</code> FOLLOWED BY THE DTG OF LAYING OF TRANSFER LINES, FOR EXAMPLE: <code>"LAY:121600ZAUG2005"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>DTG OF RECOVERY</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">DTG OF RECOVERY <span class="code">RCOV</span></span><p class="sub-desc">ENTER <code>"RCOV:"</code> FOLLOWED BY THE DTG OF RECOVERY OF THE AABFS, FOR EXAMPLE: <code>"RCOV:121900ZAUG2005"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>NUMBER OF SUPPORT CRAFT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">NUMBER OF SUPPORT CRAFT</span><p class="sub-desc">ENTER THE NUMBER OF SUPPORT CRAFT USED FOR RECOVERY OF THE AABFS, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-473"><b>1044/473</b></a> a range [1 through 99]</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>SUPPORT CRAFT TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-10</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">SUPPORT CRAFT TYPE</span><p class="sub-desc">ENTER THE TYPE OF SUPPORT CRAFT, FOR EXAMPLE: <code>"RIB"</code>. See table <a href="../ffirn/1566-1.0.html#fudn-5"><b>1566/5</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>SUPPORTING UNIT NAME</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-38</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">SUPPORTING UNIT NAME</span><p class="sub-desc">ENTER THE NAME OF THE SHIP ASSIGNED TO PROVIDE SUPPORT BOATS, FOR EXAMPLE: <code>"INCHON"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-196"><b>1022/196</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK AMPHIB</td><td class="code">N106</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/AABFS%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

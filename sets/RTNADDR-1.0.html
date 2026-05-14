@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RTNADDR · Return Address</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/RTNADDR 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>RTNADDR</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">RETURN ADDRESS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">RTNADDR</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-40</td><td class="name"><a href="#field-1">FIRST LINE OF ADDRESS</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-40</td><td class="name"><a href="#field-2">SECOND LINE OF ADDRESS</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-40</td><td class="name"><a href="#field-3">THIRD LINE OF ADDRESS</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-40</td><td class="name"><a href="#field-4">FOURTH LINE OF ADDRESS</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-12</td><td class="name"><a href="#field-5">POSTAL CODE</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-6">GEOGRAPHICAL ENTITY</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">RTNADDR<span class="slash">/</span>7 POWNALL ROAD<span class="slash">/</span>LARKHILL, SALISBURY<span class="slash">/</span>WILTSHIRE<span class="slash">/</span>UK<span class="slash">/</span>7EZ WB3<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>FIRST LINE OF ADDRESS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-40</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">FIRST LINE OF ADDRESS</span><p class="sub-desc">ENTER THE FIRST LINE OF ADDRESS, FOR EXAMPLE: <code>"SGT HARDING"</code>. See table <a href="../ffirn/1614-1.0.html#fudn-2"><b>1614/2</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>SECOND LINE OF ADDRESS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-40</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">SECOND LINE OF ADDRESS</span><p class="sub-desc">ENTER THE SECOND LINE OF ADDRESS: <code>"NATO HEADQUARTERS"</code>. See table <a href="../ffirn/1614-1.0.html#fudn-3"><b>1614/3</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>THIRD LINE OF ADDRESS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-40</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">THIRD LINE OF ADDRESS</span><p class="sub-desc">ENTER THE THORD LINE OF ADDRESS, FOR EXAMPLE: <code>"ROOM T3007"</code>. See table <a href="../ffirn/1614-1.0.html#fudn-4"><b>1614/4</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>FOURTH LINE OF ADDRESS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-40</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">FOURTH LINE OF ADDRESS</span><p class="sub-desc">IF USED, ENTER THE FOURTH LINE OF ADDRESS, FOR EXAMPLE: <code>"BRUXELLES"</code>. See table <a href="../ffirn/1614-1.0.html#fudn-5"><b>1614/5</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>POSTAL CODE</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-12</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">POSTAL CODE</span><p class="sub-desc">IF USED, ENTER THE POSTAL CODE, FOR EXAMPLE: <code>"1110"</code>. See table <a href="../ffirn/1610-1.0.html#fudn-1"><b>1610/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>GEOGRAPHICAL ENTITY</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">GEOGRAPHICAL ENTITY</span><p class="sub-desc">IF USED, ENTER THE COUNTRY OF THE WORLD, FOR EXAMPLE: <code>"BE"</code>. See table <a href="../ffirn/1026-1.0.html#fudn-1"><b>1026/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>EODINCREP</td><td class="code">J069</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EODTASKREP</td><td class="code">J067</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EORTASKREP</td><td class="code">J068</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/RTNADDR%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

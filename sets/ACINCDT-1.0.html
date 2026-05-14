@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACINCDT · Aircraft Incident Information</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/ACINCDT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>ACINCDT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">AIRCRAFT INCIDENT INFORMATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">ACINCDT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="sep">/</span><a class="slot" href="#field-12">12</a><span class="sep">/</span><a class="slot" href="#field-13">13</a><span class="sep">/</span><a class="slot" href="#field-14">14</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-10</td><td class="name"><a href="#field-1">AIRCRAFT TYPE OR ROLE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-7</td><td class="name"><a href="#field-2">DAY-TIME OF INCIDENT</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-54</td><td class="name"><a href="#field-3">INCIDENT LOCATION</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-4">LOCATION QUALIFIER</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-3</td><td class="name"><a href="#field-5">ALTITUDE IN HUNDREDS OF FEET</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-20</td><td class="name"><a href="#field-6">AIRCRAFT CALL SIGN</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-6</td><td class="name"><a href="#field-7">COLOUR</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-3</td><td class="name"><a href="#field-8">CAMOUFLAGE INDICATOR</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-8</td><td class="name"><a href="#field-9">AIRCRAFT TAIL LETTERS AND SIDE NUMBER</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-11</td><td class="name"><a href="#field-10">CAUSE OF AIRCRAFT LOSS</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-11">COUNT OF PERSONNEL ON BOARD</a></td></tr>
+<tr><td class="num">12</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">3-3</td><td class="name"><a href="#field-12">DATA QUALIFIER</a></td></tr>
+<tr><td class="num">13</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-13">PERSONNEL COUNT</a></td></tr>
+<tr><td class="num">14</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">3-4</td><td class="name"><a href="#field-14">DOWNED AIRCRAFT CREW STATUS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">ACINCDT<span class="slash">/</span>TYPE:TORNADO<span class="slash">/</span>211414Z<span class="slash">/</span>4520.3500N-02126.1500E<span class="slash">/</span>AA<span class="slash">/</span>200</span>
+<span class="row"><span class="slash">/</span>JOLLY ONE<span class="slash">/</span>GREY<span class="slash">/</span>DSG<span class="slash">/</span>FR8904<span class="slash">/</span>GUN-AA<span class="slash">/</span>2<span class="slash">/</span>ACT<span class="slash">/</span>1<span class="slash">/</span>MIA<span class="slash">/</span>1<span class="slash">/</span>AWPU<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>AIRCRAFT TYPE OR ROLE</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-10</span></header><p class="field-summary">PROVIDES THE TYPE OR THE ROLE OF AIRCRAFT INVOLVED IN THE INCIDENT.</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">AIRCRAFT TYPE <span class="code">TYPE</span></span><p class="sub-desc">ENTER <code>"TYPE:"</code> FOLLOWED BY THE AIRCRAFT TYPE, FOR EXAMPLE: <code>"TYPE:TORNADO"</code>. See table <a href="../ffirn/1015-1.0.html#fudn-1"><b>1015/1</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">AIRCRAFT ROLE <span class="code">ROLE</span></span><p class="sub-desc">ENTER <code>"ROLE:"</code> FOLLOWED BY THE AIRCRAFT ROLE, FOR EXAMPLE: <code>"ROLE:FGD"</code>. See table <a href="../ffirn/1010-1.0.html#fudn-6"><b>1010/6</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>DAY-TIME OF INCIDENT</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-7</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DAY-TIME OF INCIDENT</span><p class="sub-desc">ENTER THE DAY-TIME OF THE INCIDENT, FOR EXAMPLE: <code>"211414Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>INCIDENT LOCATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-54</span></header><p class="field-summary">PROVIDES THE LOCATION OF THE INCIDENT.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">GEOGRAPHIC POSITION, GEOREF, MINUTE <span class="code">GEOREFM</span></span><p class="sub-desc">ENTER <code>"GEOREFM:"</code> FOLLOWED BY THE LOCATION OF THE INCIDENT USING GEOREF MINUTE, FOR EXAMPLE: <code>"GEOREFM:BBDF4500"</code>. See table <a href="../ffirn/2017-1.0.html"><b>2017</b></a> which is a composite</p></div><div class="subfield" id="field-3c"><span class="sub-id">3C</span><span class="sub-name">BEARING AND DISTANCE FROM REFERENCE POINT <span class="code">BAR</span></span><p class="sub-desc">ENTER <code>"BAR:"</code> FOLLOWED BY THE BEARING AND DISTANCE FROM REFERENCE POINT, FOR EXAMPLE: <code>"BAR:087.5T-SEMACH-99.5FT"</code>. See table <a href="../ffirn/2157-1.0.html"><b>2157</b></a> which is a composite</p></div><div class="subfield" id="field-3d"><span class="sub-id">3D</span><span class="sub-name">LOCATION OR POSITION NAME <span class="code">LOC</span></span><p class="sub-desc">ENTER <code>"LOC:"</code> FOLLOWED BY THE POSITION NAME, FOR EXAMPLE: <code>"LOC:SEMBACH"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-6"><b>1022/6</b></a> which is an instructive entry</p></div><div class="subfield" id="field-3e"><span class="sub-id">3E</span><span class="sub-name">GEOGRAPHIC POSITION, GEOREF, CENTIMINUTE <span class="code">GEO</span></span><p class="sub-desc">ENTER <code>"GEO:"</code> FOLLOWED BY THE INCIDENT LOCATION BY USING GEOREF CENTIMINUTE, FOR EXAMPLE: <code>"GEO:BBDF45350021"</code>. See table <a href="../ffirn/2018-1.0.html"><b>2018</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>LOCATION QUALIFIER</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">LOCATION QUALIFIER</span><p class="sub-desc">ENTER THE CODE TO DENOTE ACTUAL OR ESTIMATED COORDINATES, FOR EXAMPLE: <code>"AA"</code>. See table <a href="../ffirn/1118-1.0.html#fudn-1"><b>1118/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>ALTITUDE IN HUNDREDS OF FEET</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-3</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">ALTITUDE, HUNDREDS OF FEET</span><p class="sub-desc">ENTER THE ALTITUDE OF THE INCIDENT AIRCRAFT IN HUNDREDS OF FEET, FOR EXAMPLE: <code>"200"</code>. See table <a href="../ffirn/1255-1.0.html#fudn-14"><b>1255/14</b></a> a range [000 through 999]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>AIRCRAFT CALL SIGN</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-20</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">CONTACT CALL SIGN</span><p class="sub-desc">ENTER THE CALL SIGN OF THE LOST AIRCRAFT, FOR EXAMPLE: <code>"JOLLY ONE"</code>. See table <a href="../ffirn/1129-1.0.html#fudn-31"><b>1129/31</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>COLOUR</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-6</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">COLOUR</span><p class="sub-desc">ENTER THE PREDOMINANT COLOR OF THE AIRCRAFT, FOR EXAMPLE: <code>"GREY"</code>. See table <a href="../ffirn/1138-1.0.html#fudn-1"><b>1138/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>CAMOUFLAGE INDICATOR</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-3</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">CAMOUFLAGE INDICATOR</span><p class="sub-desc">ENTER THE INDICATOR FOR THE TYPE CAMOUFLAGE USED, FOR EXAMPLE: <code>"DSG"</code>. See table <a href="../ffirn/1402-1.0.html#fudn-1"><b>1402/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>AIRCRAFT TAIL LETTERS AND SIDE NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-8</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">AIRCRAFT TAIL LETTERS AND SIDE NUMBER</span><p class="sub-desc">ENTER THE TAIL LETTERS AND SIDE NUMBER OF THE LOST AIRCRAFT, FOR EXAMPLE: <code>"FR8904"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-97"><b>1012/97</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>CAUSE OF AIRCRAFT LOSS</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-11</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">CAUSE OF AIRCRAFT LOSS</span><p class="sub-desc">ENTER THE CAUSE OF THE AIRCRAFT INCIDENT OR LOSS, FOR EXAMPLE: <code>"GUN-AA"</code>. See table <a href="../ffirn/1374-1.0.html#fudn-1"><b>1374/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>COUNT OF PERSONNEL ON BOARD</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><p class="field-summary">PROVIDES THE NUMBER OF PERSONNEL ON BOARD OF THE AIRCRAFT.</p><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">COUNT OF PERSONNEL ON BOARD</span><p class="sub-desc">ENTER THE TOTAL NUMBER OF PERSONNEL ON BOARD THE AIRCRAFT, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-132"><b>1044/132</b></a> a range [0 through 999]</p></div></article>
+<article class="field" id="field-12"><header><span class="num">12</span><h3>DATA QUALIFIER</h3><span class="field-meta"><span class="chip chip-c">C</span> 3-3</span></header><p class="field-summary">MUST BE USED IF COUNT OF PERSONNEL ON BOARD IS SPECIFIED WITHIN THIS SET.</p><div class="subfield" id="field-12a"><span class="sub-id">12A</span><span class="sub-name">DATA QUALIFIER</span><p class="sub-desc">ENTER THE DATA QUALIFIER CODE, FOR EXAMPLE: <code>"ACT"</code>. See table <a href="../ffirn/1130-1.0.html#fudn-2"><b>1130/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-13"><header><span class="num">13</span><h3>PERSONNEL COUNT</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-13a"><span class="sub-id">13A</span><span class="sub-name">PERSONNEL COUNT</span><p class="sub-desc">ENTER THE NUMBER OF PERSONNEL (CREW AND/OR PASSENGERS) WITH THE SAME SAR STATUS, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-133"><b>1044/133</b></a> a range [0 through 999]</p></div></article>
+<article class="field" id="field-14"><header><span class="num">14</span><h3>DOWNED AIRCRAFT CREW STATUS</h3><span class="field-meta"><span class="chip chip-c">C</span> 3-4</span></header><p class="field-summary">MUST BE USED IF PERSONNEL COUNT IS SPECIFIED WITHIN THIS SET.</p><div class="subfield" id="field-14a"><span class="sub-id">14A</span><span class="sub-name">DOWNED AIRCRAFT CREW STATUS</span><p class="sub-desc">ENTER THE DISPOSITION OF PERSONNEL REPORTED IN FIELD 13, FOR EXAMPLE: <code>"MIA"</code>. See table <a href="../ffirn/1376-1.0.html#fudn-1"><b>1376/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F12 R ([^]F11 @) [^]FG,AFS14 R ([^]FG,AFS13 @)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>-</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>.</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>ATO</td><td class="code">F058</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SARIR</td><td class="code">J012</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SARREQ</td><td class="code">J013</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SARSIT</td><td class="code">J014</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/ACINCDT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIME · Time</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/TIME 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>TIME</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">TIME</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">TIME</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-7</td><td class="name"><a href="#field-1">TIME QUALIFIER</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-14</td><td class="name"><a href="#field-2">DATE-TIME INDICATOR</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">TIME<span class="slash">/</span>AT<span class="slash">/</span>271430ZFEB95<span class="term">//</span></span>
+<span class="row">TIME<span class="slash">/</span>NLT<span class="slash">/</span>DTM:271430ZFEB<span class="term">//</span></span>
+<span class="row">TIME<span class="slash">/</span>ASOF<span class="slash">/</span>271430Z<span class="term">//</span></span>
+<span class="row">TIME<span class="slash">/</span>BEFORE<span class="slash">/</span>DMINUS120MIN<span class="slash">/</span>AFTER<span class="slash">/</span>DPLUS2HR<span class="term">//</span></span>
+<span class="row">TIME<span class="slash">/</span>FROM<span class="slash">/</span>271430ZFEB96<span class="slash">/</span>TO<span class="slash">/</span>281430ZFEB96<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>TIME QUALIFIER</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-7</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">TIME QUALIFIER</span><p class="sub-desc">ENTER THE TIME QUALIFIER, FOR EXAMPLE: <code>"NLT"</code>. REPEAT FIELDS ONE AND TWO IF NECESSARY FOR MORE THAN ONE TIME. See table <a href="../ffirn/1220-1.0.html#fudn-1"><b>1220/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>DATE-TIME INDICATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-14</span></header><p class="field-summary">ENTER THE DATE AND TIME IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DTG, ZULU</span><p class="sub-desc">DATE-TIME GROUP. ENTER THE DAY (01-31), HOUR (00-23), MINUTE (00-59), TIME ZONE, MONTH, AND YEAR (00-99), FOR EXAMPLE: <code>"261752ZNOV96"</code>. See table <a href="../ffirn/2323-1.0.html"><b>2323</b></a> which is a composite</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">DAY-TIME AND MONTH <span class="code">DTM</span></span><p class="sub-desc">ENTER <code>"DTM:"</code> FOLLOWED BY DAY-TIME AND MONTH. ENTER THE DAY (01-31), HOUR (00-23), MINUTE (00-59), TIME ZONE AND MONTH, FOR EXAMPLE: <code>"DTM:261752ZNOV"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div><div class="subfield" id="field-2c"><span class="sub-id">2C</span><span class="sub-name">DAY-MONTH NAME</span><p class="sub-desc">DAY-TIME. ENTER THE DAY (01-31), HOUR (00-23), MINUTE (00-59) AND TIME ZONE, FOR EXAMPLE: <code>"261752Z"</code>. See table <a href="../ffirn/2067-1.0.html"><b>2067</b></a> which is a composite</p></div><div class="subfield" id="field-2d"><span class="sub-id">2D</span><span class="sub-name">REFERENCE TIME INDICATOR</span><p class="sub-desc">REFERENCE TIME INDICATOR. ENTER REFERENCE TIME INDICATOR, FOR EXAMPLE: <code>"D"</code>. See table <a href="../ffirn/1258-1.0.html#fudn-1"><b>1258/1</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2e"><span class="sub-id">2E</span><span class="sub-name">ADJUSTED REFERENCE TIME</span><p class="sub-desc">ADJUSTED REFERENCE TIME. ENTER REFERENCE TIME INDICATOR, ARITHMATIC CHANGE INDICATOR, CONTEXT QUANTITY AND UNIT OF TIME MEASUREMENT, FOR EXAMPLE: <code>"TMINUS120MIN"</code>. See table <a href="../ffirn/2055-1.0.html"><b>2055</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>CCISSTATREP</td><td class="code">A021</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ENEMY CONTACT REP</td><td class="code">A023</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>FRAGO</td><td class="code">A080</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>MAPREQ</td><td class="code">A057</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ORBATTOA LAND-AIR</td><td class="code">J050</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OWNSITREP</td><td class="code">A031</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>PTLREP</td><td class="code">A019</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/TIME%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UWOMHN · Underwater Object Moving Haven</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/UWOMHN 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>UWOMHN</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">UNDERWATER OBJECT MOVING HAVEN</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">UWOMHN</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">8-8</td><td class="name"><a href="#field-1">DAY-TIME OF START</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">8-8</td><td class="name"><a href="#field-2">DAY-TIME OF STOP</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-8</td><td class="name"><a href="#field-3">UPPER DEPTH LIMIT</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-8</td><td class="name"><a href="#field-4">LOWER DEPTH LIMIT</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-13</td><td class="name"><a href="#field-5">MOVING HAVEN DIMENSIONS</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">1-68</td><td class="name"><a href="#field-6">COMMENTS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">UWOMHN<span class="slash">/</span>080600Z4<span class="slash">/</span>081430Z6<span class="slash">/</span>U10M1<span class="slash">/</span>L50M5<span class="slash">/</span>CIRCMVH:15NM6<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>DAY-TIME OF START</h3><span class="field-meta"><span class="chip chip-m">M</span> 8-8</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">DAY-TIME OF START, VERIFIED</span><p class="sub-desc">ENTER THE VERIFIED DAY-TIME OF START, FOR EXAMPLE: <code>"080600Z4"</code>. See table <a href="../ffirn/2013-1.0.html"><b>2013</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>DAY-TIME OF STOP</h3><span class="field-meta"><span class="chip chip-m">M</span> 8-8</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DAY-TIME OF STOP, VERIFIED</span><p class="sub-desc">ENTER THE VERIFIED DAY-TIME OF STOP, FOR EXAMPLE: <code>"081430Z6"</code>. See table <a href="../ffirn/2013-1.0.html"><b>2013</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>UPPER DEPTH LIMIT</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-8</span></header><p class="field-summary">ENTER THE UPPER DEPTH LIMIT IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">UPPER DEPTH LIMIT, VERIFIED</span><p class="sub-desc">ENTER THE UPPER DEPTH LIMIT VERIFIED, FOR EXAMPLE: <code>"U10M1"</code>. See table <a href="../ffirn/2192-1.0.html"><b>2192</b></a> which is a composite</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">DEPTH DESCRIPTION, SURFACE</span><p class="sub-desc">ENTER THE DESCRIPTION FOR ZERO DEPTH, FOR EXAMPLE: <code>"SURFACE"</code>. See table <a href="../ffirn/1626-1.0.html#fudn-2"><b>1626/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>LOWER DEPTH LIMIT</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-8</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">LOWER DEPTH LIMIT, VERIFIED</span><p class="sub-desc">ENTER THE LOWER DEPTH LIMIT, FOR EXAMPLE: <code>"L50M5"</code>. See table <a href="../ffirn/2191-1.0.html"><b>2191</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>MOVING HAVEN DIMENSIONS</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-13</span></header><p class="field-summary">ENTER THE MOVING HAVEN DIMENSIONS IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">RECTANGULAR MOVING HAVEN DIMENSIONS, NM, VERIFIED <span class="code">RECTMVH</span></span><p class="sub-desc">ENTER <code>"RECTMVH:"</code> FOLLOWED BY THE LENGTH AND WIDTH OF THE RECTANGLE IN RELATION TO THE ROUTE SET: FIRST NUMBER LENGTH AHEAD, SECOND NUMBER ASTERN OF THE ROUTE, THIRD NUMBER WIDTH EITHER SIDE OF TRACK; NUMBERS ARE SEPARATED BY AN <code>"X"</code> AND THE LAST NUMBER TO BE FOLLOWED BY <code>"NM"</code>, FOR EXAMPLE: <code>"RECTMVH:25X15X10NM4"</code>. See table <a href="../ffirn/2199-1.0.html"><b>2199</b></a> which is a composite</p></div><div class="subfield" id="field-5b"><span class="sub-id">5B</span><span class="sub-name">CIRCULAR MOVING HAVEN, RADIUS, NM, VERIFIED <span class="code">CIRCMVH</span></span><p class="sub-desc">ENTER <code>"CIRCMVH:"</code> FOLLOWED BY THE CIRCULAR MOVING HAVEN, WHICH IS AUTOMATICALLY DEFINED BY USING THE KNOWN FRIENDLY NAVAL UNIT DESIGNATOR, WITH A RADIUS IN NAUTICAL MILES, VERIFIED, FOR EXAMPLE: <code>"CIRCMVH:15NM6"</code>. See table <a href="../ffirn/2362-1.0.html"><b>2362</b></a> which is a composite</p></div><div class="subfield" id="field-5c"><span class="sub-id">5C</span><span class="sub-name">NON-DISCRETE INDICATOR, AS REQUIRED</span><p class="sub-desc">ENTER THE WORDS <code>"AS REQD"</code> WHEN THE MOVEMENT IS SPECIFIED ELSEWHERE, FOR EXAMPLE: <code>"OPORDER"</code>, <code>"WPP"</code> OR <code>"NOTICE OF INTENT"</code>. <code>"AS REQD"</code> MAY ALSO BE USED FOR RELATIVELY SHORT TRANSITS IN COASTAL WATERS AND A GRIDDED TRAINING AREA DEFINED IN LOCAL INSTRUCTIONS. See table <a href="../ffirn/1084-1.0.html#fudn-2"><b>1084/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>COMMENTS</h3><span class="field-meta"><span class="chip chip-c">C</span> 1-68</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">COMMENTS</span><p class="sub-desc">ENTER ANY COMMENTS CONCERNING THE UNDERWATER OBJECT MOVING HAVEN OPERATION. See table <a href="../ffirn/1357-1.0.html#fudn-1"><b>1357/1</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F6 RP ([^]F5 EQ /AS REQD/)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>FIELD 6 IN SET ^ (UWOMHN) IS REQUIRED IF FIELD 5 IN SET ^ (UWOMHN) EQUALS /AS REQD/, OTHERWISE IT IS PROHIBITED.</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>UW OBJECT NOTE</td><td class="code">N007</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/UWOMHN%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

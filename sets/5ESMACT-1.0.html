@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5ESMACT · Electronic Support Measures Activity Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/5ESMACT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>5ESMACT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ELECTRONIC SUPPORT MEASURES ACTIVITY DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">5ESMACT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-1">DATA ENTRY</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-7</td><td class="name"><a href="#field-2">DAY-TIME ON</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-7</td><td class="name"><a href="#field-3">DAY-TIME OFF</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-4">ESSENTIAL ELEMENTS OF INFORMATION CATEGORY</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-1</td><td class="name"><a href="#field-5">MISSION PRIORITY</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">5ESMACT</span>
+<span class="row"><span class="slash">/</span>DE<span class="slash">/</span>ON-TIME<span class="slash">/</span>OFF-TIME<span class="slash">/</span>CAT<span class="slash">/</span>PRIO</span>
+<span class="row"><span class="slash">/</span>25<span class="slash">/</span>221532Z<span class="slash">/</span>230956Z <span class="slash">/</span>AB <span class="slash">/</span> 3<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>DATA ENTRY</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">DATA ENTRY</span><p class="sub-desc">ENTER THE NUMBER ASSOCIATING RELATED LINES OF DATA [01-99], FOR EXAMPLE: <code>"25"</code>. See table <a href="../ffirn/1348-1.0.html#fudn-1"><b>1348/1</b></a> a range [01 through 99]</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>DAY-TIME ON</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-7</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DAY-TIME ON</span><p class="sub-desc">ENTER THE DAY AND TIME OF START OF ELECTRONIC WARFARE AGAINST THE TARGET IN THE FORM OF DAY, HOUR, MINUTE AND TIME ZONE [DDHHMMZ], FOR EXAMPLE: <code>"221532Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>DAY-TIME OFF</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-7</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">DAY-TIME OFF</span><p class="sub-desc">ENTER THE DAY AND TIME OF THE END OF THE ELECTRONIC WARFARE AGAINST THE TARGET IN THE FORM OF DAY, HOUR, MINUTE AND TIME ZONE [DDHHMMZ], FOR EXAMPLE: <code>"230956Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>ESSENTIAL ELEMENTS OF INFORMATION CATEGORY</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">ESSENTIAL ELEMENTS OF INFORMATION CATEGORY</span><p class="sub-desc">ENTER THE ESSENTIAL ELEMENTS OF INFORMATION CATEGORY [AA-ZZ], FOR EXAMPLE: <code>"AB"</code>. See table <a href="../ffirn/1665-1.0.html#fudn-1"><b>1665/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>MISSION PRIORITY</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-1</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">MISSION PRIORITY</span><p class="sub-desc">ENTER THE MISSION PRIORITY CODE, FOR EXAMPLE: <code>"3"</code>. See table <a href="../ffirn/1076-1.0.html#fudn-2"><b>1076/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>EWRTM</td><td class="code">J066</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/5ESMACT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

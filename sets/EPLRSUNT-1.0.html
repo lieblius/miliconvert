@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EPLRSUNT · Enhanced Position Location Reporting System (Eplrs) Unit Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/EPLRSUNT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>EPLRSUNT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ENHANCED POSITION LOCATION REPORTING SYSTEM (EPLRS) UNIT DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">EPLRSUNT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-24</td><td class="name"><a href="#field-1">UNIT DESIGNATOR</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-20</td><td class="name"><a href="#field-2">POC PHONE NUMBER</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-7</td><td class="name"><a href="#field-3">SADL NETWORK TYPE</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-4">AIR TO GROUND KEY</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-5">FREQUENCY CHANNEL</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-6">GROUND KEY FREQUENCY MAP</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-5</td><td class="name"><a href="#field-7">GATEWAY RANGE SETTING</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-8">SADL POWER LEVEL IN WATTS</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-2</td><td class="name"><a href="#field-9">BRIGADE LOGICAL CHANNEL NUMBER</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-10">BATTALION LOGICAL CHANNEL NUMBER</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">EPLRSUNT<span class="slash">/</span>AATC F-16D<span class="slash">/</span>TEL:DSN 228 6754<span class="slash">/</span>A-A<span class="slash">/</span>02<span class="slash">/</span>37<span class="slash">/</span>8<span class="slash">/</span>LONG<span class="slash">/</span>100<span class="slash">/</span>C<span class="slash">/</span>FF<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>UNIT DESIGNATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-24</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">UNIT DESIGNATOR</span><p class="sub-desc">ENTER THE IDENTIFICATION OF A MILITARY, PARA-MILITARY OR GOVERNMENT AGENCY UNIT, AS USED IN OFFICIAL COMMUNICATIONS WITH MILITARY ESTABLISHMENTS, FOR EXAMPLE: <code>"AATC F-16C"</code>. See table <a href="../ffirn/1028-1.0.html#fudn-43"><b>1028/43</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>POC PHONE NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-20</span></header><p class="field-summary">THE SADL SQUADRON POC INFORMATION DESCRIBED IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">NON-SECURE TELEPHONE <span class="code">TEL</span></span><p class="sub-desc">ENTER <code>"TEL:"</code> FOLLOWED BY THE PHONE NUMBER OF THE POINT OF CONTACT AT UNIT, FOR EXAMPLE: <code>"TEL:DSN 228-4567"</code>. See table <a href="../ffirn/1361-1.0.html#fudn-3"><b>1361/3</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">SECURE TELEPHONE NUMBER <span class="code">SECTEL</span></span><p class="sub-desc">ENTER <code>"SECTEL:"</code> FOLLOWED BY THE SECURE PHONE NUMBER OF THE POINT OF CONTACT AT THE UNIT, FOR EXAMPLE:<code>"SECTEL:234-9876"</code>. See table <a href="../ffirn/1361-1.0.html#fudn-4"><b>1361/4</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>SADL NETWORK TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-7</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">SADL NETWORK TYPE</span><p class="sub-desc">) ENTER THE TYPE OF SADL NETWORK TO BE FORMED, FOR EXAMPLE: <code>"A-A"</code> See table <a href="../ffirn/1378-1.0.html#fudn-3"><b>1378/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>AIR TO GROUND KEY</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">AIR TO GROUND DIVISION KEY</span><p class="sub-desc">THE KEY FOR ESTABLISHING THE SADL NET PLAYERS THAT WILL BE DISPLAYED. FOR EXAMPLE: <code>"02"</code> See table <a href="../ffirn/2809-1.0.html"><b>2809</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>FREQUENCY CHANNEL</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">FREQUENCY CHANNEL</span><p class="sub-desc">THE FREQUENCY IN WHICH THE NETWORK AND GATEWAY WILL OPERATE, FOR EXAMPLE: <code>"37"</code>. See table <a href="../ffirn/2808-1.0.html"><b>2808</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>GROUND KEY FREQUENCY MAP</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">SADL FREQUENCY MAP</span><p class="sub-desc">ENTER THE FREQUENCY CHANNEL. ON WHICH THE SADL IS OPERATING, FOR EXAMPLE: <code>"8"</code> See table <a href="../ffirn/1012-1.0.html#fudn-607"><b>1012/607</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>GATEWAY RANGE SETTING</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-5</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">GATEWAY RANGE SETTING</span><p class="sub-desc">ENTER THE DESIRED GATEWAY RANGE SETTING, FOR EXAMPLE: <code>"LONG"</code> See table <a href="../ffirn/1181-1.0.html#fudn-11"><b>1181/11</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>SADL POWER LEVEL IN WATTS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">SADL POWER LEVEL IN WATTS</span><p class="sub-desc">ENTER THE POWER OUTPUT LEVEL EXPRESSED IN WATTS, FOR EXAMPLE: <code>"100"</code> See table <a href="../ffirn/1649-1.0.html#fudn-3"><b>1649/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>BRIGADE LOGICAL CHANNEL NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-2</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">BRIGADE LOGICAL CHANNEL NUMBER</span><p class="sub-desc">ENTER THE ASSIGNED BRIGADE LOGICAL CHANNEL NUMBER TO RECEIVE BRIGADE SITUATIONAL AWARENESS, FOR EXAMPLE: <code>"C"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-611"><b>1012/611</b></a> which is an alphanumeric range</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>BATTALION LOGICAL CHANNEL NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">BATTALION LOGICAL CHANNEL NUMBER</span><p class="sub-desc">ENTER THE BATTALION LOGICAL CHANNEL NUMBER TO REPORT SADL POSITIONS ON THE ARMY SITUATIONAL AWARENESS NET, FOR EXAMPLE: <code>"FF"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-612"><b>1012/612</b></a> which is an alphanumeric range</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK LINK</td><td class="code">N017</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/EPLRSUNT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

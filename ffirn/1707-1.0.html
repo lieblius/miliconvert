@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1707 · Target Qualifier</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1707 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1707</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">TARGET QUALIFIER</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">IDENTIFIES THE DIFFERENT TYPES OF QUALIFIERS RELATED TO TARGET.</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (3)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">TARGET ASPECT</a></td><td class="code">3-5</td><td>Individual</td><td>THE TARGET ASPECT TO THE RECEIVER.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-3">3</a></td><td><a href="#fudn-3">TARGET DIFFICULTY FACTOR</a></td><td class="code">1-1</td><td>Individual</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-4">4</a></td><td><a href="#fudn-4">TIME LATE AOP SIZE DIFFICULTY</a></td><td class="code">1-1</td><td>Individual</td><td>AOP: AREA OF PROBABILITY</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1707/2 - TARGET ASPECT (3-5)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>TARGET ASPECT (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>BEAM</td><td>BEAM</td><td>None</td></tr><tr><td>BOW</td><td>BOW</td><td>None</td></tr><tr><td>STERN</td><td>STERN</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-3"><summary><span class="fudn-title">Table 1707/3 - TARGET DIFFICULTY FACTOR (1-1)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>TARGET DIFFICULTY FACTOR (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>MAJOR COMBATANT/AULILLARY (GREATER THAN 300 FT/100 METRES)</td><td>1</td><td>None</td></tr><tr><td>PATROL CRAFT/AUXILLARY (300 FT/100 METRES OR LESS)</td><td>2</td><td>None</td></tr><tr><td>DRUG RUNNER/ARMS SMUGGLER (GREATER THAN 150 FT/50 METRES)</td><td>3</td><td>None</td></tr><tr><td>DRUG RUNNER/ARMS SMUGGLER (150 FT/50 METRES OR LESS)</td><td>4</td><td>None</td></tr><tr><td>DRUG RUNNER, (ATOI, GO-FAST, SUBMERSIBLE)</td><td>5</td><td>None</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-4"><summary><span class="fudn-title">Table 1707/4 - TIME LATE AOP SIZE DIFFICULTY (1-1)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>TIME LATE AOP SIZE DIFFICULTY (Data Item)</th><th>Data Code</th><th>Explanation</th></tr></thead><tbody><tr><td>LESS THAN 1 HOUR AND/OR LESS THAN 100 SQUARE NAUTICAL MILES</td><td>1</td><td>None</td></tr><tr><td>BETWEEN 1-4 HOURS AND/OR UP TO 1000 SQUARE NAUTICAL MILES</td><td>2</td><td>None</td></tr><tr><td>BETWEEN 4-8 HOURS AND/OR UP TO 2500 SQUARE NAUTICAL MILES</td><td>3</td><td>None</td></tr><tr><td>BETWEEN 8-12 HOURS AND/OR UP TO 5000 SQUARE NAUTICAL MILES</td><td>4</td><td>None</td></tr><tr><td>GREATER THAN 12 HOURS AND/OR UP TO 10,000 SQUARE NAUTICAL MILES</td><td>5</td><td>None</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>2</td><td>ACTRNG</td><td>1.0</td><td>In Service</td></tr><tr><td>2</td><td>VLADMDR</td><td>1.0</td><td>In Service</td></tr><tr><td>3</td><td>SURQUAL</td><td>1.0</td><td>In Service</td></tr><tr><td>4</td><td>SURQUAL</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">4 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">2</td><td>ACTRNG</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">2</td><td>VLADMDR</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">3</td><td>SURQUAL</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">4</td><td>SURQUAL</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><span class="muted">None</span></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1707%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

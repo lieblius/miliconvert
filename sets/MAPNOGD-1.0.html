@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAPNOGD · Map Data Without Geodetic Datum</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/MAPNOGD 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>MAPNOGD</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">MAP DATA WITHOUT GEODETIC DATUM</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">MAPNOGD</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-12</td><td class="name"><a href="#field-1">MAP OR CHART SERIES DESIGNATOR</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-2">MAP OR CHART SUFFIX NUMBER</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-14</td><td class="name"><a href="#field-3">MAP OR CHART SHEET NUMBER</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-6</td><td class="name"><a href="#field-4">MAP OR CHART EDITION NUMBER</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">MAPNOGD<span class="slash">/</span>1501<span class="slash">/</span>16<span class="slash">/</span>NM32-1ESSEN<span class="slash">/</span>3-DMG<span class="term">//</span></span>
+<span class="row">MAPNOGD<span class="slash">/</span>1501<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>MAP OR CHART SERIES DESIGNATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-12</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">MAP OR CHART SERIES DESIGNATOR</span><p class="sub-desc">MAP OR CHART SERIES DESIGNATOR, FOR EXAMPLE: <code>"DMA13142"</code>. See table <a href="../ffirn/1075-1.0.html#fudn-1"><b>1075/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>MAP OR CHART SUFFIX NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">MAP OR CHART SUFFIX NUMBER</span><p class="sub-desc">MAP OR CHART SUFFIX NUMBER, FOR EXAMPLE: <code>"16"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-4"><b>1012/4</b></a> a range [00 through 99]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>MAP OR CHART SHEET NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-14</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">MAP OR CHART SHEET NUMBER</span><p class="sub-desc">MAP OR CHART SHEET NUMBER, FOR EXAMPLE: <code>"32NM"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-3"><b>1012/3</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>MAP OR CHART EDITION NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-6</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">MAP OR CHART EDITION NUMBER</span><p class="sub-desc">MAP OR CHART EDITION NUMBER, FOR EXAMPLE: <code>"MAY84"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-2"><b>1012/2</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>REPEAT FIELDS 3 AND 4 TO DESCRIBE MULTIPLE MAP SHEETS OR CHARTS. USE GEODATUM SET TO PROVIDE GEODETIC DATUM REFERENCE.</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>ARRESTREP</td><td class="code">A122</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ASSESSREP</td><td class="code">J002</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>BARREP</td><td class="code">A045</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>BATRECEVACREQ</td><td class="code">A017</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>BATRECEVACTASK</td><td class="code">A018</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>BOMBREP</td><td class="code">A022</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>BOMBWARN</td><td class="code">A079</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>BRDMLRECCEORD</td><td class="code">A103</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>CARGOTRAFFIC</td><td class="code">A001</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>CASEVACREQ</td><td class="code">A015</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>CCISSTATREP</td><td class="code">A021</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>CCLREP</td><td class="code">A013</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>CIINTREP</td><td class="code">J112</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>CIMICREP</td><td class="code">J008</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>CISSITREP</td><td class="code">J099</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>CISUPINTREP</td><td class="code">J115</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>CMOSITREP</td><td class="code">A029</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>COLATDAMREP</td><td class="code">A121</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>COMPASSESSREP</td><td class="code">J101</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>DEPENDREP</td><td class="code">J097</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>DEPLOYREP</td><td class="code">J152</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>DEPSTARTREP</td><td class="code">J096</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>DMLORD</td><td class="code">A044</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EMBUREP</td><td class="code">A025</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ENGRECCEORD</td><td class="code">A042</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ENGRECCEREP</td><td class="code">A047</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ENGREP</td><td class="code">A041</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ENGRRESREP</td><td class="code">A043</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ENSITREP</td><td class="code">A026</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EODINCREP</td><td class="code">J069</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EODTASKREP</td><td class="code">J067</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EORTASKREP</td><td class="code">J068</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EVENTREP</td><td class="code">J092</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EWMSNSUM</td><td class="code">J064</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EWRTM</td><td class="code">J066</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>FRAGO</td><td class="code">A080</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>HELOPSUM</td><td class="code">A024</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>HNSREQ</td><td class="code">A030</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>IMPLREQ</td><td class="code">J098</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>INCREP</td><td class="code">A078</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>INTREP</td><td class="code">J110</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>INTREQ</td><td class="code">J021</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>INTTOLAY</td><td class="code">A120</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>LASERWARN</td><td class="code">J079</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>LCS INTENTIONS</td><td class="code">N108</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>LOCATOR</td><td class="code">N025</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>LOGASREQ</td><td class="code">A027</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>LOGASRESP</td><td class="code">A028</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>LOGASSESSREP</td><td class="code">J082</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>LOGSITLAND</td><td class="code">A010</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>LOGSURPLUS</td><td class="code">A053</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>LOGUPDATE</td><td class="code">J083</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>MAPREQ</td><td class="code">A057</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>MCMREP</td><td class="code">N012</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>MINLAYREP</td><td class="code">A110</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>MLAYREP</td><td class="code">N014</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>MTRANSIT</td><td class="code">N011</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OBSREP</td><td class="code">A046</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OFFSTOFR</td><td class="code">J093</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OPTASK AMPHIB</td><td class="code">N106</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OPTASK DIVE</td><td class="code">N018</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OPTASK MINING</td><td class="code">N013</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ORBATAIR</td><td class="code">F032</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ORBATLAND</td><td class="code">A032</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OWNSITREP</td><td class="code">A031</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>PCS INTENTIONS</td><td class="code">N107</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>PSOCOMASSESSREP</td><td class="code">J102</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>PTLREP</td><td class="code">A019</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>PWPERSREC</td><td class="code">J116</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>RDMOVBID</td><td class="code">A123</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>RDMOVCREDIT</td><td class="code">A124</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>RECEXREP</td><td class="code">J103</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SAILSIG</td><td class="code">A002</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SCATMINORD</td><td class="code">A050</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SCATMINREC</td><td class="code">A052</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SCATMINREP</td><td class="code">A048</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SCATMINREQ</td><td class="code">A051</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SCATMINWARN</td><td class="code">A049</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SEAMOV</td><td class="code">A003</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SFCTPTREPLY</td><td class="code">A126</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SFCTPTREQ</td><td class="code">A125</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SUPINTREP</td><td class="code">J114</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SURORD</td><td class="code">A113</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SURRECCEORD</td><td class="code">A111</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>SURRECCEREP</td><td class="code">A112</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>TRANSCPL</td><td class="code">J094</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/MAPNOGD%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

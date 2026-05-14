@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WSMAREA · Waterspace Management Area</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/WSMAREA 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>WSMAREA</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">WATERSPACE MANAGEMENT AREA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">WSMAREA</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-1">WATERSPACE MANAGEMENT AREA TYPE</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">11-11</td><td class="name"><a href="#field-2">DATE-TIME MONTH OF START, VERIFIED</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-11</td><td class="name"><a href="#field-3">STOP TIME</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-38</td><td class="name"><a href="#field-4">AREA</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">WSMAREA<span class="slash">/</span>JTAA<span class="slash">/</span>120930Z5MAR<span class="slash">/</span>121800Z2MAR<span class="slash">/</span>SLN:GENEVA ONE THRU FIFTEEN<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>WATERSPACE MANAGEMENT AREA TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">WATERSPACE MANAGEMENT AREA TYPE</span><p class="sub-desc">ENTER ONLY ONE AREA TYPE, FOR EXAMPLE: <code>"JTAA"</code>. See table <a href="../ffirn/1284-1.0.html#fudn-22"><b>1284/22</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>DATE-TIME MONTH OF START, VERIFIED</h3><span class="field-meta"><span class="chip chip-m">M</span> 11-11</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DATE-TIME MONTH OF START, VERIFIED</span><p class="sub-desc">ENTER THE VERIFIED DTG FOR THE START OF THE EFFECTIVE PERIOD, FOE EXAMPLE: <code>"120930Z5MAR"</code>. See table <a href="../ffirn/2032-1.0.html"><b>2032</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>STOP TIME</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-11</span></header><p class="field-summary">ENTER THE START TIME IN ONE THE FOLLOWING WAYS:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">DATE-TIME MONTH OF STOP, VERIFIED</span><p class="sub-desc">VERIFIED DTG FOR THE STOP TIME OF THE EFFECTIVE PERIOD, FOR EXAMPLE: <code>"121800Z2MAR"</code>. See table <a href="../ffirn/2032-1.0.html"><b>2032</b></a> which is a composite</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">TIME QUALIFIER UNTIL FURTHER NOTICE</span><p class="sub-desc">TIME QUALIFIER <code>" FOR "</code>UNTIL FURTHER NOTICE<code>", FOR EXAMPLE:"</code>UFN". See table <a href="../ffirn/1220-1.0.html#fudn-5"><b>1220/5</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>AREA</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-38</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OF THE AREA.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-4c"><span class="sub-id">4C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-4d"><span class="sub-id">4D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-4e"><span class="sub-id">4E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-4f"><span class="sub-id">4F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-4g"><span class="sub-id">4G</span><span class="sub-name">AREA NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER <code>"NAME:"</code> FOLLOWED BY THE AREA NAME, FOR EXAMPLE: <code>"NAME:GREEN"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-69"><b>1022/69</b></a> which is an instructive entry</p></div><div class="subfield" id="field-4h"><span class="sub-id">4H</span><span class="sub-name">SUBMARINE LANE NAME <span class="code">SLN</span></span><p class="sub-desc">ENTER <code>"SLN:"</code> FOLLOWED BY THE SUBMARINE LANE NAME AND/OR LANE NUMBER, FOR EXAMPLE: <code>"SLN:GENEVA ONE THRU FIFTEEN"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-75"><b>1022/75</b></a> which is an instructive entry</p></div><div class="subfield" id="field-4i"><span class="sub-id">4I</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES VERIFIED <span class="code">SUB</span></span><p class="sub-desc">ENTER <code>"SUB:"</code> FOLLOWED BY THE LATITUDE AND LONGITUDE UP TO 1/10,000 OF A MINUTE, VERIFIED, FOR EXAMPLE: <code>"SUB:2010.30N6-01040.20W7"</code>. See table <a href="../ffirn/2577-1.0.html"><b>2577</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]FG,Z @&gt; 2 ([^]FG,NF4 = FF2577-1)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>FIELD GROUP IN SET ^ (WSMAREA) MUST OCCUR MORE THAN 2 TIMES IF FIELD 4 IN SOME OCCURRENCE OF FIELD GROUP IN SET ^ (WSMAREA) USES ALTERNATIVE FF2577-001.</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>BARNSTORM</td><td class="code">N041</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>RELINQTAC</td><td class="code">N046</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>WSM ALLOCSTAT</td><td class="code">N075</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>WSM REQ</td><td class="code">N076</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/WSMAREA%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

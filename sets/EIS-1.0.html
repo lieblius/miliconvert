@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EIS · Electronic Intercept Signal</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/EIS 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>EIS</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ELECTRONIC INTERCEPT SIGNAL</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">EIS</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="sep">/</span><a class="slot" href="#field-12">12</a><span class="sep">/</span><a class="slot" href="#field-13">13</a><span class="sep">/</span><a class="slot" href="#field-14">14</a><span class="sep">/</span><a class="slot" href="#field-15">15</a><span class="sep">/</span><a class="slot" href="#field-16">16</a><span class="sep">/</span><a class="slot" href="#field-17">17</a><span class="sep">/</span><a class="slot" href="#field-18">18</a><span class="sep">/</span><a class="slot" href="#field-19">19</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">12-22</td><td class="name"><a href="#field-1">REPORTING AIRCRAFT LOCATION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">14-14</td><td class="name"><a href="#field-2">DTG OF ELECTRONIC INTERCEPT</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-3">AIRCRAFT ALTITUDE</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-4</td><td class="name"><a href="#field-4">REPORTING AIRCRAFT HEADING</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-6</td><td class="name"><a href="#field-5">REPORTING AIRCRAFT SPEED</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-3</td><td class="name"><a href="#field-6">RADAR WARNING RECEIVER INDICATION</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-7">DURATION OF SIGNAL</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-4</td><td class="name"><a href="#field-8">BEARING OF SIGNAL</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-3</td><td class="name"><a href="#field-9">INTERCEPT SERIAL NUMBER</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-10">SIGNAL INTERCEPT DISTANCE FROM AIRCRAFT</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">12-22</td><td class="name"><a href="#field-11">SIGNAL POSITION</a></td></tr>
+<tr><td class="num">12</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-10</td><td class="name"><a href="#field-12">EMITTER NAME</a></td></tr>
+<tr><td class="num">13</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">5-5</td><td class="name"><a href="#field-13">ELINT NOTATION</a></td></tr>
+<tr><td class="num">14</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-24</td><td class="name"><a href="#field-14">EMITTER DESIGNATION</a></td></tr>
+<tr><td class="num">15</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-30</td><td class="name"><a href="#field-15">DESCRIPTION OF TONE RECEIVED</a></td></tr>
+<tr><td class="num">16</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-5</td><td class="name"><a href="#field-16">PULSE REPETITION INTERVAL ACTIVITY CODE</a></td></tr>
+<tr><td class="num">17</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-16</td><td class="name"><a href="#field-17">PRIMARY FREQUENCY IN MEGAHERTZ</a></td></tr>
+<tr><td class="num">18</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-15</td><td class="name"><a href="#field-18">EMITTER EVALUATION</a></td></tr>
+<tr><td class="num">19</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-4</td><td class="name"><a href="#field-19">ELECTRONIC PROTECTION CONFIDENCE LEVEL</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">EIS<span class="slash">/</span>4520.3500N-02126.1500E<span class="slash">/</span>201200ZJUL2005<span class="slash">/</span>210<span class="slash">/</span>190T<span class="slash">/</span>445KTS<span class="slash">/</span>NO<span class="slash">/</span>140MIN</span>
+<span class="row"><span class="slash">/</span>BEARING:120T<span class="slash">/</span>015<span class="slash">/</span>100<span class="slash">/</span>4620.5500N-02234.0000E<span class="slash">/</span>BIG BIRD<span class="slash">/</span>CA220<span class="slash">/</span>M353S</span>
+<span class="row"><span class="slash">/</span>LOUD RIPPLE<span class="slash">/</span>PRI:P<span class="slash">/</span>2025.360<span class="slash">/</span>HEADNET<span class="slash">/</span>CONF:1<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>REPORTING AIRCRAFT LOCATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 12-22</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OF THE REPORTING AIRCRAFT WHEN THE SIGNAL WAS INTERCEPTED.</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGTITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>DTG OF ELECTRONIC INTERCEPT</h3><span class="field-meta"><span class="chip chip-m">M</span> 14-14</span></header><p class="field-summary">PROVIDES THE DTG WHEN THE SIGNAL WAS INTERCEPTED.</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DTG OF ELECTRONIC INTERCEPT</span><p class="sub-desc">ENTER THE APPROXIMATE DTG WHEN THE SIGNAL WAS INTERCEPTED, FOR EXAMPLE: <code>"201200ZJUL2005"</code>. See table <a href="../ffirn/2033-1.0.html"><b>2033</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>AIRCRAFT ALTITUDE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><p class="field-summary">PROVIDES THE ALTITUDE OF THE REPORTING AIRCRAFT WHEN THE SIGNAL WAS INTERCEPTED.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">AIRCRAFT ALTITUDE IN HUNDREDS OF FEET</span><p class="sub-desc">ENTER THE ALTITUDE OF THE AIRCRAFT WHEN IT EMITTED THE INTERCEPTED SIGNAL, USING THREE DIGITS, FOR EXAMPLE, <code>"210"</code>. See table <a href="../ffirn/1255-1.0.html#fudn-21"><b>1255/21</b></a> a range [000 through 999]</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>REPORTING AIRCRAFT HEADING</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-4</span></header><p class="field-summary">PROVIDES THE HEADING OF THE REPORTING AIRCRAFT WHEN THE SIGNAL WAS INTERCEPTED.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">REPORTING AIRCRAFT HEADING IN DEGREES</span><p class="sub-desc">ENTER THE HEADING OF THE REPORTING AIRCRAFT WHEN THE SIGNAL WAS INTERCEPTED, WITH INDICATION IF TRUE, MAGNETIC, GRID OR RELATIVE, FOR EXAMPLE <code>"190T"</code>. See table <a href="../ffirn/2065-1.0.html"><b>2065</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>REPORTING AIRCRAFT SPEED</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-6</span></header><p class="field-summary">PROVIDES THE SPEED OF THE REPORTING AIRCRAFT.</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">AIRCRAFT AIRSPEED IN KPH, KTS, MPH</span><p class="sub-desc">ENTER THE AIRSPEED OF THE REPORTING AIRCRAFT, FOR EXAMPLE <code>"445KTS"</code>. See table <a href="../ffirn/2461-1.0.html"><b>2461</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>RADAR WARNING RECEIVER INDICATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-3</span></header><p class="field-summary">PROVIDES A YES/NO INDICATION WHETHER ANY RADAR WARNING RECEIVER INDICATION WAS RECEIVED IN ASSOCIATION WITH THE EMISSION.</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">RADAR WARNING RECEIVER INDICATIONS RECEIVED INDICATOR</span><p class="sub-desc">ENTER AN INDICATION WHETHER A RADAR WARNING WAS RECEIVED OR NOT CONCERNING THE INTERCEPTED SIGNAL, FOR EXAMPLE:<code>"NO"</code>. See table <a href="../ffirn/1027-1.0.html#fudn-89"><b>1027/89</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>DURATION OF SIGNAL</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><p class="field-summary">PROVIDES THE DURATION OF THE INTERCEPTED SIGNAL, IN HOURS, MINUTES OR SECONDS.</p><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">DURATION OF SIGNAL, HOURS, MINUTES, SECONDS</span><p class="sub-desc">ENTER THE DURATION OF THE INTERCEPTED SIGNAL, IN HOURS, MINUTE OR SECONDS, FOR EXAMPLE <code>"140MIN"</code>. See table <a href="../ffirn/2521-1.0.html"><b>2521</b></a> which is a composite</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>BEARING OF SIGNAL</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-4</span></header><p class="field-summary">PROVIDES THE BEARING OF THE EMITTER FROM THE REPORTING AIRCRAFT OR FROM THE BULLSEYE.</p><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">BEARING OF SIGNAL FROM INTERCEPTING AIRCRAFT, DEGREES TRUE <span class="code">BEARING</span></span><p class="sub-desc">ENTER <code>"BEARING:"</code>, FOLLOWED BY THE BEARING OF THE EMITTER FROM THE REPORTING AIRCRAFT, ANGLE IN DEGREES AND INDICATION FOR TRUE NORTH, FOR EXAMPLE: <code>"BEARING:120T"</code>. See table <a href="../ffirn/2253-1.0.html"><b>2253</b></a> which is a composite</p></div><div class="subfield" id="field-8b"><span class="sub-id">8B</span><span class="sub-name">BEARING OF SIGNAL FROM BULLSEYE, DEGREES TRUE <span class="code">BULL</span></span><p class="sub-desc">ENTER <code>"BULL:"</code>, FOLLOWED BY THE BEARING OF THE EMITTER FROM THE BULLSEYE, ANGLE IN DEGREES AND INDICATION FOR TRUE NORTH, FOR EXAMPLE: <code>"BULL:120T"</code>. See table <a href="../ffirn/2253-1.0.html"><b>2253</b></a> which is a composite</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>INTERCEPT SERIAL NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-3</span></header><p class="field-summary">PROVIDES THE SERIAL NUMBER OF THE INTERCEPT.</p><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">INTERCEPT SERIAL NUMBER</span><p class="sub-desc">ENTER THE INTERCEPT SERIAL NUMBER, FOR EXAMPLE: <code>"015"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-25"><b>1012/25</b></a> a range [000 through 999]</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>SIGNAL INTERCEPT DISTANCE FROM AIRCRAFT</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><p class="field-summary">PROVIDES THE DISTANCE OF THE EMITTER FROM THE REPORTING AIRCRAFT IN NAUTICAL MILES.</p><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">SIGNAL INTERCEPT DISTANCE IN NAUTICAL MILES</span><p class="sub-desc">ENTER THE DISTANCE OF THE EMITTER FROM THE REPORTING AIRCRAFT IN NAUTICAL MILES, FOR EXAMPLE: <code>"100"</code>. See table <a href="../ffirn/1089-1.0.html#fudn-16"><b>1089/16</b></a> a range [0 through 999]</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>SIGNAL POSITION</h3><span class="field-meta"><span class="chip chip-o">O</span> 12-22</span></header><p class="field-summary">PROVIDES THE GEOGRAPHICAL COORDINATES OF THE EMITTER.</p><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGTITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div></article>
+<article class="field" id="field-12"><header><span class="num">12</span><h3>EMITTER NAME</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-10</span></header><p class="field-summary">PROVIDES THE NAME OF THE EMITTER OF THE INTERCEPTED SIGNAL.</p><div class="subfield" id="field-12a"><span class="sub-id">12A</span><span class="sub-name">EMITTER NAME</span><p class="sub-desc">ENTER THE ASSIGNED NAME OF THE EMITTER OR STATION EMITTING THE INTERCEPTED SIGNAL, FOR EXAMPLE: <code>"BIG BIRD"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-225"><b>1022/225</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-13"><header><span class="num">13</span><h3>ELINT NOTATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 5-5</span></header><div class="subfield" id="field-13a"><span class="sub-id">13A</span><span class="sub-name">ELINT NOTATION</span><p class="sub-desc">ENTER A 5-CHARACTER ELINT NOTATION FOR NON-COMMUNICATIONS ELECTRONICS EMISSIONS RELATED TO SUCH EQUIPMENT. THE ELINT NOTATION IS EXTRACTED FROM THE LATEST EDITION OF THE ELINT PARAMETER LIST, FOR EXAMPLE: <code>"CA220"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-34"><b>1012/34</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-14"><header><span class="num">14</span><h3>EMITTER DESIGNATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-24</span></header><div class="subfield" id="field-14a"><span class="sub-id">14A</span><span class="sub-name">EMITTER DESIGNATION</span><p class="sub-desc">ENTER THE EMITTER DESIGNATION, FOR EXAMPLE: <code>"M343S"</code>. See table <a href="../ffirn/1121-1.0.html#fudn-1"><b>1121/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-15"><header><span class="num">15</span><h3>DESCRIPTION OF TONE RECEIVED</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-30</span></header><p class="field-summary">PROVIDES A PLAIN WORDS DESCRIPTION OF THE TONE RECEIVED BY THE INTERCEPTING EQUIPMENT.</p><div class="subfield" id="field-15a"><span class="sub-id">15A</span><span class="sub-name">DESCRIPTION OF TONE RECEIVED</span><p class="sub-desc">ENTER A PLAIN WORDS DESCRIPTION OF THE TONE RECEIVED BY THE INTERCEPTING EQUIPMENT, FOR EXAMPLE "LOUD RIPPLE". See table <a href="../ffirn/1363-1.0.html#fudn-26"><b>1363/26</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-16"><header><span class="num">16</span><h3>PULSE REPETITION INTERVAL ACTIVITY CODE</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-5</span></header><p class="field-summary">PROVIDES THE CODES CORRESPONDING TO THE MODULATION CHARACTERISTIC OF THE EMITTER SIGNAL.</p><div class="subfield" id="field-16a"><span class="sub-id">16A</span><span class="sub-name">PULSE REPETITION INTERVAL ACTIVITY CODE <span class="code">PRI</span></span><p class="sub-desc">ENTER <code>"PRI:"</code> FOLLOWED BY THE MODULATION CHARACTERISTIC OF AN EMITTER SIGNAL, FOR EXAMPLE: <code>"PRI:P"</code>. See table <a href="../ffirn/1471-1.0.html#fudn-6"><b>1471/6</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-16b"><span class="sub-id">16B</span><span class="sub-name">PULSE REPETITION FREQUENCY VARIATION <span class="code">PRF</span></span><p class="sub-desc">ENTER <code>"PRF:"</code> FOLLOWED BY THE VARIATION IN THE FREQUENCY OF THE PULSE REPETITION, FOR EXAMPLE: <code>"PRF:PLSGP"</code>. See table <a href="../ffirn/1471-1.0.html#fudn-7"><b>1471/7</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-17"><header><span class="num">17</span><h3>PRIMARY FREQUENCY IN MEGAHERTZ</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-16</span></header><div class="subfield" id="field-17a"><span class="sub-id">17A</span><span class="sub-name">PRIMARY FREQUENCY IN MEGAHERTZ, .0000001 - 99999999</span><p class="sub-desc">ENTER THE RECEIVED FREQUENCY OF THE INTERCEPTED SIGNAL MEASURED IN MEGAHERTZ, FOR EXAMPLE: <code>"2025.360"</code>. See table <a href="../ffirn/1068-1.0.html#fudn-13"><b>1068/13</b></a> a range [0.0000001 through 99999999.0000000] (0 to 7 decimal places)</p></div></article>
+<article class="field" id="field-18"><header><span class="num">18</span><h3>EMITTER EVALUATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-15</span></header><p class="field-summary">PROVIDES THE EMITTER EVALUATION NICKNAME.</p><div class="subfield" id="field-18a"><span class="sub-id">18A</span><span class="sub-name">EMITTER EVALUATION</span><p class="sub-desc">ENTER THE EMITTER EVALUATION NICKNAME, FOR EXAMPLE: <code>"HEADNET"</code>. See table <a href="../ffirn/1121-1.0.html#fudn-2"><b>1121/2</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-19"><header><span class="num">19</span><h3>ELECTRONIC PROTECTION CONFIDENCE LEVEL</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-4</span></header><p class="field-summary">PROVIDES THE LEVEL OF CONFIDENCE OF THE INFORMATION PROVIDED.</p><div class="subfield" id="field-19a"><span class="sub-id">19A</span><span class="sub-name">ELECTRONIC PROTECTION CONFIDENCE LEVEL <span class="code">CONF</span></span><p class="sub-desc">ENTER <code>"CONF:"</code> FOLLOWED BY THE LEVEL OF CERTAINTY IN ELECTRONIC PROTECTION INFORMATION REPORTED, FOR EXAMPLE: <code>"CONF:1"</code>. See table <a href="../ffirn/1123-1.0.html#fudn-12"><b>1123/12</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-19b"><span class="sub-id">19B</span><span class="sub-name">ELECTRONIC PROTECTION CREDIBILITY <span class="code">CRED</span></span><p class="sub-desc">ENTER <code>"CRED:"</code>, FOLLOWED BY THE LEVEL OF CREDIBILITY OF ELECTRONIC PROTECTION INFORMATION REPORTED, FOR EXAMPLE: <code>"CRED:MED"</code>. See table <a href="../ffirn/1123-1.0.html#fudn-13"><b>1123/13</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>AJP-3.3.2</li></ul></dd>
+      <dt>Sponsor</dt><dd>(MC ASB) AIR OPERATIONS WORKING GROUP (AOWG)</dd>
+      <dt>Notes</dt><dd>USED TO PROVIDE INFORMATION CONCERNING THE AN ENEMY ELECTRONIC SIGNAL INTERCEPTED AND POSSIBLY COUNTERED BY FRIENDLY COUNTERMEASURES.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>MISREP</td><td class="code">F031</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/EIS%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

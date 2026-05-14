@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MULCDUTY · Multilink Coordination Duty</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/MULCDUTY 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>MULCDUTY</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">MULTILINK COORDINATION DUTY</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">MULCDUTY</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-38</td><td class="name"><a href="#field-1">UNIT DESIGNATOR</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-20</td><td class="name"><a href="#field-2">CONTACT NAME</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-16</td><td class="name"><a href="#field-3">RANK OR POSITION</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-4">MULTILINK COORDINATION DUTY</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-60</td><td class="name"><a href="#field-5">CONTACT DETAILS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">MULCDUTY<span class="slash">/</span>SHIP:STENNIS<span class="slash">/</span>POPOVICH<span class="slash">/</span>LCDR<span class="slash">/</span>SICO<span class="slash">/</span>TEL:804-555-1212</span>
+<span class="row"><span class="slash">/</span>SECTEL:555-5432<span class="slash">/</span>FRQ:355.2MHZ<span class="slash">/</span>EMAIL:POPOVICH(AT)ICO.NET<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>UNIT DESIGNATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-38</span></header><p class="field-summary">ENTER THE FORCE OR UNIT DESIGNATION USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">SHIP NAME <span class="code">SHIP</span></span><p class="sub-desc">ENTER FIELD DESCRIPTOR <code>"SHIP:"</code> FOLLOWED BY THE SHIP NAME, OMITTING ANY GOVERNMENT DESIGNATION. FOR EXAMPLE, ENTER USS STENNIS AS: <code>"SHIP:STENNIS"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-49"><b>1022/49</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">UNIT CALL SIGN <span class="code">CS</span></span><p class="sub-desc">ENTER FIELD DESCRIPTOR <code>"CS:"</code> FOLLOWED BY THE UNIT CALL SIGN, FOR EXAMPLE: <code>"CS:CHARLIE ONE"</code>. See table <a href="../ffirn/1129-1.0.html#fudn-33"><b>1129/33</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1c"><span class="sub-id">1C</span><span class="sub-name">UNIT DESIGNATOR <span class="code">UNIT</span></span><p class="sub-desc">ENTER FIELD DESCRIPTOR <code>"UNIT:"</code> FOLLOWED BY THE UNIT DESIGNATOR, FOR EXAMPLE: <code>"UNIT:CTG23.01"</code>. See table <a href="../ffirn/1028-1.0.html#fudn-43"><b>1028/43</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>CONTACT NAME</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-20</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">CONTACT NAME</span><p class="sub-desc">ENTER THE NAME OF THE PERSON TO BE CONTACTED, FOR EXAMPLE: <code>"POPOVICH"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-7"><b>1022/7</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>RANK OR POSITION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-16</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">RANK OR POSITION</span><p class="sub-desc">ENTER THE RANK OR POSITION OF THE CONTACT IN A MILITARY OR CIVILIAN ORGANISATION, FOR EXAMPLE: <code>"LCDR"</code>. See table <a href="../ffirn/1046-1.0.html#fudn-2"><b>1046/2</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>MULTILINK COORDINATION DUTY</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">MULTILINK COORDINATION DUTY</span><p class="sub-desc">ENTER THE SPECIFIC DUTY ASSIGNED FOR MULTILINK COORDINATION, FOR EXAMPLE: <code>"SICO"</code>. See table <a href="../ffirn/1109-1.0.html#fudn-3"><b>1109/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>CONTACT DETAILS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-60</span></header><p class="field-summary">ENTER THE CONTACT DETAILS FOR THE INDIVIDUAL IDENTIFIED IN FIELD 2 USING ONE OR MORE OF THE FOLLOWING:</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">NON-SECURE TELEPHONE NUMBER, INTERNATIONAL <span class="code">TEL</span></span><p class="sub-desc">ENTER FIELD DESCRIPTOR <code>"TEL:"</code> FOLLOWED BY THE NONSECURE TELEPHONE NUMBER, INTERNATIONAL, FOR EXAMPLE: <code>"TEL:804-555-1313"</code>. See table <a href="../ffirn/1361-1.0.html#fudn-12"><b>1361/12</b></a> which is an instructive entry</p></div><div class="subfield" id="field-5b"><span class="sub-id">5B</span><span class="sub-name">SECURE TELEPHONE NUMBER, INTERNATIONAL <span class="code">SECTEL</span></span><p class="sub-desc">ENTER FIELD DESCRIPTOR <code>"SECTEL:"</code> FOLLOWED BY THE SECURE TELEPHONE NUMBER, INTERNATIONAL, FOR EXAMPLE: <code>"SECTEL:555-4545"</code>. See table <a href="../ffirn/1361-1.0.html#fudn-13"><b>1361/13</b></a> which is an instructive entry</p></div><div class="subfield" id="field-5c"><span class="sub-id">5C</span><span class="sub-name">NON-SECURE TACTICAL TELEPHONE NUMBER <span class="code">TELTAC</span></span><p class="sub-desc">ENTER FIELD DESCRIPTOR <code>"TELTAC:"</code> FOLLOWED BY THE NONSECURE TACTICAL TELEPHONE NUMBER, FOR EXAMPLE: <code>"TELTAC:555-110"</code>. See table <a href="../ffirn/1361-1.0.html#fudn-14"><b>1361/14</b></a> which is an instructive entry</p></div><div class="subfield" id="field-5d"><span class="sub-id">5D</span><span class="sub-name">SECURE TACTICAL TELEPHONE NUMBER <span class="code">SECTAC</span></span><p class="sub-desc">ENTER FIELD DESCRIPTOR <code>"SECTAC:"</code> FOLLOWED BY THE SECURE TACTICAL TELEPHONE NUMBER, FOR EXAMPLE: <code>"SECTAC:555-113"</code>. See table <a href="../ffirn/1361-1.0.html#fudn-15"><b>1361/15</b></a> which is an instructive entry</p></div><div class="subfield" id="field-5e"><span class="sub-id">5E</span><span class="sub-name">RADIO FREQUENCY <span class="code">FRQ</span></span><p class="sub-desc">ENTER FIELD DESCRIPTOR <code>"FRQ:"</code> FOLLOWED BY THE SPECIFIC RADIO FREQUENCY, FOR EXAMPLE: <code>"FRQ:123.4MHZ"</code>. See table <a href="../ffirn/2064-1.0.html"><b>2064</b></a> which is a composite</p></div><div class="subfield" id="field-5f"><span class="sub-id">5F</span><span class="sub-name">FREQUENCY DESIGNATOR <span class="code">FRQDES</span></span><p class="sub-desc">ENTER FIELD DESCRIPTOR <code>"FRQDES:"</code> FOLLOWED BY THE FREQUENCY DESIGNATOR, FOR EXAMPLE: <code>"FRQDES:RED1"</code>. See table <a href="../ffirn/1396-1.0.html#fudn-1"><b>1396/1</b></a> which is an instructive entry</p></div><div class="subfield" id="field-5g"><span class="sub-id">5G</span><span class="sub-name">ELECTRONIC MAIL ADDRESS <span class="code">EMAIL</span></span><p class="sub-desc">ENTER FIELD DESCRIPTOR <code>"EMAIL:"</code> FOLLOWED BY THE ELECTRONIC MAIL ADDRESS, FOR EXAMPLE: <code>"EMAIL:POPOVICH(AT)ICO.NET"</code>. See table <a href="../ffirn/1183-1.0.html#fudn-7"><b>1183/7</b></a> which is an instructive entry</p></div><div class="subfield" id="field-5h"><span class="sub-id">5H</span><span class="sub-name">SECURE ELECTRONIC MAIL ADDRESS <span class="code">SMAIL</span></span><p class="sub-desc">ENTER FIELD DESCRIPTOR <code>"SMAIL:"</code> FOLLOWED BY THE SECURE ELECTRONIC MAIL ADDRESS, FOR EXAMPLE: <code>"SMAIL:NIDTS CEL/NAVN J6 SO2 "</code>. See table <a href="../ffirn/1183-1.0.html#fudn-9"><b>1183/9</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK LINK</td><td class="code">N017</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/MULCDUTY%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

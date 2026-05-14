@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAVSITREP · Naval Situation Report</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/NAVS~1E9.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>NAVSITREP</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">N055</span></div>
+    </div>
+    <p class="subtitle">NAVAL SITUATION REPORT</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE NAVSITREP IS USED TO REPORT SPECIFIC EVENTS, CHANGES IN LOCATION AND MOVEMENT, CHANGES IN READINESS, OR CHANGES IN MAJOR EQUIPMENT STATUS OF MARITIME FORCES.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">15 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/EFDT-1.0.html">EFDT</a></td><td>6</td><td>EFFECTIVE DATE-TIME-MONTH</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/NFOR-1.0.html">NFOR</a></td><td>7</td><td>NAVAL FORCE</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/NSIT-1.0.html">NSIT</a></td><td>8</td><td>SITUATION OF NAVAL UNITS</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/ACFT-1.0.html">ACFT</a></td><td>9</td><td>AIRCRAFT SITUATION</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/APHIB-1.0.html">APHIB</a></td><td>10</td><td>AMPHIBIOUS FORCE SITUATION</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/1APHIB-1.0.html">1APHIB</a></td><td>11</td><td>AMPHIBIOUS FORCES SITUATION</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/MEQP-1.0.html">MEQP</a></td><td>12</td><td>MAJOR EQUIPMENT</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/PRPOS-1.0.html">PRPOS</a></td><td>13</td><td>PRESENT POSITION</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/UNST-1.0.html">UNST</a></td><td>14</td><td>UNIT STATUS</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPCASM-1.0.html">OPCASM</a></td><td>15</td><td>OPERATIONAL CASUALTY SUMMARY</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">MARITIME ACTIVITY DETAILS AND SUMMARY SEGMENT</span><span class="seg-modality">CONDITIONAL</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SMRY-1.0.html">SMRY</a></td><td>16</td><td>ACTIVITY SUMMARY</td></tr></tbody></table><details class="msg-segment" data-depth="1" open><summary><span class="seg-path">[1.1.1]</span><span class="seg-name">MARITIME SITUATION IN DETAIL SEGMENT</span><span class="seg-modality">CONDITIONAL</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/CONTR-1.0.html">CONTR</a></td><td>17</td><td>OPERATIONAL CONTROL</td></tr><tr><td>1.1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/ACFT-1.0.html">ACFT</a></td><td>24</td><td>AIRCRAFT SITUATION</td></tr></tbody></table><details class="msg-segment" data-depth="2" open><summary><span class="seg-path">[1.1.1.1]</span><span class="seg-name">NAVAL FORCE DETAILS SEGMENT</span><span class="seg-modality">CONDITIONAL</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/NFOR-1.0.html">NFOR</a></td><td>18</td><td>NAVAL FORCE</td></tr><tr><td>1.1.1.1</td><td>2</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/SHIPS-1.0.html">SHIPS</a></td><td>19</td><td>SHIP NAME</td></tr><tr><td>1.1.1.1</td><td>2</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/1SHIPS-1.0.html">1SHIPS</a></td><td>20</td><td>SHIPS NAME</td></tr><tr><td>1.1.1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/SAIL-1.0.html">SAIL</a></td><td>21</td><td>SAILING INFORMATION</td></tr></tbody></table></div></details><details class="msg-segment" data-depth="2" open><summary><span class="seg-path">[1.1.1.2]</span><span class="seg-name">NAVAL UNITS SITUATION DETAILS SEGMENT</span><span class="seg-modality">CONDITIONAL</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1.2</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/NSIT-1.0.html">NSIT</a></td><td>22</td><td>SITUATION OF NAVAL UNITS</td></tr><tr><td>1.1.1.2</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/SAIL-1.0.html">SAIL</a></td><td>23</td><td>SAILING INFORMATION</td></tr></tbody></table></div></details><details class="msg-segment" data-depth="2" open><summary><span class="seg-path">[1.1.1.3]</span><span class="seg-name">AMPHIBIOUS FORCE SITUATION IN DETAIL SEGMENT</span><span class="seg-modality">CONDITIONAL</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1.3</td><td>3</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/APHIB-1.0.html">APHIB</a></td><td>25</td><td>AMPHIBIOUS FORCE SITUATION</td></tr><tr><td>1.1.1.3</td><td>3</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/1APHIB-1.0.html">1APHIB</a></td><td>26</td><td>AMPHIBIOUS FORCES SITUATION</td></tr><tr><td>1.1.1.3</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/SAIL-1.0.html">SAIL</a></td><td>27</td><td>SAILING INFORMATION</td></tr></tbody></table></div></details></div></details></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>N055</dd>
+      <dt>Related documents</dt><dd><ul><li>BI-SC REPORTING DIRECTIVE</li></ul></dd>
+      <dt>Sponsor</dt><dd>BI-SC OPERATIONS REPORTS WORKING GROUP (ORWG).</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/NAVS~1E9.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

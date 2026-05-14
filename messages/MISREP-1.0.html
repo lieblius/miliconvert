@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MISREP · Mission Report</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/MISREP 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>MISREP</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">F031</span></div>
+    </div>
+    <p class="subtitle">MISSION REPORT</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE MISREP IS USED TO REPORT MISSION RESULTS AND ITEMS OF INTELLIGENCE INTEREST IN ALL TACTICAL ROLES AND TO RETRANSMIT AND/OR AMPLIFY IN-FLIGHT REPORTS.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">10 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ATOID-1.0.html">ATOID</a></td><td>6</td><td>AIR TASKING ORDER IDENTIFICATION</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/POC-1.0.html">POC</a></td><td>7</td><td>POINT OF CONTACT INFORMATION</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MISNINFO-1.0.html">MISNINFO</a></td><td>8</td><td>AIR MISSION INFORMATION DATA</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/SORTIEAB-1.0.html">SORTIEAB</a></td><td>9</td><td>AIR SORTIE ABORT</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/DECL-1.0.html">DECL</a></td><td>38</td><td>MESSAGE DOWNGRADING OR DECLASSIFICATION DATA</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">MISSION DESCRIPTION SEGMENT</span><span class="seg-modality">CONDITIONAL</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSNDTAIL-1.0.html">MSNDTAIL</a></td><td>10</td><td>AIR MISSION DETAILS</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/ACEQUIP-1.0.html">ACEQUIP</a></td><td>11</td><td>AIRCRAFT EQUIPMENT</td></tr></tbody></table><details class="msg-segment" data-depth="1" open><summary><span class="seg-path">[1.1.1]</span><span class="seg-name">MISSION AND ADDITIONAL RESULTS SEGMENT</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1</td><td>2</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/MSNLOC-1.0.html">MSNLOC</a></td><td>12</td><td>MISSION LOCATION</td></tr><tr><td>1.1.1</td><td>2</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TGTPOS-1.0.html">TGTPOS</a></td><td>13</td><td>SURFACE ATTACK TARGET POSITION</td></tr><tr><td>1.1.1</td><td></td><td>ü</td><td>C</td><td class="setid"><a class="set-link" href="../sets/RESULT-1.0.html">RESULT</a></td><td>14</td><td>MISSION RESULT</td></tr><tr><td>1.1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/TARWI-1.0.html">TARWI</a></td><td>15</td><td>TARGET WEATHER INFORMATION</td></tr><tr><td>1.1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/ELATAK-1.0.html">ELATAK</a></td><td>16</td><td>AIRBORNE ELECTRONIC ATTACK</td></tr><tr><td>1.1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/ACLOSS-1.0.html">ACLOSS</a></td><td>26</td><td>AIRCRAFT LOSS INFORMATION</td></tr><tr><td>1.1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/ENJAM-1.0.html">ENJAM</a></td><td>29</td><td>ENEMY JAMMING ENCOUNTERED</td></tr><tr><td>1.1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/JETISND-1.0.html">JETISND</a></td><td>32</td><td>JETTISONED WEAPONS OR STORES</td></tr><tr><td>1.1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/TGTTRK-1.0.html">TGTTRK</a></td><td>33</td><td>TARGET TRACK</td></tr><tr><td>1.1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/SURVTRK-1.0.html">SURVTRK</a></td><td>34</td><td>AIR SURVEILLANCE TRACK</td></tr><tr><td>1.1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>35</td><td>MEDIA</td></tr><tr><td>1.1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>36</td><td>GROUND FORCES SUMMARY</td></tr><tr><td>1.1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>37</td><td>AIRFIELD</td></tr></tbody></table><details class="msg-segment" data-depth="2" open><summary><span class="seg-path">[1.1.1.1]</span><span class="seg-name">INTERCEPTED ELECTRONIC SIGNAL DETAILS SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/EIS-1.0.html">EIS</a></td><td>17</td><td>ELECTRONIC INTERCEPT SIGNAL</td></tr><tr><td>1.1.1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/RWRINFO-1.0.html">RWRINFO</a></td><td>18</td><td>RADAR WARNING RECEIVER INFORMATION</td></tr><tr><td>1.1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/CNTRMSR-1.0.html">CNTRMSR</a></td><td>19</td><td>COUNTERMEASURES INFORMATION</td></tr></tbody></table></div></details><details class="msg-segment" data-depth="2" open><summary><span class="seg-path">[1.1.1.2]</span><span class="seg-name">SURFACE-TO-AIR FIRE DETAILS SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1.2</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SAFIRE-1.0.html">SAFIRE</a></td><td>20</td><td>SURFACE-TO-AIR FIRE INFORMATION</td></tr><tr><td>1.1.1.2</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/RWRINFO-1.0.html">RWRINFO</a></td><td>21</td><td>RADAR WARNING RECEIVER INFORMATION</td></tr><tr><td>1.1.1.2</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/CNTRMSR-1.0.html">CNTRMSR</a></td><td>22</td><td>COUNTERMEASURES INFORMATION</td></tr></tbody></table></div></details><details class="msg-segment" data-depth="2" open><summary><span class="seg-path">[1.1.1.3]</span><span class="seg-name">INTERCEPT DETAILS SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1.3</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ENINCEPT-1.0.html">ENINCEPT</a></td><td>23</td><td>ENEMY AIR INTERCEPT INFORMATION</td></tr><tr><td>1.1.1.3</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/RWRINFO-1.0.html">RWRINFO</a></td><td>24</td><td>RADAR WARNING RECEIVER INFORMATION</td></tr><tr><td>1.1.1.3</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/CNTRMSR-1.0.html">CNTRMSR</a></td><td>25</td><td>COUNTERMEASURES INFORMATION</td></tr></tbody></table></div></details><details class="msg-segment" data-depth="2" open><summary><span class="seg-path">[1.1.1.4]</span><span class="seg-name">CSAR DETAILS SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1.4</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/CSAR-1.0.html">CSAR</a></td><td>27</td><td>COMBAT SEARCH AND RESCUE OPERATIONS</td></tr><tr><td>1.1.1.4</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>28</td><td>CSAR EVENTS</td></tr></tbody></table></div></details><details class="msg-segment" data-depth="2" open><summary><span class="seg-path">[1.1.1.5]</span><span class="seg-name">ADDITIONAL SIGHTING DETAILS SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1.5</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SIGHTING-1.0.html">SIGHTING</a></td><td>30</td><td>ADDITIONAL SIGHTINGS</td></tr><tr><td>1.1.1.5</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>31</td><td>ADDITIONAL SIGHTINGS</td></tr></tbody></table></div></details></div></details></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>F031</dd>
+      <dt>Related documents</dt><dd><ul><li>ATP-27 (B)</li><li>ATP-34 (A)</li></ul></dd>
+      <dt>Sponsor</dt><dd>(MC ASB) AIR OPERATIONS WORKING GROUP (AOWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>NONE</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/MISREP%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

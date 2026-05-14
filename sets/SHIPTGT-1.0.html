@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHIPTGT · Ship Target Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/SHIPTGT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>SHIPTGT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">SHIP TARGET DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">SHIPTGT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="sep">/</span><a class="slot" href="#field-12">12</a><span class="sep">/</span><a class="slot" href="#field-13">13</a><span class="sep">/</span><a class="slot" href="#field-14">14</a><span class="sep">/</span><a class="slot" href="#field-15">15</a><span class="sep">/</span><a class="slot" href="#field-16">16</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-1">PRIMARY/ALTERNATE TARGET DESIGNATOR</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">9-10</td><td class="name"><a href="#field-2">TIME ON TARGET</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">10-10</td><td class="name"><a href="#field-3">NET TIME</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">7-10</td><td class="name"><a href="#field-4">NLT TIME</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-5">SHIP TARGET IDENTITY</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-8</td><td class="name"><a href="#field-6">VESSEL TYPE</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-5</td><td class="name"><a href="#field-7">HULL NUMBER</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-38</td><td class="name"><a href="#field-8">SHIP NAME</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-1</td><td class="name"><a href="#field-9">TARGET PRIORITY IDENTIFIER</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-5</td><td class="name"><a href="#field-10">TARGET PRIORITY</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-15</td><td class="name"><a href="#field-11">TARGET OBJECTIVE</a></td></tr>
+<tr><td class="num">12</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-7</td><td class="name"><a href="#field-12">POSITION DAY-TIME</a></td></tr>
+<tr><td class="num">13</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">9-54</td><td class="name"><a href="#field-13">SHIP LOCATION</a></td></tr>
+<tr><td class="num">14</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-18</td><td class="name"><a href="#field-14">COMPONENT TARGET IDENTIFIER</a></td></tr>
+<tr><td class="num">15</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-3</td><td class="name"><a href="#field-15">COURSE</a></td></tr>
+<tr><td class="num">16</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-16">SPEED</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">SHIPTGT<span class="slash">/</span>P<span class="slash">/</span>TOT:141325ZFEB<span class="slash">/</span>NET:141320ZFEB<span class="slash">/</span>NLT:141325Z<span class="slash">/</span>HOS<span class="slash">/</span>CG<span class="slash">/</span>F-123</span>
+<span class="row"><span class="slash">/</span>BORIS<span class="slash">/</span>P<span class="slash">/</span>1A<span class="slash">/</span>DESTROY<span class="slash">/</span>141325Z<span class="slash">/</span>4520.3500N-02126.1500E<span class="slash">/</span>CTGT:N4792618</span>
+<span class="row"><span class="slash">/</span>235<span class="slash">/</span>25<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>PRIMARY/ALTERNATE TARGET DESIGNATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><p class="field-summary">INFORMATION AS TO WHETHER THE TARGET IS PRIMARY OR ALTERNATE.</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">PRIMARY ALTERNATE TARGET DESIGNATOR</span><p class="sub-desc">ENTER A DESIGNATOR THAT CLASSIFIES THE TARGET AS PRIMARY OR ALTERNATE, FOR EXAMPLE: <code>"P"</code>. See table <a href="../ffirn/1076-1.0.html#fudn-13"><b>1076/13</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>TIME ON TARGET</h3><span class="field-meta"><span class="chip chip-o">O</span> 9-10</span></header><p class="field-summary">PROVIDES THE TIME ON TARGET.</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DAY-TIME AND MONTH TASKED ON TARGET <span class="code">TOT</span></span><p class="sub-desc">ENTER <code>"TOT:"</code> FOLLOWED BY THE DAY-TIME AND MONTH TASKED ON THE TARGET, FOR EXAMPLE: <code>"TOT:141325ZFEB"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">DAY-TIME ON TARGET TO THE SECOND, ZULU <span class="code">TOTS</span></span><p class="sub-desc">ENTER <code>"TOTS:"</code> FOLLOWED BY THE DAY-TIME MEASURED TO THE SECOND TASKED ON THE TARGET, FOR EXAMPLE: <code>"TOTS:14132535Z"</code>. See table <a href="../ffirn/2483-1.0.html"><b>2483</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>NET TIME</h3><span class="field-meta"><span class="chip chip-c">C</span> 10-10</span></header><p class="field-summary">THE NOT EARLY THAN DAY-TIME ON THE TARGET.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">NOT EARLIER THAN DAY-TIME AND MONTH <span class="code">NET</span></span><p class="sub-desc">ENTER <code>"NET:"</code> FOLLOWED BY NOT EARLIER THAN DAY-TIME AND MONTH ON TARGET, FOR EXAMPLE: <code>"NET:141320ZFEB"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>NLT TIME</h3><span class="field-meta"><span class="chip chip-c">C</span> 7-10</span></header><p class="field-summary">THE NOT LATER THAN DAY-TIME OFF THE TARGET.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">NOT LATER THAN DAY-TIME <span class="code">NLT</span></span><p class="sub-desc">ENTER <code>"NLT:"</code> FOLLOWED BY THE LATEST DAY-TIME OFF TARGET, FOR EXAMPLE: <code>"NLT:141325Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">DAY-TIME AND MONTH OFF TARGET <span class="code">TOF</span></span><p class="sub-desc">ENTER <code>"TOF:"</code> FOLLOWED BY THE LATEST DAY-TIME AND MONTH OFF TARGET, FOR EXAMPLE: <code>"TOF:141325ZFEB"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>SHIP TARGET IDENTITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><p class="field-summary">THE IDENTIFICATION OF THE SHIP TARGET AS FRIENDLY, HOSTILE OR UNKNOWN.</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">SHIP TARGET IDENTITY</span><p class="sub-desc">ENTER THE CODE FOR THE IDENTITY OF THE SURFACE SHIP, FOR EXAMPLE: <code>"HOS"</code>. See table <a href="../ffirn/1416-1.0.html#fudn-6"><b>1416/6</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>VESSEL TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-8</span></header><p class="field-summary">THE VESSEL DESIGNATOR OF THE TARGET SHIP.</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">VESSEL TYPE</span><p class="sub-desc">ENTER THE BASIC DESIGN, CONFIGURATION OR PRIMARY FUNCTION FOR WHICH A SHIP WAS DESIGNED AND CONSTRUCTED OR CONVERTED, FOR EXAMPLE: <code>"CG"</code>. See table <a href="../ffirn/1166-1.0.html#fudn-1"><b>1166/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>HULL NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-5</span></header><p class="field-summary">THE HULL NUMBER ASSIGNED TO A VESSEL TYPE TARGET.</p><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">HULL NUMBER</span><p class="sub-desc">ENTER THE ONE TO FIVE CHARACTER HULL/PENNANT NUMBER OF THE VESSEL THAT UNIQUELY IDENTIFIES THE VESSEL, FOR EXAMPLE: <code>"F-123"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-30"><b>1012/30</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>SHIP NAME</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-38</span></header><p class="field-summary">THE NAME OF THE TARGET SHIP.</p><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">SHIP NAME</span><p class="sub-desc">ENTER THE NAME OF THE TARGET SHIP/MARITIME VESSEL, (OR <code>"UNKNOWN"</code> IF THE SHIP NAME IS UNKNOWN) FOR EXAMPLE: <code>"BORIS"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-49"><b>1022/49</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>TARGET PRIORITY IDENTIFIER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-1</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">TARGET PRIORITY IDENTIFIER</span><p class="sub-desc">ENTER A DESIGNATOR THAT CLASSIFIES TARGETS AS PRIMARY, SECONDARY OR ALTERNATE, FOR EXAMPLE: <code>"P"</code>. See table <a href="../ffirn/1076-1.0.html#fudn-8"><b>1076/8</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>TARGET PRIORITY</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-5</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">TARGET PRIORITY, LITERAL</span><p class="sub-desc">ENTER THE CODE FOR THE PRIORITY ASSIGNED TO THE TARGET, FOR EXAMPLE: <code>"1A"</code>. See table <a href="../ffirn/1076-1.0.html#fudn-11"><b>1076/11</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>TARGET OBJECTIVE</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-15</span></header><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">TARGET OBJECTIVE</span><p class="sub-desc">ENTER THE TARGET OBJECTIVE, FOR EXAMPLE: <code>"DESTROY"</code>. See table <a href="../ffirn/1456-1.0.html#fudn-3"><b>1456/3</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-12"><header><span class="num">12</span><h3>POSITION DAY-TIME</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-7</span></header><div class="subfield" id="field-12a"><span class="sub-id">12A</span><span class="sub-name">DAY-TIME OF POSITION</span><p class="sub-desc">ENTER THE DAY-TIME OF THE LASTEST POSITION OF THE SHIP, FOR EXAMPLE: <code>"141325Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-13"><header><span class="num">13</span><h3>SHIP LOCATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 9-54</span></header><p class="field-summary">THE LAST KNOWN GEOGRAPHIC LOCATION OF THE TARGET SHIP.</p><div class="subfield" id="field-13a"><span class="sub-id">13A</span><span class="sub-name">BEARING AND DISTANCE FROM REFERENCE POINT <span class="code">BAR</span></span><p class="sub-desc">ENTER <code>"BAR:"</code> FOLLOWED BY THE BEARING AND DISTANCE FROM REFERENCE POINT, FOR EXAMPLE: <code>"BAR:087.5T-SEMACH-99.5FT"</code>. See table <a href="../ffirn/2157-1.0.html"><b>2157</b></a> which is a composite</p></div><div class="subfield" id="field-13b"><span class="sub-id">13B</span><span class="sub-name">GEOGRAPHIC LOCATION, LAT/LONG, CENTISECONDS <span class="code">LATCS</span></span><p class="sub-desc">ENTER <code>"LATCS:"</code>, FOLLOWED BY THE LOCATION COORDINATES IN LAT/LONG, CENTISECONDS, FOR EXAMPLE: <code>"LATCS:35102530N079012545W"</code>. See table <a href="../ffirn/2488-1.0.html"><b>2488</b></a> which is a composite</p></div><div class="subfield" id="field-13c"><span class="sub-id">13C</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div></article>
+<article class="field" id="field-14"><header><span class="num">14</span><h3>COMPONENT TARGET IDENTIFIER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-18</span></header><p class="field-summary">THE IDENTIFIER OR NUMBER ASSIGNED TO THE TARGET BY THE SERVICE COMPONENT.</p><div class="subfield" id="field-14a"><span class="sub-id">14A</span><span class="sub-name">COMPONENT TARGET IDENTIFIER <span class="code">CTGT</span></span><p class="sub-desc">ENTER <code>"CTGT:"</code> FOLLOWED BY THE IDENTIFIER OR NUMBER ASSIGNED TO THE TARGET BY THE SERVICE COMPONENT, FOR EXAMPLE: <code>"CTGT:N4792618"</code>. See table <a href="../ffirn/1416-1.0.html#fudn-5"><b>1416/5</b></a> which is an instructive entry</p></div><div class="subfield" id="field-14b"><span class="sub-id">14B</span><span class="sub-name">TARGET ENTITY ID REFERENCE NUMBER <span class="code">EIRN</span></span><p class="sub-desc">ENTER <code>"EIRN:"</code> FOLLOWED BY THE EIRN NUMBER TO IDENTIFY A TARGET ON A VARIABLE MESSAGE FORMAT (VMF) INTERFACE, FOR EXAMPLE: <code>"EIRN:167772104294967290"</code> See table <a href="../ffirn/2085-1.0.html"><b>2085</b></a> which is a composite</p></div></article>
+<article class="field" id="field-15"><header><span class="num">15</span><h3>COURSE</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-3</span></header><div class="subfield" id="field-15a"><span class="sub-id">15A</span><span class="sub-name">COURSE IN DEGREES, TRUE</span><p class="sub-desc">ENTER THE DIRECTION OF TRAVEL OF THE SHIP RELATIVE TO TRUE NORTH, FOR EXAMPLE: <code>"235"</code>. See table <a href="../ffirn/1439-1.0.html#fudn-4"><b>1439/4</b></a> a range [001 through 360]</p></div></article>
+<article class="field" id="field-16"><header><span class="num">16</span><h3>SPEED</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-16a"><span class="sub-id">16A</span><span class="sub-name">SPEED IN KNOTS, DECIMAL PROHIBITED</span><p class="sub-desc">ENTER SPEED MEASURED IN KNOTS (NAUTICAL MILES PER HOUR) OF THE SHIP, FOR EXAMPLE: <code>"25"</code>. See table <a href="../ffirn/1061-1.0.html#fudn-16"><b>1061/16</b></a> a range [0 through 999]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F3 R ([^]F2 !@) [^]F4 R ([^]F2 !@)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>-</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>ATO</td><td class="code">F058</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/SHIPTGT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

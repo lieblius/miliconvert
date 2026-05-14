@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AARCTM · Air To Air Refuelling Combined Task Message</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/AARCTM 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>AARCTM</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">F003</span></div>
+    </div>
+    <p class="subtitle">AIR TO AIR REFUELLING COMBINED TASK MESSAGE</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE AARCTM IS USED TO TASK TANKER MISSIONS AND THOSE MISSIONS SUPPORTED BY AIR TO AIR REFUELLING.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">24 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSNID-1.0.html">MSNID</a></td><td>6</td><td>MISSION IDENTIFIER</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TASK-1.0.html">TASK</a></td><td>7</td><td>TASK</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/CPMA-1.0.html">CPMA</a></td><td>12</td><td>CONTROL POINT MARKER</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TKRDVU-1.0.html">TKRDVU</a></td><td>13</td><td>TANKER RENDEZVOUS</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TARPOS-1.0.html">TARPOS</a></td><td>14</td><td>TARGET POSITION</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/MAP-1.0.html">MAP</a></td><td>15</td><td>MAP DATA</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/FYFCE-1.0.html">FYFCE</a></td><td>16</td><td>FRIENDLY FORCES</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/FYPOS-1.0.html">FYPOS</a></td><td>17</td><td>FRIENDLY FORCES POSITION</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ISR-1.0.html">ISR</a></td><td>18</td><td>IDENTIFICATION SAFETY RANGE</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/RDVU-1.0.html">RDVU</a></td><td>19</td><td>RENDEZVOUS INFORMATION</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/IFF-1.0.html">IFF</a></td><td>20</td><td>IFF OR SIF SETTING</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/TYCON-1.0.html">TYCON</a></td><td>21</td><td>TYPE OF CONTROL</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EMCON-1.0.html">EMCON</a></td><td>22</td><td>EMISSION CONTROL INFORMATION</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/COMMS-1.0.html">COMMS</a></td><td>23</td><td>COMMUNICATIONS</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/CODES-1.0.html">CODES</a></td><td>24</td><td>CODES, CRYPTO AND AUTHENTICATION</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ORDN-1.0.html">ORDN</a></td><td>25</td><td>ORDNANCE</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/IMINT-1.0.html">IMINT</a></td><td>26</td><td>IMAGERY INTELLIGENCE</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>27</td><td>IMAGERY INTELLIGENCE DETAILS</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/AKNLDG-1.0.html">AKNLDG</a></td><td>28</td><td>ACKNOWLEDGE</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">TASKED FORCE DETAILS SEGMENT</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/FORCE-1.0.html">FORCE</a></td><td>8</td><td>FORCE TASKED</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ACCS-1.0.html">ACCS</a></td><td>9</td><td>AIRCRAFT CALLSIGN</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TIMESPEC-1.0.html">TIMESPEC</a></td><td>10</td><td>MISSION TIMEFRAME</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/AROUTE-1.0.html">AROUTE</a></td><td>11</td><td>AIR ROUTE</td></tr></tbody></table></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>F003</dd>
+      <dt>Related documents</dt><dd><ul><li>AJP-3.3</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (AIR) AIR OPERATIONS WORKING GROUP (AOWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/AARCTM%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

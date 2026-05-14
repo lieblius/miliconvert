@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROTFREQ · Air Mission Protected Frequencies</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/PROTFREQ 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>PROTFREQ</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">AIR MISSION PROTECTED FREQUENCIES</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">PROTFREQ</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-11</td><td class="name"><a href="#field-1">FREQUENCY OF EMISSION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-7</td><td class="name"><a href="#field-2">FREQUENCY FUNCTIONAL USE TYPE</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">PROTFREQ<span class="slash">/</span>EMFREQ:46586.33PPS<span class="slash">/</span>INTRCPT<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>FREQUENCY OF EMISSION</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-11</span></header><p class="field-summary">THE FREQUENCY OF PROTECTED EMISSION DESCRIBED AS ONE OF THE FOLLOWING.</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">FREQUENCY OF EMISSION <span class="code">EMFREQ</span></span><p class="sub-desc">ENTER <code>"EMFREQ:"</code>, FOLLOWED BY THE FREQUENCY OF THE PROTECTED EMISSION, FOR EXAMPLE <code>"EMFREQ:46586.33PPS"</code> See table <a href="../ffirn/2493-1.0.html"><b>2493</b></a> which is a composite</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">ELECTRONIC ATTACK SIGNAL FREQUENCY <span class="code">FREQ</span></span><p class="sub-desc">ENTER <code>"FREQ:"</code>, FOLLOWED BY THE ELECTRONIC ATTACK SIGNAL FREQUENCY, FOR EXAMPLE: <code>"FREQ:892.70MHZ"</code>. See table <a href="../ffirn/2383-1.0.html"><b>2383</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>FREQUENCY FUNCTIONAL USE TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-7</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">FREQUENCY FUNCTIONAL USE TYPE</span><p class="sub-desc">ENTER THE FREQUENCY FUNCTIONAL USE TYPE, FOR EXAMPLE: <code>"INTRCPT"</code>. See table <a href="../ffirn/1135-1.0.html#fudn-60"><b>1135/60</b></a> which contains a list of data items and associated data codes</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>AIRSUPREQ</td><td class="code">F091</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/PROTFREQ%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

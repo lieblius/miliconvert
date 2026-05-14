@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WPNCNTL · Weapon Control Instructions</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/WPNCNTL 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>WPNCNTL</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">WEAPON CONTROL INSTRUCTIONS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">WPNCNTL</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-38</td><td class="name"><a href="#field-1">AREA NAME</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-7</td><td class="name"><a href="#field-2">DAY-TIME START</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-7</td><td class="name"><a href="#field-3">DAY-TIME STOP</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-68</td><td class="name"><a href="#field-4">AREA WEAPON CONTROL INFO</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-68</td><td class="name"><a href="#field-5">WEAPON CONTROL ANCILLARY INFORMATION</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">WPNCNTL<span class="slash">/</span>RED FOUR<span class="slash">/</span>221200Z<span class="slash">/</span>231200Z<span class="slash">/</span>AC:THREAT BROADCAST<span class="slash">/</span>THREAT BROADCAST IS</span>
+<span class="row">FOR COMAO 1 AND 3<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>AREA NAME</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-38</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">AREA NAME</span><p class="sub-desc">ENTER THE WEAPONS CONTROL AREA NAME, FOR EXAMPLE: <code>"RED FOUR"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-69"><b>1022/69</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>DAY-TIME START</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-7</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">DAY-TIME START</span><p class="sub-desc">ENTER THE START DAY-TIME FOR THE WEAPONS CONTROL AREA, FOR EXAMPLE: <code>"221200Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>DAY-TIME STOP</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-7</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">DAY-TIME STOP</span><p class="sub-desc">ENTER THE STOP DAY-TIME FOR THE WEAPONS CONTROL AREA, FOR EXAMPLE: <code>"231200Z"</code>. See table <a href="../ffirn/2000-1.0.html"><b>2000</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>AREA WEAPON CONTROL INFO</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-68</span></header><p class="field-summary">PROVIDES THE DETAILS OF THE WEAPONS CONTROL REQUIRED WITHIN AN INDIVUAL AREA FOR BOTH AIRCRAFT AND SAW ASSETS.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">AREA WEAPON CONTROL SAW <span class="code">SAW</span></span><p class="sub-desc">ENTER <code>"SAW:"</code> FOLLOWED BY THE DETAILS OF THE TACTICAL CONTROL REQUIRED FOR ANY SAW UNIT OPERATING WITHIN THE AREA, FOR EXAMPLE: "SAW:PROVIDE TACTICAL CONTROL FOR SAW MISSION NUMBER ABT A 1101". See table <a href="../ffirn/1407-1.0.html#fudn-33"><b>1407/33</b></a> which is an instructive entry</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">AREA WEAPON CONTROL AIRCRAFT <span class="code">AC</span></span><p class="sub-desc">ENTER <code>"AC:"</code> FOLLOWED BY THE TYPE OF AIRCRAFT CONTROL REQUIRED WITHIN THE AREA, FOR EXAMPLE: <code>"AC:THREAT BROADCAST"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-55"><b>1022/55</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>WEAPON CONTROL ANCILLARY INFORMATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-68</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">WEAPON CONTROL ANCILLARY INFORMATION</span><p class="sub-desc">ENTER ANCILLARY INFORMATION RELATING TO A PARTICULAR REQUIREMENT FOR WEAPON CONTROL, FOR EXAMPLE: "THREAT BROADCAST IS FOR COMAO 1 AND 3". See table <a href="../ffirn/1357-1.0.html#fudn-35"><b>1357/35</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>ATO</td><td class="code">F058</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/WPNCNTL%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

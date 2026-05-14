@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAX · Air Transport Passenger Information</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/PAX 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>PAX</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">AIR TRANSPORT PASSENGER INFORMATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">PAX</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-4</td><td class="name"><a href="#field-1">NUMBER OF PASSENGERS</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-11</td><td class="name"><a href="#field-2">PASSENGER WEIGHT</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-22</td><td class="name"><a href="#field-3">POINT OF EMBARKATION</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-22</td><td class="name"><a href="#field-4">POINT OF DEBARKATION</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">7-7</td><td class="name"><a href="#field-5">PREFERRED AIR PASSENGER DELIVERY METHOD</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-1</td><td class="name"><a href="#field-6">AIRFIELD RESTRICTIONS INDICATOR</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-7">NUMBER OF HELICOPTER LANDING POINTS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">PAX<span class="slash">/</span>75<span class="slash">/</span>5575.5KG<span class="slash">/</span>ICAO:KADW<span class="slash">/</span>4520.3500N-02126.1500E<span class="slash">/</span>PARALOW<span class="slash">/</span>N<span class="slash">/</span>1<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>NUMBER OF PASSENGERS</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-4</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">NUMBER OF PASSENGERS</span><p class="sub-desc">ENTER THE NUMBER OF PASSENGERS (0 THROUGH 9999), FOR EXAMPLE: <code>"75"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-88"><b>1044/88</b></a> a range [1 through 9999]</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>PASSENGER WEIGHT</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-11</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">PASSENGER WEIGHT</span><p class="sub-desc">ENTER THE ESTIMATED WEIGHT OF THE PASSENGERS INCLUDING BAGGAGE AND EQUIPMENT. ENTER THE CONTEXT QUANTITY, ONE DECIMAL POINT PERMITTED (1 THROUGH 999999.9), FOR EXAMPLE: <code>"5575.5KG"</code>. IF PASSENGERS CARRY MORE THAN TWO PIECES OF LUGGAGE, EXPLAIN IN SUBSEQUENT AMPN SET. See table <a href="../ffirn/2185-1.0.html"><b>2185</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>POINT OF EMBARKATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-22</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OF THE POINT OF EMBARKATION.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-3c"><span class="sub-id">3C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-3d"><span class="sub-id">3D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-3e"><span class="sub-id">3E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-3f"><span class="sub-id">3F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-3g"><span class="sub-id">3G</span><span class="sub-name">GEOGRAPHIC POSITION, GEOREF, CENTIMINUTE <span class="code">GEO</span></span><p class="sub-desc">ENTER <code>"GEO:"</code> FOLLOWED BY THE GEOGRAPHIC POSITION, CENTIMINUTE, FOR EXAMPLE: <code>"GEO:KQAA24151224"</code>. See table <a href="../ffirn/2018-1.0.html"><b>2018</b></a> which is a composite</p></div><div class="subfield" id="field-3h"><span class="sub-id">3H</span><span class="sub-name">ICAO LOCATION INDICATOR <span class="code">ICAO</span></span><p class="sub-desc">ENTER <code>"ICAO:"</code> FOLLOWED BY THE ICAO LOCATION INDICATOR, FOR EXAMPLE: <code>"ICAO:KADW"</code>. See table <a href="../ffirn/1125-1.0.html#fudn-1"><b>1125/1</b></a> which is an instructive entry</p></div><div class="subfield" id="field-3i"><span class="sub-id">3I</span><span class="sub-name">LOCATION OR POSITION NAME <span class="code">LOC</span></span><p class="sub-desc">ENTER <code>"LOC:"</code> FOLLOWED BY THE EMBARKATION POSITION NAME, FOR EXAMPLE: <code>"LOC:SEMBACH"</code>. IF THE POINT OF EMBARKATION IS AN UNLISTED AIRFIELD, FIELD DATA DESCRIBED IN STANAG 3570 AND STANAG 3601 ARE TO BE PROVIDED IN A SUBSEQUENT AMPN SET. See table <a href="../ffirn/1022-1.0.html#fudn-6"><b>1022/6</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>POINT OF DEBARKATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-22</span></header><p class="field-summary">THE GEOGRAPHICAL LOCATION OF THE POINT OF DEBARKATION.</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-4b"><span class="sub-id">4B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-4c"><span class="sub-id">4C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-4d"><span class="sub-id">4D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-4e"><span class="sub-id">4E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-4f"><span class="sub-id">4F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-4g"><span class="sub-id">4G</span><span class="sub-name">GEOGRAPHIC POSITION, GEOREF, CENTIMINUTE <span class="code">GEO</span></span><p class="sub-desc">ENTER <code>"GEO:"</code> FOLLOWED BY THE GEOGRAPHIC POSITION, CENTIMINUTE, FOR EXAMPLE: <code>"GEO:KQAA24151224"</code>.GEOGRAPHIC POSITION, CENTIMINUTE, FOR EXAMPLE: <code>"KQAA24151224"</code>. See table <a href="../ffirn/2018-1.0.html"><b>2018</b></a> which is a composite</p></div><div class="subfield" id="field-4h"><span class="sub-id">4H</span><span class="sub-name">ICAO LOCATION INDICATOR <span class="code">ICAO</span></span><p class="sub-desc">ENTER <code>"ICAO:"</code> FOLLOWED BY THE ICAO LOCATION INDICATOR, FOR EXAMPLE: <code>"ICAO:KADW"</code>. See table <a href="../ffirn/1125-1.0.html#fudn-1"><b>1125/1</b></a> which is an instructive entry</p></div><div class="subfield" id="field-4i"><span class="sub-id">4I</span><span class="sub-name">LOCATION OR POSITION NAME <span class="code">LOC</span></span><p class="sub-desc">ENTER <code>"LOC:"</code> FOLLOWED BY THE EMBARKATION POSITION NAME, FOR EXAMPLE: <code>"LOC:SEMBACH"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-6"><b>1022/6</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>PREFERRED AIR PASSENGER DELIVERY METHOD</h3><span class="field-meta"><span class="chip chip-m">M</span> 7-7</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">PREFERRED AIR PASSENGER DELIVERY METHOD</span><p class="sub-desc">ENTER THE DATA CODE FOR PREFERRED DELIVERY METHOD. ENTER THE DELIVERY METHOD FOLLOWED BY THE HEIGHT BAND, FOR EXAMPLE: <code>"LANDNRQ"</code>. IF ENTRY IN THIS FLD IS PARA, PARF, OR PARG, STATE TYPE OF PARACHUTE TO BE USED IN A SUBSEQUENT AMPN SET. See table <a href="../ffirn/2184-1.0.html"><b>2184</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>AIRFIELD RESTRICTIONS INDICATOR</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-1</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">AIRFIELD RESTRICTIONS INDICATOR</span><p class="sub-desc">ENTER THE DATA CODE THAT INDICATES IF AIRFIELD RESTRICTIONS EXISTS, FOR EXAMPLE: <code>"YES"</code>. See table <a href="../ffirn/1359-1.0.html#fudn-3"><b>1359/3</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>NUMBER OF HELICOPTER LANDING POINTS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">NUMBER OF HELICOPTER LANDING POINTS</span><p class="sub-desc">IF REQUESTING HELICOPTER SUPPORT, ENTER THE NUMBER (1 THROUGH 99) OF HELICOPTER LANDING POINTS WITHIN A LANDING SECTOR, FOR EXAMPLE: <code>"5"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-156"><b>1044/156</b></a> a range [1 through 99]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>NARAT</td><td class="code">J030</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/PAX%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

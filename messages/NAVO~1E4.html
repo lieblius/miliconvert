@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAVOPDEF · Naval Operational Defect</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/NAVO~1E4.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>NAVOPDEF</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">N004</span></div>
+    </div>
+    <p class="subtitle">NAVAL OPERATIONAL DEFECT</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE NAVOPDEF IS USED TO INFORM THE CHAIN OF COMMAND OF RESTRICTIONS ON THE OPERATIONAL CAPABILITY OF UNITS OF THE FLEET, THE SHIP&#x27;S INTENTIONS FOR REPAIR AND TO INITIATE REPAIR ASSISTANCE OR ADVICE AS APPROPRIATE.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">21 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/OPDEF-1.0.html">OPDEF</a></td><td>5</td><td>MARITIME OPERATIONAL DEFECT</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/OPDEFDET-1.0.html">OPDEFDET</a></td><td>6</td><td>OPDEF DETAILS</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>7</td><td>EFFECT ON OPERATIONAL CAPABILITY</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/DEFEQUIP-1.0.html">DEFEQUIP</a></td><td>8</td><td>DEFECTIVE EQUIPMENT</td></tr>
+<tr><td></td><td></td><td>ü</td><td>C</td><td class="setid"><a class="set-link" href="../sets/DEFPART-1.0.html">DEFPART</a></td><td>9</td><td>DEFECTIVE PART</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>10</td><td>DESCRIPTION OF DEFECT</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/REPAIR-1.0.html">REPAIR</a></td><td>11</td><td>ESTIMATED TIME TO REPAIR</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>12</td><td>REPAIR PROPOSAL</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>13</td><td>REPAIR CONSTRAINTS</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/ASISTREQ-1.0.html">ASISTREQ</a></td><td>14</td><td>ASSISTANCE REQUIRED</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>15</td><td>DETAILS OF ASSISTANCE REQUIRED</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/STOREDEM-1.0.html">STOREDEM</a></td><td>16</td><td>STORES DEMANDED</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>17</td><td>STORES DETAILS</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/SPECRQMT-1.0.html">SPECRQMT</a></td><td>18</td><td>SPECIAL REQUIREMENTS</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>19</td><td>SECURITY IMPLICATIONS</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>20</td><td>TEST-TRIAL REQUIREMENTS</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/POCDATA-1.0.html">POCDATA</a></td><td>21</td><td>POINT OF CONTACT</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>N004</dd>
+      <dt>Related documents</dt><dd><ul><li>ATP-1</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (NAVY) MARITIME OPERATIONS WORKING GROUP (MAROPS WG)</dd>
+      <dt>Notes</dt><dd>STRUCTURED LANGUAGE/NOTATION ENSURES THAT FOR AN INITIAL OPDEF MESSAGE THE FOLLOWING SETS ARE MANDATORY:OPDEFDET, DEFEQUIP, DEFPART, GENTEXT (DESCRIPTION OF DEFECT), REPAIR, GENTEXT (REPAIR PROPOSAL), ASISTREQ, STOREDEM.GENTEXT SETS THAT IMMEDIATELY FOLLOW THE OPDEFDET, ASISTREQ, STOREDEM SETS ARE ASSOCIATED WITH THE PRECEDING SET AND MAY ONLY BE COMPLETED IF THAT SET IS INCLUDED IN THE MESSAGE.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/NAVO~1E4.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

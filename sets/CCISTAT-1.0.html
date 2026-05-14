@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCISTAT · Command, Control And Information System Status</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/CCISTAT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>CCISTAT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">COMMAND, CONTROL AND INFORMATION SYSTEM STATUS</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">CCISTAT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-4</td><td class="name"><a href="#field-1">STAGE OF CONFIRMATION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-7</td><td class="name"><a href="#field-2">COMMUNICATIONS SYSTEM TYPE</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-10</td><td class="name"><a href="#field-3">COMMUNICATIONS NET DESIGNATOR</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-4">STATUS OF SYSTEM</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-6</td><td class="name"><a href="#field-5">NATO SECURITY CLASSIFICATION, ABBREVIATED</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">6-15</td><td class="name"><a href="#field-6">SPECIAL HANDLING MARKINGS</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-10</td><td class="name"><a href="#field-7">SECURITY SYSTEM TYPE</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-8">STATUS OF SECURITY SYSTEM</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-4</td><td class="name"><a href="#field-9">TYPE OF SUBSCRIBER</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-10">QUANTITY OF SUBSCRIBERS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">CCISTAT<span class="slash">/</span>ESTD<span class="slash">/</span>SATCOM<span class="slash">/</span>RITA.VERS2<span class="slash">/</span>IRUPT<span class="slash">/</span>NR<span class="slash">/</span>CRYPTO SECURITY<span class="slash">/</span>ON LINE CAM<span class="slash">/</span>NOPS<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>STAGE OF CONFIRMATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-4</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">STAGE OF CONFIRMATION</span><p class="sub-desc">ENTER AN INDICATOR TO DESCRIBE THE NATURE OF INFORMATION THAT FOLLOWS, FOR EXAMPLE: <code>"ESTD"</code>. See table <a href="../ffirn/1268-1.0.html#fudn-1"><b>1268/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>COMMUNICATIONS SYSTEM TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-7</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">COMMUNICATIONS SYSTEM TYPE</span><p class="sub-desc">ENTER AN INDICATOR SPECIFYING THE TYPE OF COMMUNICATIONS SYSTEM, FOR EXAMPLE: <code>"SATCOM"</code>. See table <a href="../ffirn/1278-1.0.html#fudn-1"><b>1278/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>COMMUNICATIONS NET DESIGNATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-10</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">COMMUNICATIONS NET DESIGNATOR</span><p class="sub-desc">ENTER AN INDICATOR SPECIFYING THE COMMUNICATIONS NET DESIGNATOR, FOR EXAMPLE: <code>"RITA.VERS2"</code>. See table <a href="../ffirn/1305-1.0.html#fudn-1"><b>1305/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>STATUS OF SYSTEM</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">STATUS OF SYSTEM</span><p class="sub-desc">ENTER AN INDICATOR SPECIFYING THE STATUS OF THE COMMUNICATIONS SYSTEM, FOR EXAMPLE: <code>"IRUPT"</code>. See table <a href="../ffirn/1236-1.0.html#fudn-5"><b>1236/5</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>NATO SECURITY CLASSIFICATION, ABBREVIATED</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-6</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">NATO SECURITY CLASSIFICATION, ABBREVIATED</span><p class="sub-desc">ENTER AN INDICATOR SPECIFYING THE LEVEL OF NATO SECURITY CLASSIFICATION, ABBREVIATED, FOR EXAMPLE: <code>"NR"</code>. See table <a href="../ffirn/1288-1.0.html#fudn-2"><b>1288/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>SPECIAL HANDLING MARKINGS</h3><span class="field-meta"><span class="chip chip-m">M</span> 6-15</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">SPECIAL HANDLING MARKINGS</span><p class="sub-desc">ENTER AN INDICATOR SPECIFYING THE SPECIAL HANDLING MARKINGS, FOR EXAMPLE: <code>"CRYPTO SECURITY"</code>. See table <a href="../ffirn/1101-1.0.html#fudn-2"><b>1101/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>SECURITY SYSTEM TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-10</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">SECURITY SYSTEM TYPE</span><p class="sub-desc">ENTER THE SECURITY SYSTEM TYPE (AS A LITERAL), FOR EXAMPLE: <code>"ON LINE CAM"</code>. See table <a href="../ffirn/1277-1.0.html#fudn-1"><b>1277/1</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>STATUS OF SECURITY SYSTEM</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">STATUS OF SECURITY SYSTEM</span><p class="sub-desc">ENTER AN INDICATOR SPECIFYING THE STATUS OF SECURITY SYSTEM, FOR EXAMPLE: <code>"NOPS"</code>. See table <a href="../ffirn/1236-1.0.html#fudn-6"><b>1236/6</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>TYPE OF SUBSCRIBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-4</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">TYPE OF SUBSCRIBER</span><p class="sub-desc">ENTER AN INDICATOR SPECIFYING THE TYPE OF SUBSCRIBER, FOR EXAMPLE: <code>"PERM"</code>, REPEATING AS NECESSARY. See table <a href="../ffirn/1274-1.0.html#fudn-1"><b>1274/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>QUANTITY OF SUBSCRIBERS</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">QUANTITY OF SUBSCRIBERS</span><p class="sub-desc">ENTER AN INDICATOR SPECIFYING THE QUANTITY OF SUBSCRIBERS, FOR EXAMPLE: <code>"450"</code>, REPEATING AS NECESSARY. See table <a href="../ffirn/1044-1.0.html#fudn-105"><b>1044/105</b></a> a range [0 through 999]</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>CCISSTATREP</td><td class="code">A021</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/CCISTAT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

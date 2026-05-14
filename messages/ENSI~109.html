@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ENSITREP · Enemy Land Forces Situation Report</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/ENSI~109.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>ENSITREP</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">A026</span></div>
+    </div>
+    <p class="subtitle">ENEMY LAND FORCES SITUATION REPORT</p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE ENSITREP IS USED TO REPORT AND INFORM ON THE ENEMY FORCES SITUATION, TO INCLUDE: LOCATIONS, ACTIVITIES, BOUNDARIES, STATUS, ORDER OF BATTLE (ORBAT) AND SUBORDINATION OF UNITS/FORMATIONS.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">9 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/DTG-1.0.html">DTG</a></td><td>6</td><td>DATE-TIME GROUP</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ORGIDDFT-1.0.html">ORGIDDFT</a></td><td>7</td><td>ORGANIZATION DESIGNATOR OF DRAFTER/RELEASER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/MAPNOGD-1.0.html">MAPNOGD</a></td><td>8</td><td>MAP DATA WITHOUT GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/GENTEXT-1.0.html">GENTEXT</a></td><td>32</td><td>COMMANDERS ASSESSMENT</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">ENEMY UNIT SEGMENT</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/CMDRELI-1.0.html">CMDRELI</a></td><td>9</td><td>COMMAND RELATIONSHIP INDICATOR</td></tr><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/EORGID-1.0.html">EORGID</a></td><td>10</td><td>ENEMY ORGANIZATION DESIGNATOR</td></tr><tr><td>1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/ESUBORD-1.0.html">ESUBORD</a></td><td>11</td><td>ENEMY SUBORDINATION</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/1FWPNS-1.0.html">1FWPNS</a></td><td>12</td><td>FORCE WEAPONS</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/1AMMOH-1.0.html">1AMMOH</a></td><td>13</td><td>AMMUNITION ON HAND</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/2SHORAD-1.0.html">2SHORAD</a></td><td>14</td><td>SHORT RANGE AIR DEFENCE SYSTEMS AND AMMUNITION</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/1POL-1.0.html">1POL</a></td><td>15</td><td>PETROLEUM PRODUCTS</td></tr><tr><td>1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/EMAT-1.0.html">EMAT</a></td><td>16</td><td>ENEMY MATERIEL</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EORGSTAT-1.0.html">EORGSTAT</a></td><td>17</td><td>VERIFIED ENEMY ECHELON OF FORCE</td></tr><tr><td>1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/INFOEVAL-1.0.html">INFOEVAL</a></td><td>18</td><td>INFORMATION EVALUATION</td></tr><tr><td>1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/ORGIDSCE-1.0.html">ORGIDSCE</a></td><td>19</td><td>ORGANIZATION DESIGNATOR OF INFORMATION SOURCE</td></tr></tbody></table><details class="msg-segment" data-depth="1" open><summary><span class="seg-path">[1.1.1]</span><span class="seg-name">ENEMY UNIT DETAILS SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/LOCATION-1.0.html">LOCATION</a></td><td>20</td><td>GEOGRAPHIC LOCATION</td></tr><tr><td>1.1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/LOCAMPN-1.0.html">LOCAMPN</a></td><td>21</td><td>LOCATION AMPLIFICATION</td></tr></tbody></table><details class="msg-segment" data-depth="2" open><summary><span class="seg-path">[1.1.1.1]</span><span class="seg-name">ENEMY ACTIVITY SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ACTIVITY-1.0.html">ACTIVITY</a></td><td>22</td><td>ACTIVITY</td></tr><tr><td>1.1.1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/DRCTN-1.0.html">DRCTN</a></td><td>23</td><td>DIRECTION</td></tr><tr><td>1.1.1.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/INFOEVAL-1.0.html">INFOEVAL</a></td><td>26</td><td>INFORMATION EVALUATION</td></tr><tr><td>1.1.1.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/ORGIDSCE-1.0.html">ORGIDSCE</a></td><td>27</td><td>ORGANIZATION DESIGNATOR OF INFORMATION SOURCE</td></tr></tbody></table><details class="msg-segment" data-depth="3" open><summary><span class="seg-path">[1.1.1.1.1]</span><span class="seg-name">OWN FORCE AFFECTED UNIT SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ORGIDAFU-1.0.html">ORGIDAFU</a></td><td>24</td><td>ORGANIZATION DESIGNATOR OF OWN AFFECTED UNIT</td></tr><tr><td>1.1.1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ATKTYPE-1.0.html">ATKTYPE</a></td><td>25</td><td>ATTACK TYPE</td></tr></tbody></table></div></details></div></details></div></details></div></details><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[2.1]</span><span class="seg-name">GEOGRAPHICAL LOCATION ENEMY INFORMATION SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>2.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/LOCNF-1.0.html">LOCNF</a></td><td>28</td><td>LOCATION AND NEAREST FEATURE</td></tr><tr><td>2.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/EORGBDRY-1.0.html">EORGBDRY</a></td><td>29</td><td>ENEMY ORGANIZATIONAL BOUNDARY</td></tr><tr><td>2.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/INFOEVAL-1.0.html">INFOEVAL</a></td><td>30</td><td>INFORMATION EVALUATION</td></tr><tr><td>2.1</td><td></td><td></td><td>C</td><td class="setid"><a class="set-link" href="../sets/ORGIDSCE-1.0.html">ORGIDSCE</a></td><td>31</td><td>ORGANIZATION DESIGNATOR OF INFORMATION SOURCE</td></tr></tbody></table></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>A026</dd>
+      <dt>Related documents</dt><dd><ul><li>STANAG 2022</li><li>STANAG 2434</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (ARMY) LAND OPERATIONS WORKING GROUP (LOWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/ENSI~109.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

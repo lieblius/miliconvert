@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PTRCPLOT · Position Trace Plot</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/PTRCPLOT 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>PTRCPLOT</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">POSITION TRACE PLOT</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">PTRCPLOT</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">12-22</td><td class="name"><a href="#field-1">RECONNAISSANCE MISSION LOCATION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-20</td><td class="name"><a href="#field-2">TARGET POSITION</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-22</td><td class="name"><a href="#field-3">AREA DESCRIPTION</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">5-13</td><td class="name"><a href="#field-4">TARGET ELEVATION</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-6</td><td class="name"><a href="#field-5">GEODETIC DATUM</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">12-22</td><td class="name"><a href="#field-6">TRACE POINT</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">PTRCPLOT<span class="slash">/</span>4520.3500N-02126.1500E<span class="slash">/</span>NAME:HAMBURGER<span class="slash">/</span>CIRC:3NM<span class="slash">/</span>-90FTMSL</span>
+<span class="row"><span class="slash">/</span>WGE<span class="slash">/</span>4610.3500N-03215.1600E<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>RECONNAISSANCE MISSION LOCATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 12-22</span></header><p class="field-summary">THE GEOGRAPHIC LOCATION OF THE POSITION TRACE PLOT.</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>TARGET POSITION</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-20</span></header><p class="field-summary">IF USED, PROVIDES THE POSITION WHERE THE TARGET IS SITUATED EITHER BY ITS NAME OR BY ITS GEOGRAPHICAL COORDINATES.</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">TARGET POSITION NAME <span class="code">NAME</span></span><p class="sub-desc">ENTER <code>"NAME:"</code> FOLLOWED BY THE TARGET POSITION NAME, FOR EXAMPLE: <code>"NAME:HAMBURGER"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-81"><b>1022/81</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">TARGET POSITION IDENTIFIER <span class="code">ID</span></span><p class="sub-desc">ENTER <code>"ID:"</code> FOLLOWED BY THE UNIQUE IDENTIFIER OF THE TARGET, FOR EXAMPLE: <code>"ID:B1234F12345"</code>. See table <a href="../ffirn/1416-1.0.html#fudn-2"><b>1416/2</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>AREA DESCRIPTION</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-22</span></header><p class="field-summary">IF USED, PROVIDES THE GEOMETRIC DETAILS OF THE AREA OF RECONNAISSANCE.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">RADIUS, IN, FT, YD, KF, SM, NM, MM, CM, M, KM, HM <span class="code">CIRC</span></span><p class="sub-desc">ENTER <code>"CIRC:"</code> FOLLOWED BY THE RADIUS OF THE CIRCLE AROUND THE LOCATION BEING REPORTED IN FIELD 1, FOR EXAMPLE: <code>"CIRC:3NM"</code>. See table <a href="../ffirn/2490-1.0.html"><b>2490</b></a> which is a composite</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">WIDTH, IN, FT, YD, KF, SM, NM, MM, CM, M, KM, HM <span class="code">WDTH</span></span><p class="sub-desc">ENTER <code>"WDTH:"</code> FOLLOWED BY THE LINEAR DISTANCE FROM SIDE TO SIDE OF A LINEAR TARGET, SUCH AS AN HIGHWAY, A RIVER OR A RUNWAY, FOR EXAMPLE: <code>"WDTH:100YD"</code>. See table <a href="../ffirn/2491-1.0.html"><b>2491</b></a> which is a composite</p></div><div class="subfield" id="field-3c"><span class="sub-id">3C</span><span class="sub-name">ELLIPTICAL AREA, DIMENSIONS AND MAJOR AXIS ORIENTATION <span class="code">ELL</span></span><p class="sub-desc">ENTER <code>"ELL:"</code> FOLLOWED BY THE DIMENSIONS AND ORIENTATION WHICH DESIGNATE AN ELLIPTICAL AREA AROUND THE LOCATION REPORTED IN FIELD 1, FOR EXAMPLE: <code>"ELL:2000YD-1000YD-135.5"</code>. See table <a href="../ffirn/2494-1.0.html"><b>2494</b></a> which is a composite</p></div><div class="subfield" id="field-3d"><span class="sub-id">3D</span><span class="sub-name">SECTOR GEOMETRY WITH OUTER RANGE <span class="code">SECTO</span></span><p class="sub-desc">ENTER <code>"SECTO:"</code> FOLLOWED BY SECTOR GEOMETRY OF THE RECONNAISSANCE AREA USING AN OUTER RANGE, FOR EXAMPLE: <code>"SECTO:180240T27NM"</code>. See table <a href="../ffirn/2526-1.0.html"><b>2526</b></a> which is a composite</p></div><div class="subfield" id="field-3e"><span class="sub-id">3E</span><span class="sub-name">SECTOR GEOMETRY WITH INNER AND OUTER RANGE <span class="code">SECTIO</span></span><p class="sub-desc">ENTER <code>"SECTIO:"</code> FOLLOWED BY THE SECTOR GEOMETRY OF THE RECONNAISSANCE AREA USING AN INNER AND OUTER RANGE, FOR EXAMPLE: <code>"SECTIO:058190T45-60NM"</code>. See table <a href="../ffirn/2527-1.0.html"><b>2527</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>TARGET ELEVATION</h3><span class="field-meta"><span class="chip chip-o">O</span> 5-13</span></header><p class="field-summary">IF USED, PROVIDES THE TARGET ELEVATION EITHER ABOVE MEAN SEA LEVEL (MSL) OR ABOVE THE REFERENC ELLIPSOID (HAE).</p><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">TARGET ELEVATION</span><p class="sub-desc">ENTER THE ELEVATION OF THE TARGET MEASURED ABOVE OR BELOW THE MEAN SEA LEVEL OR ABOVE THE REFERNCE ELLIPSOID, FOR EXAMPLE: <code>"-90FTMSL"</code>. See table <a href="../ffirn/2492-1.0.html"><b>2492</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>GEODETIC DATUM</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-6</span></header><p class="field-summary">IF USED, PROVIDES THE GEODATIC DATUM CONCERNING THE TARGET.</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">GEODETIC DATUM</span><p class="sub-desc">IF THE DEFAULT GEODETIC DATUM SPECIFIED IN THE BEGINNING OF THE MESSAGE DOES NOT APPLY TO THE LOCATION OF THE TARGET, ENTER THE CORRECT GEODATUM, FOR EXAMPLE: <code>"WGE"</code>. See table <a href="../ffirn/1195-1.0.html#fudn-1"><b>1195/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>TRACE POINT</h3><span class="field-meta"><span class="chip chip-o">O</span> 12-22</span></header><p class="field-summary">PROVIDES THE GEOGRAPHIC LOCATION OF THE TARGET.</p><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-6b"><span class="sub-id">6B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>FIELD 6 IDENTIFIES THE POINTS TO DEFINE A CORRIDOR OR AN IRREGULARLY SHAPED RECONNAISSANCE AREA.</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>AIRSUPREQ</td><td class="code">F091</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ATO</td><td class="code">F058</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/PTRCPLOT%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

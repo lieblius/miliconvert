@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MRL · Maritime Rear Link</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/MRL 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>MRL</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">MARITIME REAR LINK</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">MRL</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-1">REAR LINK BASE NAME OR UNIT</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-2">UNIT</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-3">MARITIME REAR LINK DESIGNATOR</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">6-15</td><td class="name"><a href="#field-4">CRYPTO KEYING MATERIAL</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">10-10</td><td class="name"><a href="#field-5">DAY-TIME AND MONTH OF START</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">10-10</td><td class="name"><a href="#field-6">DAY-TIME AND MONTH OF STOP</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">MRL<span class="slash">/</span>UKNAVCAMS<span class="slash">/</span>HERMIDE<span class="slash">/</span>8B<span class="slash">/</span>AMSK1152BA<span class="slash">/</span>230900ZJUL<span class="slash">/</span>261800ZJUL<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>REAR LINK BASE NAME OR UNIT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><p class="field-summary">ENTER THE BASE OR UNIT THAT WILL SERVE AS THE REAR LINK (FOR THE UNIT IN FIELD 2) AS FOLLOWS:</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">BASE NAME <span class="code">BASE</span></span><p class="sub-desc">ENTER <code>"BASE:"</code> FOLLOWED BY THE NAME OF THE BASE, FOR EXAMPLE: <code>"UKNAVCAMS"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-104"><b>1022/104</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">UNIT</span><p class="sub-desc">ENTER THE NAME OF THE UNIT, FOR EXAMPLE: <code>"ARK ROYAL"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-57"><b>1022/57</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>UNIT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">UNIT</span><p class="sub-desc">ENTER THE NAME OF THE UNIT FOR WHICH THE REAR LINK IS BEING ESTABLISHED, FOR EXAMPLE: <code>"HERMIDE"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-57"><b>1022/57</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>MARITIME REAR LINK DESIGNATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">MARITIME REAR LINK DESIGNATOR</span><p class="sub-desc">ENTER THE MARITIME REAR LINK DESIGNATOR AS 1 TO 3 ALPHANUMERICS, FOR EXAMPLE: <code>"8B"</code>. See table <a href="../ffirn/1305-1.0.html#fudn-3"><b>1305/3</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>CRYPTO KEYING MATERIAL</h3><span class="field-meta"><span class="chip chip-m">M</span> 6-15</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">CRYPTO KEYING MATERIAL</span><p class="sub-desc">ENTER THE EFFECTIVE EDITION OF THE KEYING MATERIAL TO BE USED ON THIS LINK, FOR EXAMPLE: <code>"AMSK1152BA"</code>. See table <a href="../ffirn/1078-1.0.html#fudn-4"><b>1078/4</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>DAY-TIME AND MONTH OF START</h3><span class="field-meta"><span class="chip chip-m">M</span> 10-10</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">DAY-TIME AND MONTH OF START</span><p class="sub-desc">ENTER THE DATE-TIME AND MONTH THAT THE REAR LINK IS TO BE OPERATIONAL, FOR EXAMPLE: <code>"230900ZJUL"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>DAY-TIME AND MONTH OF STOP</h3><span class="field-meta"><span class="chip chip-m">M</span> 10-10</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">DAY-TIME AND MONTH OF STOP</span><p class="sub-desc">ENTER THE DATE-TIME AND MONTH THAT THE REAR LINK IS NO LONGER REQUIRED TO BE OPERATIONAL, FOR EXAMPLE: <code>"261800ZJUL"</code>. See table <a href="../ffirn/2030-1.0.html"><b>2030</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>MARITIME REAR LINK IS ALSO REFERRED TO AS FULL PERIOD TERMINATION.</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK COMMS</td><td class="code">N067</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/MRL%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

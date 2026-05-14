@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JUDATA · Joint Tactical Information Distribution System (Jtids) Unit Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/JUDATA 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>JUDATA</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">JOINT TACTICAL INFORMATION DISTRIBUTION SYSTEM (JTIDS) UNIT DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">JUDATA</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="sep">/</span><a class="slot" href="#field-12">12</a><span class="sep">/</span><a class="slot" href="#field-13">13</a><span class="sep">/</span><a class="slot" href="#field-14">14</a><span class="sep">/</span><a class="slot" href="#field-15">15</a><span class="sep">/</span><a class="slot" href="#field-16">16</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-38</td><td class="name"><a href="#field-1">UNIT DESIGNATOR</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-38</td><td class="name"><a href="#field-2">CALL SIGN OR LINE NUMBER</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-5</td><td class="name"><a href="#field-3">PRIMARY JU OR UNIT LINE NUMBER</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-7</td><td class="name"><a href="#field-4">LINK DATA TYPE</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">11-11</td><td class="name"><a href="#field-5">AIR AND MISSILE DEFENCE(AMD) C2 TRACK NUMBER LOWER RANGE</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">11-11</td><td class="name"><a href="#field-6">LINK 16 TRACK NUMBER BLOCK ASSIGNMENT</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">11-11</td><td class="name"><a href="#field-7">IJMS TRACK NUMBER BLOCK ASSIGNMENT</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-15</td><td class="name"><a href="#field-8">NETWORK PARTICIPANT</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-3</td><td class="name"><a href="#field-9">PARTICIPANT USER SEQUENCE NUMBER</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-4</td><td class="name"><a href="#field-10">JTIDS/MIDS TRANSMISSION MODE</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">4-4</td><td class="name"><a href="#field-11">POWER OUTPUT LEVEL</a></td></tr>
+<tr><td class="num">12</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">3-3</td><td class="name"><a href="#field-12">ORGANIZATIONAL USER TYPE</a></td></tr>
+<tr><td class="num">13</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-1</td><td class="name"><a href="#field-13">INITIAL ENTRY UNIT TRANSMISSION INDICATOR</a></td></tr>
+<tr><td class="num">14</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-2</td><td class="name"><a href="#field-14">NATO TRACK NUMBER ROOT</a></td></tr>
+<tr><td class="num">15</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">5-5</td><td class="name"><a href="#field-15">SECONDARY JTIDS UNIT (JU) ADDRESS</a></td></tr>
+<tr><td class="num">16</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">11-11</td><td class="name"><a href="#field-16">LINK 16 FORWARDING TRACK NUMBER BLOCK ASSIGNMENT</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">JUDATA<span class="slash">/</span>SHIP:NIMITZ<span class="slash">/</span>CS:STONEWALL<span class="slash">/</span>JU:00001<span class="slash">/</span>16<span class="slash">/</span>00277-00300</span>
+<span class="row"><span class="slash">/</span>BLOCK:00201-00500<span class="slash">/</span>-<span class="slash">/</span>SHIP-3<span class="slash">/</span>12<span class="slash">/</span>NORM<span class="slash">/</span>1000<span class="slash">/</span>PRI<span class="slash">/</span>Y<span class="slash">/</span>-<span class="slash">/</span>-</span>
+<span class="row"><span class="slash">/</span>FBLOCK:00300-00500<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>UNIT DESIGNATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-38</span></header><p class="field-summary">THE UNIT DESIGNATOR DESCRIBED USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">SHIP NAME <span class="code">SHIP</span></span><p class="sub-desc">ENTER <code>"SHIP:"</code> FOLLOWED BY THE SHIP NAME, OMITTING ANY GOVERNMENT DESIGNATION, FOR EXAMPLE: <code>"SHIP:STENNIS JC"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-49"><b>1022/49</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">BASE NAME <span class="code">BASE</span></span><p class="sub-desc">ENTER <code>"BASE:"</code> FOLLOWED BY THE BASE NAME, FOR EXAMPLE: <code>"BASE:BOULMER"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-104"><b>1022/104</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1c"><span class="sub-id">1C</span><span class="sub-name">PLACE NAME <span class="code">PLACE</span></span><p class="sub-desc">ENTER <code>"PLACE:"</code> FOLLOWED BY THE PLACE NAME, FOR EXAMPLE: <code>"PLACE:OLFCOUPEVILLE"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-170"><b>1022/170</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1d"><span class="sub-id">1D</span><span class="sub-name">UNIT <span class="code">UNIT</span></span><p class="sub-desc">ENTER <code>"UNIT:"</code> FOLLOWED BY THE UNIT NAME AS A LITERAL, FOR EXAMPLE: <code>"UNIT:COLBERT"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-57"><b>1022/57</b></a> which is an instructive entry</p></div><div class="subfield" id="field-1e"><span class="sub-id">1E</span><span class="sub-name">AIRCRAFT BY TYPE, MODEL OR CODE <span class="code">AC</span></span><p class="sub-desc">ENTER <code>"AC:"</code> FOLLOWED BY THE TYPE/MODEL OF THE AIRCRAFT, FOR EXAMPLE: <code>"AC:E3"</code>. See table <a href="../ffirn/1015-1.0.html#fudn-20"><b>1015/20</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>CALL SIGN OR LINE NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-38</span></header><p class="field-summary">THE UNIT CALLSIGN DESCRIBED USING ONE OF THE FOLLOWING:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">CALL SIGN <span class="code">CS</span></span><p class="sub-desc">ENTER <code>"CS:"</code> FOLLOWED BY THE CALL SIGN WHICH IDENTIFIES ONE OR MORE COMMUNICATION FACILITIES, COMMAND, AUTHORITIES, ACTIVITIES, OR UNITS, FOR EXAMPLE: <code>"CS:STONEWALL"</code>. See table <a href="../ffirn/1129-1.0.html#fudn-1"><b>1129/1</b></a> which is an instructive entry</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">CALL SIGN LINE NUMBER <span class="code">CSLN</span></span><p class="sub-desc">ENTER <code>"CSLN:"</code> FOLLOWED BY THE CALLSIGN PUBLICATION LINE NUMBER OF THE UNIT, FOR EXAMPLE: <code>"CSLN:1142"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-679"><b>1012/679</b></a> a range [0001 through 9999]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>PRIMARY JU OR UNIT LINE NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-5</span></header><p class="field-summary">THE PRIMARY JU OR UNIT LINE NUMBER DESCRIBED IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">PRIMARY JTIDS UNIT (JU) ADDRESS <span class="code">JU</span></span><p class="sub-desc">ENTER <code>"JU:"</code> FOLLOWED BY THE LINK 16 TRACK NUMBER ASSIGNED AS THE PRIMARY UNIT ADDRESS, FOR EXAMPLE: <code>"JU:00001"</code>. See table <a href="../ffirn/1625-1.0.html#fudn-32"><b>1625/32</b></a> which is an alphanumeric range</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">LINK UNIT LINE NUMBER <span class="code">LULN</span></span><p class="sub-desc">ENTER <code>"LULN:"</code> FOLLOWED BY THE UNIT'S LINE NUMBER FROM THE SPECIFIED UNIT LINE NUMBER PUBLICATION, FOR EXAMPLE: <code>"LULN:1143"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-603"><b>1012/603</b></a> a range [0001 through 9999]</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>LINK DATA TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-7</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">LINK DATA TYPE</span><p class="sub-desc">ENTER THE JTIDS OR MIDS DATA TYPE, FOR EXAMPLE: <code>"16"</code>. See table <a href="../ffirn/1862-1.0.html#fudn-12"><b>1862/12</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>AIR AND MISSILE DEFENCE(AMD) C2 TRACK NUMBER LOWER RANGE</h3><span class="field-meta"><span class="chip chip-o">O</span> 11-11</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">AIR AND MISSILE DEFENCE (AMD) C2 TRACK NUMBER LOWER RANGE</span><p class="sub-desc">ENTER THE AIR AND MISSILE DEFENCE REQUIREMENT FOR LOWER TRACK NUMBER RANGE, FOR EXAMPLE: <code>"00277-00300"</code> See table <a href="../ffirn/2616-1.0.html"><b>2616</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>LINK 16 TRACK NUMBER BLOCK ASSIGNMENT</h3><span class="field-meta"><span class="chip chip-c">C</span> 11-11</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">LINK 16 TRACK NUMBER BLOCK ASSIGNMENT <span class="code">BLOCK</span></span><p class="sub-desc">ENTER <code>"BLOCK:"</code> FOLLOWED BY THE LINK 16 TRACK NUMBER BLOCK ASSIGNMENT, FOR EXAMPLE: <code>"BLOCK:00201-00500"</code>. See table <a href="../ffirn/2616-1.0.html"><b>2616</b></a> which is a composite</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>IJMS TRACK NUMBER BLOCK ASSIGNMENT</h3><span class="field-meta"><span class="chip chip-c">C</span> 11-11</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">IJMS TRACK NUMBER BLOCK ASSIGNMENT</span><p class="sub-desc">ENTER THE TRACK NUMBER BLOCK ASSIGNED FOR IJMS USE, FOR EXAMPLE: <code>"10000-20000"</code>. See table <a href="../ffirn/2365-1.0.html"><b>2365</b></a> which is a composite</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>NETWORK PARTICIPANT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-15</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">NETWORK PARTICIPANT</span><p class="sub-desc">ENTER THE LINK 16 NETWORK PARTICIPANT IDENTIFIER FOUND IN THE INITIALISATION DATA LOAD FILE, FOR EXAMPLE: <code>"SHIP-3"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-200"><b>1012/200</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>PARTICIPANT USER SEQUENCE NUMBER</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-3</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">PARTICIPANT USER SEQUENCE NUMBER</span><p class="sub-desc">ENTER THE NUMERIC SYMBOL IDENTIFYING THE PARTICIPANT USER SEQUENCE NUMBER IN THE NETWORK AS SHOWN IN THE CONNECTIVITY MATRIX, FOR EXAMPLE: <code>"12"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-196"><b>1012/196</b></a> a range [1 through 511]</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>JTIDS/MIDS TRANSMISSION MODE</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-4</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">JTIDS MIDS TRANSMISSION MODE</span><p class="sub-desc">ENTER THE MODE OF TRANSMISSION USED, FOR EXAMPLE: <code>"NORM"</code>. See table <a href="../ffirn/1181-1.0.html#fudn-9"><b>1181/9</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>POWER OUTPUT LEVEL</h3><span class="field-meta"><span class="chip chip-o">O</span> 4-4</span></header><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">POWER OUTPUT LEVEL</span><p class="sub-desc">ENTER THE LINK 16 TERMINAL MAXIMUM OUTPUT LEVEL IN WATTS, FOR EXAMPLE: <code>"1000"</code>. See table <a href="../ffirn/1649-1.0.html#fudn-2"><b>1649/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-12"><header><span class="num">12</span><h3>ORGANIZATIONAL USER TYPE</h3><span class="field-meta"><span class="chip chip-o">O</span> 3-3</span></header><div class="subfield" id="field-12a"><span class="sub-id">12A</span><span class="sub-name">ORGANIZATIONAL USER TYPE</span><p class="sub-desc">ENTER THE CODE TO INDICATE THE ORGANISATIONAL USER TYPE, FOR EXAMPLE: <code>"PRI"</code>. See table <a href="../ffirn/1644-1.0.html#fudn-2"><b>1644/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-13"><header><span class="num">13</span><h3>INITIAL ENTRY UNIT TRANSMISSION INDICATOR</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-1</span></header><div class="subfield" id="field-13a"><span class="sub-id">13A</span><span class="sub-name">INITIAL ENTRY UNIT TRANSMISSION INDICATOR</span><p class="sub-desc">ENTER THE INDICATION OF WHETHER OR NOT THE UNIT WILL TRANSMIT THE INITIAL ENTRY MESSAGE, FOR EXAMPLE: <code>"Y"</code>. See table <a href="../ffirn/1359-1.0.html#fudn-19"><b>1359/19</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-14"><header><span class="num">14</span><h3>NATO TRACK NUMBER ROOT</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-2</span></header><div class="subfield" id="field-14a"><span class="sub-id">14A</span><span class="sub-name">NATO TRACK NUMBER ROOT</span><p class="sub-desc">ENTER THE UNIT'S NATO TRACK NUMBER ROOT, FOR EXAMPLE: <code>"AE"</code>. See table <a href="../ffirn/1625-1.0.html#fudn-7"><b>1625/7</b></a> which is an alphanumeric range</p></div></article>
+<article class="field" id="field-15"><header><span class="num">15</span><h3>SECONDARY JTIDS UNIT (JU) ADDRESS</h3><span class="field-meta"><span class="chip chip-o">O</span> 5-5</span></header><div class="subfield" id="field-15a"><span class="sub-id">15A</span><span class="sub-name">SECONDARY JTIDS UNIT (JU) ADDRESS</span><p class="sub-desc">ENTER THE LINK 16 OCTAL TRACK NUMBER ASSIGNED AS THE SECONDARY JU ADDRESS, FOR EXAMPLE: <code>"77771"</code>. See table <a href="../ffirn/1625-1.0.html#fudn-33"><b>1625/33</b></a> which is an alphanumeric range</p></div></article>
+<article class="field" id="field-16"><header><span class="num">16</span><h3>LINK 16 FORWARDING TRACK NUMBER BLOCK ASSIGNMENT</h3><span class="field-meta"><span class="chip chip-o">O</span> 11-11</span></header><div class="subfield" id="field-16a"><span class="sub-id">16A</span><span class="sub-name">LINK 16 FORWARDING TRACK NUMBER BLOCK ASSIGNMENT <span class="code">FBLOCK</span></span><p class="sub-desc">ENTER <code>"FBLOCK:"</code> FOLLOWED BY THE FORWARDING TRACK NUMBER BLOCK ASSIGNMENT, FOR EXAMPLE: <code>"FBLOCK:00300-00500"</code>. See table <a href="../ffirn/2616-1.0.html"><b>2616</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F6 RP ([^]F4 EQ /16/ | /16 IJMS/) [^]F7 RP ([^]F4 EQ /IJMS/ | /16 IJMS/)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>FIELD 6 IN SET ^ (JUDATA) IS REQUIRED IF FIELD 4 IN SET ^ (JUDATA) EQUALS /16/ OR /16 IJMS/, OTHERWISE IT IS PROHIBITED. FIELD 7 IN SET ^ (JUDATA) IS REQUIRED IF FIELD 4 IN SET ^ (JUDATA) EQUALS /IJMS/ OR /16 IJMS/, OTHERWISE IT IS PROHIBITED.</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK LINK</td><td class="code">N017</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/JUDATA%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

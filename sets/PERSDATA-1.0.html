@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PERSDATA · Casualty Data</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/PERSDATA 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>PERSDATA</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">CASUALTY DATA</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">PERSDATA</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="sep">/</span><a class="slot" href="#field-11">11</a><span class="sep">/</span><a class="slot" href="#field-12">12</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-1">CASUALTY NAME</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-16</td><td class="name"><a href="#field-2">RANK OR POSITION</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-3">CASUALTY NUMBER</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-6</td><td class="name"><a href="#field-4">PERSONNEL GENDER</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-5">NATIONALITY</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-30</td><td class="name"><a href="#field-6">NAME OF ORIGINATING UNIT OF CASUALTY</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-5</td><td class="name"><a href="#field-7">PERSONNEL CASUALTY STATUS</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-3</td><td class="name"><a href="#field-8">CASUALTY CONDITION</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-20</td><td class="name"><a href="#field-9">NAME OF LOCATION FROM WHICH THE CASUALTY WAS RECEIVED</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-20</td><td class="name"><a href="#field-10">NAME OF LOCATION TO WHICH THE CASUALTY WAS MEDEVACED</a></td></tr>
+<tr><td class="num">11</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-20</td><td class="name"><a href="#field-11">NAME OF LOCATION TO WHICH THE CASUALTY IS PENDING MEDEVAC</a></td></tr>
+<tr><td class="num">12</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-20</td><td class="name"><a href="#field-12">NAME OF PRESENT LOCATION OF CASUALTY</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">PERSDATA<span class="slash">/</span>FITZGERALD<span class="slash">/</span>SGT<span class="slash">/</span>SERVNO:26335078<span class="slash">/</span>M<span class="slash">/</span>UK<span class="slash">/</span>HMS INVINCIBLE<span class="slash">/</span>WIA<span class="slash">/</span>VSI</span>
+<span class="row"><span class="slash">/</span>HMS INVINCIBLE<span class="slash">/</span>USS MERCY<span class="slash">/</span>-<span class="slash">/</span>USS MERCY<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>CASUALTY NAME</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">CASUALTY NAME</span><p class="sub-desc">ENTER THE NAME OF THE CASUALTY, FOR EXAMPLE <code>"FITZGERALD"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-311"><b>1022/311</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>RANK OR POSITION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-16</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">RANK OR POSITION</span><p class="sub-desc">ENTER THE RANK OR POSITION OF THE CASUALTY, FOR EXAMPLE <code>"SGT"</code>. See table <a href="../ffirn/1046-1.0.html#fudn-2"><b>1046/2</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>CASUALTY NUMBER</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><p class="field-summary">ENTER ONE OF THE FOLLOWING: FIELD DESCRIPTOR &quot;OCN:&quot; FOLLOWED BY THE NUMBER ASSIGNED BY THE MEDICAL TEAM TO THE CASUALTY OR FIELD DESCRIPTOR &quot; SERVNO:&quot; FOLLOWED BY THE CASUALTY&#x27;S NATIONAL ASSIGNED SERVICE NUMBER.</p><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">OFFICIAL CASUALTY NUMBER <span class="code">OCN</span></span><p class="sub-desc">ENTER THE NUMBER ASSIGNED BY THE MEDICAL REPORTING TEAM TO A PARTICULAR CASUALTY. THIS NUMBER STAYS WITH THE CASUALTY UNTIL HE IS POSITIVELY IDENTIFIED AND/OR HE CAN REPORT HIS NATIONAL SERVICE NUMBER. See table <a href="../ffirn/1012-1.0.html#fudn-322"><b>1012/322</b></a> which is an instructive entry</p></div><div class="subfield" id="field-3b"><span class="sub-id">3B</span><span class="sub-name">SERVICE NUMBER <span class="code">SERVNO</span></span><p class="sub-desc">ENTER THE SERVICE NUMBER OF THE CASUALTY, FOR EXAMPLE <code>"SERVNO:26335078"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-325"><b>1012/325</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>PERSONNEL GENDER</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-6</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">PERSONNEL GENDER</span><p class="sub-desc">ENTER THE APPROPRIATE GENDER CODE OF THE CASUALTY, FOR EXAMPLE <code>"M"</code>. See table <a href="../ffirn/1286-1.0.html#fudn-2"><b>1286/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>NATIONALITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">NATIONALITY</span><p class="sub-desc">ENTER THE NATIONALITY OF THE CASUALTY, FOR EXAMPLE <code>"UK"</code>. See table <a href="../ffirn/1026-1.0.html#fudn-2"><b>1026/2</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>NAME OF ORIGINATING UNIT OF CASUALTY</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-30</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">NAME OF ORIGINATING UNIT OF CASUALTY</span><p class="sub-desc">ENTER THE NAME OF THE ORIGINATING UNIT OF THE CASUALTY, FOR EXAMPLE <code>"HMS INVINCIBLE"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-312"><b>1022/312</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>PERSONNEL CASUALTY STATUS</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-5</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">PERSONNEL CASUALTY STATUS</span><p class="sub-desc">ENTER THE APPROPRIATE CODE FOR DESCRIBING THE MEDICAL STATUS OF THE CASUALTY, FOR EXAMPLE <code>"WIA"</code>. See table <a href="../ffirn/1282-1.0.html#fudn-6"><b>1282/6</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>CASUALTY CONDITION</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-3</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">CASUALTY CONDITION</span><p class="sub-desc">ENTER THE APPROPRIATE CODE FOR THE MEDICAL CONDITION OF THE CASUALTY, FOR EXAMPLE <code>"VSI"</code>. See table <a href="../ffirn/1690-1.0.html#fudn-9"><b>1690/9</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>NAME OF LOCATION FROM WHICH THE CASUALTY WAS RECEIVED</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-20</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">NAME OF LOCATION FROM WHICH THE CASUALTY WAS RECEIVED</span><p class="sub-desc">ENTER THE NAME OF THE LOCATION FROM WHICH THE CASUALTY WAS RECEIVED, FOR EXAMPLE <code>"HMS INVINCIBLE"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-314"><b>1022/314</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>NAME OF LOCATION TO WHICH THE CASUALTY WAS MEDEVACED</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-20</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">NAME OF LOCATION TO WHICH THE CASUALTY WAS MEDEVACED</span><p class="sub-desc">ENTER THE NAME OF THE LOCATION TO WHICH THE CASUALTY WAS MEDEVACED, FOR EXAMPLE USS MERCY. See table <a href="../ffirn/1022-1.0.html#fudn-315"><b>1022/315</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-11"><header><span class="num">11</span><h3>NAME OF LOCATION TO WHICH THE CASUALTY IS PENDING MEDEVAC</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-20</span></header><div class="subfield" id="field-11a"><span class="sub-id">11A</span><span class="sub-name">NAME OF LOCATION TO WHICH THE CASUALTY IS PENDING MEDEVAC</span><p class="sub-desc">ENTER THE NAME OF THE LOCATION TO WHICH THE CASUALTY IS PENDING MEDEVAC, FOR EXAMPLE <code>"BMH HONG KONG"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-316"><b>1022/316</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-12"><header><span class="num">12</span><h3>NAME OF PRESENT LOCATION OF CASUALTY</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-20</span></header><div class="subfield" id="field-12a"><span class="sub-id">12A</span><span class="sub-name">NAME OF PRESENT LOCATION OF CASUALTY</span><p class="sub-desc">ENTER THE NAME OF THE PRESENT LOCATION OF THE CASUALTY, FOR EXAMPLE <code>"USS MERCY"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-313"><b>1022/313</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>MEDCASREPTRACK</td><td class="code">N095</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/PERSDATA%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

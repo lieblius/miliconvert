@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MFLD · Minefield Information</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/MFLD 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>MFLD</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">MINEFIELD INFORMATION</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">MFLD</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-20</td><td class="name"><a href="#field-1">MINEFIELD IDENTIFICATION</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-15</td><td class="name"><a href="#field-2">TYPE OF MINE</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-3">NUMBER OF MINES TO BE LAID</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-6</td><td class="name"><a href="#field-4">GEODETIC DATUM</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-35</td><td class="name"><a href="#field-5">MINE LINE POSITION</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">6-22</td><td class="name"><a href="#field-6">MINE LINE ORIENTATION AND SPACING</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-3</td><td class="name"><a href="#field-7">DEPTH IN METRES, 1-999</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">4-15</td><td class="name"><a href="#field-8">ARMING DELAY</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-5</td><td class="name"><a href="#field-9">SHIP COUNT</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-15</td><td class="name"><a href="#field-10">LAYING REFERENCE NUMBER (LRN)</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">MFLD<span class="slash">/</span>LAGUNE GREEN<span class="slash">/</span>GROUND<span class="slash">/</span>62<span class="slash">/</span>WGE<span class="slash">/</span>4520.3500N-02126.1500E<span class="slash">/</span>240T-500M<span class="slash">/</span>50</span>
+<span class="row"><span class="slash">/</span>22DAY23HR59MIN<span class="slash">/</span>4<span class="slash">/</span>42BMW001-250<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>MINEFIELD IDENTIFICATION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-20</span></header><p class="field-summary">ENTER IDENTIFICATION OF MINEFIELD IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">IDENTIFICATION OF MINEFIELD <span class="code">IDCODE</span></span><p class="sub-desc">ENTER <code>"IDCODE:"</code> FOLLOWED BY THE IDENTIFICATION OF MINEFIELD WHICH CONSISTS OF NATIONALITY, MARITIME COMMAND CODE, MINEFIELD SEQUENTIAL NUMBER [00-99], MINEFIELD SEGMENT IDENTIFIER [A-Z], AND MINEFIELD PRIORITY, FOR EXAMPLE: <code>"IDCODE:UR120015D2"</code>. See table <a href="../ffirn/2215-1.0.html"><b>2215</b></a> which is a composite</p></div><div class="subfield" id="field-1b"><span class="sub-id">1B</span><span class="sub-name">MINEFIELD IDENTIFIER</span><p class="sub-desc">ENTER THE NAME OF MINEFIELD [LITERAL], FOR EXAMPLE: <code>"LAGUNE GREEN"</code>. See table <a href="../ffirn/1261-1.0.html#fudn-9"><b>1261/9</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>TYPE OF MINE</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-15</span></header><p class="field-summary">ENTER TYPE OF MINE IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">CLASSIFICATION OF MINE TYPE</span><p class="sub-desc">ENTER THE CLASSIFICATION OF MINE TYPE, FOR EXAMPLE: <code>"GROUND"</code>. See table <a href="../ffirn/1210-1.0.html#fudn-2"><b>1210/2</b></a> which contains a list of data items and associated data codes</p></div><div class="subfield" id="field-2b"><span class="sub-id">2B</span><span class="sub-name">MINE MARK MOD <span class="code">MKMOD</span></span><p class="sub-desc">ENTER <code>"MKMOD:"</code> FOLLOWED BY THE MINE MAR/MINE MOD [LITERAL], FOR EXAMPLE: <code>"MKMOD:ABC1824"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-193"><b>1022/193</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>NUMBER OF MINES TO BE LAID</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">NUMBER OF MINES TO BE LAID</span><p class="sub-desc">ENTER NUMBER [1-999] OF MINES TO BE LAID, FOR EXAMPLE: <code>"62"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-60"><b>1044/60</b></a> a range [0 through 999]</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>GEODETIC DATUM</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-6</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">GEODETIC DATUM</span><p class="sub-desc">ENTER GEODETIC DATUM, FOR EXAMPLE: <code>"WGE"</code>. See table <a href="../ffirn/1195-1.0.html#fudn-1"><b>1195/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>MINE LINE POSITION</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-35</span></header><p class="field-summary">PROVIDES THE MINE LINE POSITION INFORMATION.</p><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-5b"><span class="sub-id">5B</span><span class="sub-name">UNIVERSAL TRANSVERSE MERCATOR (UTM) <span class="code">UTM</span></span><p class="sub-desc">ENTER <code>"UTM:"</code> FOLLOWED BY THE LOCATION USING THE UTM COORDINATE SYSTEM, FOR EXAMPLE: <code>"UTM:32N2985945585243"</code>. See table <a href="../ffirn/2572-1.0.html"><b>2572</b></a> which is a composite</p></div><div class="subfield" id="field-5c"><span class="sub-id">5C</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UTM) (MGRS-UTM) <span class="code">MGRS</span></span><p class="sub-desc">ENTER <code>"MGRS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UTM) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MGRS:32UKA9859485243"</code>. See table <a href="../ffirn/2573-1.0.html"><b>2573</b></a> which is a composite</p></div><div class="subfield" id="field-5d"><span class="sub-id">5D</span><span class="sub-name">UNIVERSAL POLAR STEREOGRAPHIC (UPS) <span class="code">UPS</span></span><p class="sub-desc">ENTER <code>"UPS:"</code> FOLLOWED BY THE LOCATION USING THE UPS COORDINATE SYSTEM, FOR EXAMPLE: <code>"UPS:N20450002245522"</code>. See table <a href="../ffirn/2574-1.0.html"><b>2574</b></a> which is a composite</p></div><div class="subfield" id="field-5e"><span class="sub-id">5E</span><span class="sub-name">MILITARY GRID REFERENCE SYSTEM (UPS) (MGRS-UPS) <span class="code">MUPS</span></span><p class="sub-desc">ENTER <code>"MUPS:"</code> FOLLOWED BY THE LOCATION USING THE MGRS (UPS) COORDINATE SYSTEM, FOR EXAMPLE: <code>"MUPS:ZAK4500045522"</code>. See table <a href="../ffirn/2575-1.0.html"><b>2575</b></a> which is a composite</p></div><div class="subfield" id="field-5f"><span class="sub-id">5F</span><span class="sub-name">NATIONAL GRID SYSTEM COORDINATES <span class="code">GRID</span></span><p class="sub-desc">ENTER <code>"GRID:"</code> FOLLOWED BY THE LOCATION USING A NATIONAL COORDINATE SYSTEM, FOR EXAMPLE: <code>"GRID:SU654345"</code>. See table <a href="../ffirn/1911-1.0.html#fudn-1"><b>1911/1</b></a> which is a regular expression</p></div><div class="subfield" id="field-5g"><span class="sub-id">5G</span><span class="sub-name">GEOGRAPHIC POSITION, GEOREF, CENTIMINUTE <span class="code">GEO</span></span><p class="sub-desc">ENTER <code>"GEO:"</code> FOLLOWED BY THE GEOREF LOCATION, CENTIMINUTE, FOR EXAMPLE: <code>"GEO:BBAA33443344"</code>. See table <a href="../ffirn/2018-1.0.html"><b>2018</b></a> which is a composite</p></div><div class="subfield" id="field-5h"><span class="sub-id">5H</span><span class="sub-name">MINE LINE POSITION, PLACE NAME <span class="code">PLACE</span></span><p class="sub-desc">ENTER <code>"PLACE:"</code> FOLLOWED BY THE PLACE NAME [LITERAL], FOR EXAMPLE: <code>"PLACE:ZULU"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-203"><b>1022/203</b></a> which is an instructive entry</p></div><div class="subfield" id="field-5i"><span class="sub-id">5I</span><span class="sub-name">MINE LINE, TRUE BEARING AND DISTANCE FROM REF POINT <span class="code">BAR</span></span><p class="sub-desc">ENTER THE MINE LINE TRUE BEARING AND DISTANCE FROM REF POINT, FOR EXAMPLE: <code>"BAR:191.1T-AAA-87.4NM"</code>. See table <a href="../ffirn/2047-1.0.html"><b>2047</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>MINE LINE ORIENTATION AND SPACING</h3><span class="field-meta"><span class="chip chip-m">M</span> 6-22</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">MINE LINE ORIENTATION AND SPACING</span><p class="sub-desc">ENTER MINE LINE ORIENTATION AND SPACING GIVEN AS ORIENTATION [000-359], PLUS <code>"T"</code> (TRUE), HYPHEN, SPACING [50-999], PLUS <code>"M"</code> (METRES) OR <code>"YD"</code> (YARDS), FOR EXAMPLE: <code>"240T-500M"</code>. See table <a href="../ffirn/2216-1.0.html"><b>2216</b></a> which is a composite</p></div><div class="subfield" id="field-6b"><span class="sub-id">6B</span><span class="sub-name">LATITUDE AND LONGITUDE, MINUTES, 0-4 DECIMAL PLACES</span><p class="sub-desc">ENTER THE LOCATION LATITUDE AND LONGITUDE, FOR EXAMPLE: <code>"4520.3500N-02126.1500E"</code>. See table <a href="../ffirn/2571-1.0.html"><b>2571</b></a> which is a composite</p></div><div class="subfield" id="field-6c"><span class="sub-id">6C</span><span class="sub-name">MINE LINE, Q-ROUTE POSITION <span class="code">POS</span></span><p class="sub-desc">ENTER <code>"POS:"</code> FOLLOWED BY THE Q-ROUTE POSITION, FOR EXAMPLE: <code>"POS:171Z87.4MS645"</code>. See table <a href="../ffirn/2203-1.0.html"><b>2203</b></a> which is a composite</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>DEPTH IN METRES, 1-999</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-3</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">DEPTH IN METRES, 1-999</span><p class="sub-desc">ENTER DEPTH IN METRES [0-999], FOR EXAMPLE: <code>"50"</code>. See table <a href="../ffirn/1247-1.0.html#fudn-6"><b>1247/6</b></a> a range [1 through 999]</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>ARMING DELAY</h3><span class="field-meta"><span class="chip chip-m">M</span> 4-15</span></header><p class="field-summary">ENTER ARMING DELAY IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">ARMING DELAY, MINUTES</span><p class="sub-desc">ENTER THE MINUTES [1-59], PLUS <code>"MIN"</code>, FOR EXAMPLE: <code>"12MIN"</code>. See table <a href="../ffirn/2096-1.0.html"><b>2096</b></a> which is a composite</p></div><div class="subfield" id="field-8b"><span class="sub-id">8B</span><span class="sub-name">ARMING DELAY, HOURS AND MINUTES</span><p class="sub-desc">ENTER THE HOURS [1-23], PLUS <code>"HR"</code>, PLUS MINUTES [1-59], PLUS <code>"MIN"</code>, FOR EXAMPLE: <code>"1HR12MIN"</code>. See table <a href="../ffirn/2097-1.0.html"><b>2097</b></a> which is a composite</p></div><div class="subfield" id="field-8c"><span class="sub-id">8C</span><span class="sub-name">ARMING DELAY, DAYS, HOURS AND MINUTES</span><p class="sub-desc">ENTER THE DAYS [1-999], PLUS <code>"DAY"</code>, PLUS HOURS [1-23], PLUS <code>"HR"</code>, PLUS MINUTES [1-59], PLUS <code>"MIN"</code>, FOR EXAMPLE: <code>"22DAY23HR59MIN"</code>. See table <a href="../ffirn/2098-1.0.html"><b>2098</b></a> which is a composite</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>SHIP COUNT</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-5</span></header><p class="field-summary">ENTER SHIP COUNT IN ONE OF THE FOLLOWING WAYS:</p><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">COUNT OF SHIPS PASSED</span><p class="sub-desc">ENTER THE COUNT OF SHIPS PASSED [0-99], FOR EXAMPLE: <code>"4"</code>. See table <a href="../ffirn/1044-1.0.html#fudn-79"><b>1044/79</b></a> a range [0 through 99]</p></div><div class="subfield" id="field-9b"><span class="sub-id">9B</span><span class="sub-name">ESTIMATED COUNT OF SHIPS</span><p class="sub-desc">ENTER THE ESTIMATED COUNT OF SHIPS GIVEN AS 'FROM' [0-99], HYPHEN, 'TO' [0-99], FOR EXAMPLE: <code>"12-15"</code>. See table <a href="../ffirn/2012-1.0.html"><b>2012</b></a> which is a composite</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>LAYING REFERENCE NUMBER (LRN)</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-15</span></header><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">LAYING REFERENCE NUMBER (LRN)</span><p class="sub-desc">ENTER THE LAYING REFERENCE NUMBER (LRN) [LITERAL], FOR EXAMPLE: <code>"42BMW001-250"</code>. See table <a href="../ffirn/1012-1.0.html#fudn-188"><b>1012/188</b></a> which is an instructive entry</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">None</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>None</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>OPTASK MINING</td><td class="code">N013</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/MFLD%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

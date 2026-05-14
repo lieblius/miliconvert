@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1183 · Organization Address</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/3_FFIRN/1183 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">FFIRN</span>
+      <h1>1183</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ORGANIZATION ADDRESS</p>
+  </header>
+
+  <section id="definition"><h2>Definition</h2><p class="prose">THE ADDRESS OF AN ORGANIZATION, UNIT, OR AGENCY.</p></section>
+
+  
+
+  <section id="fudns">
+    <h2>Field Use Designators (5)</h2>
+    <table class="fudn-table">
+      <thead><tr><th>FUDN</th><th>Name</th><th>Size</th><th>Type</th><th>Explanation</th><th>Version</th><th>Status</th><th>Modified</th></tr></thead>
+      <tbody>
+<tr><td class="code"><a href="#fudn-2">2</a></td><td><a href="#fudn-2">UNIT ADDRESS</a></td><td class="code">1-40</td><td>Instructive</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-6">6</a></td><td><a href="#fudn-6">REFERENCED MESSAGE ACTION ADDRESSEE</a></td><td class="code">1-30</td><td>Instructive</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-7">7</a></td><td><a href="#fudn-7">ELECTRONIC MAIL ADDRESS</a></td><td class="code">1-60</td><td>Instructive</td><td></td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-8">8</a></td><td><a href="#fudn-8">E-MAIL ADDRESS, (30 CHARACTERS )</a></td><td class="code">1-30</td><td>Instructive</td><td>ACTUAL E-MAIL ADDRESS.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+<tr><td class="code"><a href="#fudn-9">9</a></td><td><a href="#fudn-9">SECURE ELECTRONIC MAIL ADDRESS</a></td><td class="code">1-60</td><td>Instructive</td><td>AN EMAIL ADDRESS ON A SECURE NETWORK.</td><td class="code">1.0</td><td>In Service</td><td class="code">03 Dec 07</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fudn-details"><h2>Designator detail</h2><details class="fudn-detail" open id="fudn-2"><summary><span class="fudn-title">Table 1183/2 - UNIT ADDRESS (1-40)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>UNIT ADDRESS</th><th>Instructive - Allowable Entries (1-40)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9]{1,40}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-6"><summary><span class="fudn-title">Table 1183/6 - REFERENCED MESSAGE ACTION ADDRESSEE (1-30)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>REFERENCED MESSAGE ACTION ADDRESSEE</th><th>Instructive - Allowable Entries (1-30)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9]{1,30}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-7"><summary><span class="fudn-title">Table 1183/7 - ELECTRONIC MAIL ADDRESS (1-60)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>ELECTRONIC MAIL ADDRESS</th><th>Instructive - Allowable Entries (1-60)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special, Alphabetic Lower Case (a-z), Extended Special</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9a-z!@#$%\^&amp;\*=_\+\[\]\{\}\\&quot;&#x27;;&gt;&lt;~\|]{1,60}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-8"><summary><span class="fudn-title">Table 1183/8 - E-MAIL ADDRESS, (30 CHARACTERS ) (1-30)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>E-MAIL ADDRESS, (30 CHARACTERS )</th><th>Instructive - Allowable Entries (1-30)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Numeric (0-9), Special, Extended Special, Alphabetic Lower Case (a-z)</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z0-9!@#$%\^&amp;\*=_\+\[\]\{\}\\&quot;&#x27;;&gt;&lt;~\|a-z]{1,30}</td></tr></tbody></table></div></details><details class="fudn-detail" open id="fudn-9"><summary><span class="fudn-title">Table 1183/9 - SECURE ELECTRONIC MAIL ADDRESS (1-60)</span></summary><div class="fudn-detail-body"><table class="fudn-data-table"><thead><tr><th>SECURE ELECTRONIC MAIL ADDRESS</th><th>Instructive - Allowable Entries (1-60)</th><th>Explanation</th></tr></thead><tbody><tr><td colspan="2">Alphabetic Upper Case (A-Z), Blank, Numeric (0-9), Special, Extended Special, Alphabetic Lower Case (a-z)</td><td rowspan="2">None</td></tr><tr><td>Regular Expression</td><td>[-\.,\(\)\?A-Z 0-9!@#$%\^&amp;\*=_\+\[\]\{\}\\&quot;&#x27;;&gt;&lt;~\|a-z]{1,60}</td></tr></tbody></table><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set Identifier</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td>2</td><td>CNSGNEE</td><td>1.0</td><td>In Service</td></tr><tr><td>2</td><td>CNSGNOR</td><td>1.0</td><td>In Service</td></tr><tr><td>6</td><td>ASSISTRQ</td><td>1.0</td><td>In Service</td></tr><tr><td>7</td><td>BDCTSET</td><td>1.0</td><td>In Service</td></tr><tr><td>7</td><td>BDCTSHFT</td><td>1.0</td><td>In Service</td></tr><tr><td>7</td><td>LANDSITE</td><td>1.0</td><td>In Service</td></tr><tr><td>7</td><td>LANDSTS</td><td>1.0</td><td>In Service</td></tr><tr><td>7</td><td>MERPOC</td><td>1.0</td><td>In Service</td></tr><tr><td>7</td><td>MULCDUTY</td><td>1.0</td><td>In Service</td></tr><tr><td>7</td><td>POC</td><td>1.0</td><td>In Service</td></tr><tr><td>7</td><td>POCLINK</td><td>1.0</td><td>In Service</td></tr><tr><td>8</td><td>ADDRDATA</td><td>1.0</td><td>In Service</td></tr><tr><td>8</td><td>ADDREXT</td><td>1.0</td><td>In Service</td></tr><tr><td>8</td><td>POCDATA</td><td>1.0</td><td>In Service</td></tr><tr><td>9</td><td>LANDSITE</td><td>1.0</td><td>In Service</td></tr><tr><td>9</td><td>MULCDUTY</td><td>1.0</td><td>In Service</td></tr><tr><td>9</td><td>POC</td><td>1.0</td><td>In Service</td></tr><tr><td>9</td><td>POCLINK</td><td>1.0</td><td>In Service</td></tr></tbody></table></div></details></section>
+
+  <section id="set-applicability"><h2>Set applicability</h2><p class="section-lede">18 sets reference this field.</p><table class="fudn-data-table"><thead><tr><th>FUDN</th><th>Set</th><th>Version</th><th>Status</th></tr></thead><tbody><tr><td class="code">2</td><td>CNSGNEE</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">2</td><td>CNSGNOR</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">6</td><td>ASSISTRQ</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">7</td><td>BDCTSET</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">7</td><td>BDCTSHFT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">7</td><td>LANDSITE</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">7</td><td>LANDSTS</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">7</td><td>MERPOC</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">7</td><td>MULCDUTY</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">7</td><td>POC</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">7</td><td>POCLINK</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">8</td><td>ADDRDATA</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">8</td><td>ADDREXT</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">8</td><td>POCDATA</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">9</td><td>LANDSITE</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">9</td><td>MULCDUTY</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">9</td><td>POC</td><td class="code">1.0</td><td>In Service</td></tr><tr><td class="code">9</td><td>POCLINK</td><td class="code">1.0</td><td>In Service</td></tr></tbody></table></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Related documents</dt><dd><ul><li>STANAG 2156</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+      
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/3_FFIRN/1183%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

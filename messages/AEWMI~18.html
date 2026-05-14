@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AEW MISREP (AIRBORNE EARLY WARNING MISSION REPORT)</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/1_Messages/AEWMI~18.HTM</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Message</span>
+      <h1>AEW MISREP (AIRBORNE EARLY WARNING MISSION REPORT)</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span><span class="badge mono">F053</span></div>
+    </div>
+    <p class="subtitle"></p>
+  </header>
+
+  <section id="purpose"><h2>Purpose</h2><p class="prose">THE AEW MISREP IS USED BY THE MISSION COMMANDER/TACTICAL DIRECTOR TO PROMULGATE POST-AEW MISSION INFORMATION.</p></section>
+
+  <section id="composition">
+    <h2>Message header sets</h2>
+    <p class="section-lede">10 sets</p>
+    <table class="composition">
+      <thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead>
+      <tbody>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EXER-1.0.html">EXER</a></td><td>1</td><td>EXERCISE IDENTIFICATION</td></tr>
+<tr><td></td><td>1#</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/OPER-1.0.html">OPER</a></td><td>2</td><td>OPERATION CODEWORD</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/MSGID-1.0.html">MSGID</a></td><td>3</td><td>MESSAGE IDENTIFIER</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/REF-1.0.html">REF</a></td><td>4</td><td>REFERENCE</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/GEODATUM-1.0.html">GEODATUM</a></td><td>5</td><td>GEODETIC DATUM</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/AEWDET-1.0.html">AEWDET</a></td><td>6</td><td>AEW MISSION DETAILS</td></tr>
+<tr><td></td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/AEWCREW-1.0.html">AEWCREW</a></td><td>7</td><td>AIRBORNE EARLY WARNING CREW</td></tr>
+<tr><td></td><td></td><td>ü</td><td>M</td><td class="setid"><a class="set-link" href="../sets/AAR-1.0.html">AAR</a></td><td>8</td><td>AIR-TO-AIR REFUELLING</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/ECMINT-1.0.html">ECMINT</a></td><td>27</td><td>ELECTRONIC COUNTER MEASURE (ECM) OR INTERFERENCE</td></tr>
+<tr><td></td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/PROBAREA-1.0.html">PROBAREA</a></td><td>28</td><td>PROBLEM AREAS</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="structure"><h2>Structure</h2><p class="section-lede">Nested message segments, in source order.</p><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[1.1]</span><span class="seg-name">SUPPORT DETAILS SEGMENT</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SUPPUNIT-1.0.html">SUPPUNIT</a></td><td>9</td><td>SUPPORTED UNIT</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/LINKOPS-1.0.html">LINKOPS</a></td><td>16</td><td>LINK OPERATIONS</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/VOICETEL-1.0.html">VOICETEL</a></td><td>17</td><td>VOICETEL REPORTING</td></tr><tr><td>1.1</td><td></td><td>ü</td><td>O</td><td class="setid"><a class="set-link" href="../sets/AEWPNS-1.0.html">AEWPNS</a></td><td>18</td><td>WEAPON SYSTEMS UNDER AIRBORNE EARLY WARNING CONTROL</td></tr></tbody></table><details class="msg-segment" data-depth="1" open><summary><span class="seg-path">[1.1.1]</span><span class="seg-name">ORBIT DETAILS SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ORBIT-1.0.html">ORBIT</a></td><td>10</td><td>ORBIT MISSION DETAILS</td></tr></tbody></table><details class="msg-segment" data-depth="2" open><summary><span class="seg-path">[1.1.1.1]</span><span class="seg-name">SURVEILLANCE AREA DETAILS SEGMENT</span><span class="seg-modality">MANDATORY</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>1.1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/SURVENV-1.0.html">SURVENV</a></td><td>11</td><td>SURVEILLANCE AREA ENVIRONMENT</td></tr><tr><td>1.1.1.1</td><td>2</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/SURVNAME-1.0.html">SURVNAME</a></td><td>12</td><td>SURVEILLANCE AREA NAME</td></tr><tr><td>1.1.1.1</td><td>2</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/POLYGON-1.0.html">POLYGON</a></td><td>13</td><td>SHAPE POLYGON</td></tr><tr><td>1.1.1.1</td><td>2</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/CIRCLE-1.0.html">CIRCLE</a></td><td>14</td><td>SHAPE CIRCLE</td></tr><tr><td>1.1.1.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/EFFLEVEL-1.0.html">EFFLEVEL</a></td><td>15</td><td>VERTICAL DIMENSION OF THE EFFECTIVE LEVEL</td></tr></tbody></table></div></details></div></details></div></details><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[2.1]</span><span class="seg-name">ENEMY CONTACT DETAILS SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>2.1</td><td>3</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/ACTC-1.0.html">ACTC</a></td><td>19</td><td>AIR CONTACT INFORMATION</td></tr><tr><td>2.1</td><td>3</td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/NAVCTC-1.0.html">NAVCTC</a></td><td>20</td><td>NAVAL CONTACT INFORMATION</td></tr><tr><td>2.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/TMPOS-1.0.html">TMPOS</a></td><td>21</td><td>TIME AND POSITION</td></tr><tr><td>2.1</td><td></td><td></td><td>O</td><td class="setid"><a class="set-link" href="../sets/EMITTER-1.0.html">EMITTER</a></td><td>22</td><td>NON-ACOUSTIC EMISSION INTERCEPT</td></tr></tbody></table></div></details><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[3.1]</span><span class="seg-name">FRIENDLY CONTACT DETAILS SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>3.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/FYFCE-1.0.html">FYFCE</a></td><td>23</td><td>FRIENDLY FORCES</td></tr><tr><td>3.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/FYPOS-1.0.html">FYPOS</a></td><td>24</td><td>FRIENDLY FORCES POSITION</td></tr></tbody></table></div></details><details class="msg-segment" data-depth="0" open><summary><span class="seg-path">[4.1]</span><span class="seg-name">ELECTRONIC WARFARE DETAILS SEGMENT</span><span class="seg-modality">OPERATIONALLY DETERMINED</span><span class="seg-card">MAY be repeated (unlimited times)</span></summary><div class="msg-segment-body"><table class="composition"><thead><tr><th>Seg</th><th>Alt</th><th>Rpt</th><th>Occ</th><th>Set</th><th>Seq</th><th>Set Format Name</th></tr></thead><tbody><tr><td>4.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/EWSPT-1.0.html">EWSPT</a></td><td>25</td><td>ELECTRONIC WARFARE SUPPORT INTERCEPT DATA</td></tr><tr><td>4.1</td><td></td><td></td><td>M</td><td class="setid"><a class="set-link" href="../sets/ESMFIX-1.0.html">ESMFIX</a></td><td>26</td><td>ELECTRONIC SUPPORT MEASURES FIX DATA</td></tr></tbody></table></div></details></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Reference number</dt><dd>F053</dd>
+      <dt>Related documents</dt><dd><ul><li>NAEW OPERATIONS DOCUMENT (NOD) VOL 10.</li></ul></dd>
+      <dt>Sponsor</dt><dd>NSA (AIR) AIR OPERATIONS WORKING GROUP (AOWG)</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/1_Messages/AEWMI~18.HTM">View original</a>
+  </footer>
+</main>
+</body>
+</html>

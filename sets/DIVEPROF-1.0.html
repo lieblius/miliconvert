@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DIVEPROF · Dive Profile</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/DIVEPROF 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>DIVEPROF</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">DIVE PROFILE</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">DIVEPROF</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-7</td><td class="name"><a href="#field-1">MAXIMUM DEPTH, FEET OR METRES, DECIMAL PERMITTED</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-4</td><td class="name"><a href="#field-2">BOTTOM TIME IN MINUTES</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">8-18</td><td class="name"><a href="#field-3">DECOMPRESSION TABLE TYPE</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">6-15</td><td class="name"><a href="#field-4">COUNTRY AND DIVING EQUIPMENT</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">1-3</td><td class="name"><a href="#field-5">OXYGEN PERCENTAGE</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-6">NITROGEN PERCENTAGE</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">1-2</td><td class="name"><a href="#field-7">HELIUM PERCENTAGE</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-o">O</span></td><td class="len">2-7</td><td class="name"><a href="#field-8">ELEVATION, FEET OR METRES</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">DIVEPROF<span class="slash">/</span>500FT<span class="slash">/</span>60<span class="slash">/</span>SAT DECOM<span class="slash">/</span>US-AA210<span class="slash">/</span>55<span class="slash">/</span>5<span class="slash">/</span>12<span class="slash">/</span>15M<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>MAXIMUM DEPTH, FEET OR METRES, DECIMAL PERMITTED</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-7</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">MAXIMUM DEPTH, FEET OR METRES, DECIMAL PERMITTED</span><p class="sub-desc">ENTER THE MAXIMUM DEPTH IN FEET OR METRES, DECIMAL PERMITTED, FOR EXAMPLE: <code>"500FT"</code>. See table <a href="../ffirn/2264-1.0.html"><b>2264</b></a> which is a composite</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>BOTTOM TIME IN MINUTES</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-4</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">BOTTOM TIME IN MINUTES</span><p class="sub-desc">ENTER THE BOTTOM TIME IN MINUTES [1-9999], FOR EXAMPLE: <code>"60"</code>. See table <a href="../ffirn/1072-1.0.html#fudn-19"><b>1072/19</b></a> a range [1 through 9999]</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>DECOMPRESSION TABLE TYPE</h3><span class="field-meta"><span class="chip chip-m">M</span> 8-18</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">DECOMPRESSION TABLE TYPE</span><p class="sub-desc">ENTER DECOMPRESSION TABLE TYPE, FOR EXAMPLE: <code>"SAT DECOM"</code>. See table <a href="../ffirn/1619-1.0.html#fudn-1"><b>1619/1</b></a> which contains a list of data items and associated data codes</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>COUNTRY AND DIVING EQUIPMENT</h3><span class="field-meta"><span class="chip chip-m">M</span> 6-15</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">COUNTRY AND DIVING EQUIPMENT</span><p class="sub-desc">ENTER TWO LETTER COUNTRY CODE, HYPHEN AND THE ALL NATIONS DIVING EQUIPMENT CODE [LITERAL], FOR EXAMPLE: <code>"US-AA210"</code>. See table <a href="../ffirn/2134-1.0.html"><b>2134</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>OXYGEN PERCENTAGE</h3><span class="field-meta"><span class="chip chip-c">C</span> 1-3</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">OXYGEN PERCENTAGE</span><p class="sub-desc">IF USED, ENTER THE PERCENTAGE [0-100] OF OXYGEN IN THE GASMIXTURE, FOR EXAMPLE: <code>"55"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-33"><b>1064/33</b></a> a range [0 through 100]</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>NITROGEN PERCENTAGE</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">NITROGEN PERCENTAGE</span><p class="sub-desc">IF USED, ENTER THE PERCENTAGE [0-99] OF NITROGEN IN THE GAS MIXTURE, FOR EXAMPLE: <code>"5"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-32"><b>1064/32</b></a> a range [0 through 99]</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>HELIUM PERCENTAGE</h3><span class="field-meta"><span class="chip chip-o">O</span> 1-2</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">HELIUM PERCENTAGE</span><p class="sub-desc">IF USED, ENTER THE PERCENTAGE [0-99] OF HELIUM IN THE GAS MIXTURE, FOR EXAMPLE: <code>"12"</code>. See table <a href="../ffirn/1064-1.0.html#fudn-19"><b>1064/19</b></a> a range [0 through 99]</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>ELEVATION, FEET OR METRES</h3><span class="field-meta"><span class="chip chip-o">O</span> 2-7</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">ELEVATION, FEET OR METRES</span><p class="sub-desc">IF USED, ENTER THE ELEVATION RELATIVE TO THE SEA LEVEL OF THE SURFACE OF THE WATER IN FEET OR METRES, FOR EXAMPLE: <code>"15M"</code>. See table <a href="../ffirn/2361-1.0.html"><b>2361</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F5 RP ([^]F3 !EQ /NO DECOM/)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>FIELD 5 IN SET ^ (DIVEPROF) IS REQUIRED IF FIELD 3 IN SET ^ (DIVEPROF) DOES NOT EQUAL /NO DECOM/, OTHERWISE IT IS PROHIBITED.</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>DIVEACC</td><td class="code">N019</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/DIVEPROF%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>

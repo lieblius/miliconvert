@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EORGID · Enemy Organization Designator</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="page">
+  <nav class="crumb">
+    <a href="../index.html">miliconvert · index</a>
+    <span class="path">bl13/2_Sets/EORGID 1.0.html</span>
+  </nav>
+
+  <header>
+    <div class="mast">
+      <span class="kind">Set</span>
+      <h1>EORGID</h1>
+      <div class="badges"><span class="badge">v1.0</span><span class="badge ok">In Service</span></div>
+    </div>
+    <p class="subtitle">ENEMY ORGANIZATION DESIGNATOR</p>
+  </header>
+
+  <section id="wire">
+    <h2>Wire format</h2>
+    <div class="wire"><span class="set">EORGID</span><span class="sep">/</span><a class="slot" href="#field-1">1</a><span class="sep">/</span><a class="slot" href="#field-2">2</a><span class="sep">/</span><a class="slot" href="#field-3">3</a><span class="sep">/</span><a class="slot" href="#field-4">4</a><span class="sep">/</span><a class="slot" href="#field-5">5</a><span class="sep">/</span><a class="slot" href="#field-6">6</a><span class="sep">/</span><a class="slot" href="#field-7">7</a><span class="sep">/</span><a class="slot" href="#field-8">8</a><span class="sep">/</span><a class="slot" href="#field-9">9</a><span class="sep">/</span><a class="slot" href="#field-10">10</a><span class="term">//</span></div>
+    <table class="fieldgrid">
+      <thead><tr><th>#</th><th>Use</th><th>Length</th><th>Field</th></tr></thead>
+      <tbody>
+<tr><td class="num">1</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">1-15</td><td class="name"><a href="#field-1">UNIT DESIGNATION NAME</a></td></tr>
+<tr><td class="num">2</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-8</td><td class="name"><a href="#field-2">VERIFIED UNIT SIZE INDICATOR</a></td></tr>
+<tr><td class="num">3</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-3</td><td class="name"><a href="#field-3">VERIFIED NATIONALITY</a></td></tr>
+<tr><td class="num">4</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-7</td><td class="name"><a href="#field-4">VERIFIED UNIT ROLE INDICATOR CODE &#x27;A&#x27;</a></td></tr>
+<tr><td class="num">5</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-7</td><td class="name"><a href="#field-5">VERIFIED UNIT ROLE INDICATOR CODE &#x27;B&#x27;</a></td></tr>
+<tr><td class="num">6</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-7</td><td class="name"><a href="#field-6">VERIFIED UNIT ROLE INDICATOR CODE &#x27;C&#x27;</a></td></tr>
+<tr><td class="num">7</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">3-7</td><td class="name"><a href="#field-7">VERIFIED UNIT ROLE INDICATOR CODE &#x27;D&#x27;</a></td></tr>
+<tr><td class="num">8</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-16</td><td class="name"><a href="#field-8">VERIFIED HIGHER FORMATION NAME</a></td></tr>
+<tr><td class="num">9</td><td class="use"><span class="chip chip-m">M</span></td><td class="len">2-2</td><td class="name"><a href="#field-9">VERIFIED ARMED SERVICE</a></td></tr>
+<tr><td class="num">10</td><td class="use"><span class="chip chip-c">C</span></td><td class="len">5-7</td><td class="name"><a href="#field-10">UNIDENTIFIED OR UNKNOWN ENEMY UNITS</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="examples">
+    <h2>Examples</h2>
+    <div class="examples">
+<span class="row">EORGID<span class="slash">/</span>-<span class="slash">/</span>DIV?<span class="slash">/</span>CJ?<span class="slash">/</span>MECH?<span class="slash">/</span>-<span class="slash">/</span>-<span class="slash">/</span>-<span class="slash">/</span>6CORPS?<span class="slash">/</span>A?<span class="slash">/</span>SU12345<span class="term">//</span></span>
+<span class="row">EORGID<span class="slash">/</span>2<span class="slash">/</span>BDEC<span class="slash">/</span>CJ?<span class="slash">/</span>MECH?<span class="slash">/</span>-<span class="slash">/</span>-<span class="slash">/</span>-<span class="slash">/</span>SU12345?<span class="slash">/</span>A<span class="term">//</span></span>
+    </div>
+  </section>
+
+  <section id="fields">
+    <h2>Field reference</h2>
+<article class="field" id="field-1"><header><span class="num">1</span><h3>UNIT DESIGNATION NAME</h3><span class="field-meta"><span class="chip chip-m">M</span> 1-15</span></header><div class="subfield" id="field-1a"><span class="sub-id">1A</span><span class="sub-name">UNIT DESIGNATION NAME</span><p class="sub-desc">ENTER THE UNIT DESIGNATION NAME, FOR EXAMPLE: <code>"2"</code>. See table <a href="../ffirn/1022-1.0.html#fudn-39"><b>1022/39</b></a> which is an instructive entry</p></div></article>
+<article class="field" id="field-2"><header><span class="num">2</span><h3>VERIFIED UNIT SIZE INDICATOR</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-8</span></header><div class="subfield" id="field-2a"><span class="sub-id">2A</span><span class="sub-name">VERIFIED UNIT SIZE INDICATOR</span><p class="sub-desc">ENTER THE UNIT SIZE INDICATOR CODE OF THE UNIT FOLLOWED BY A VERIFICATION INDICATOR, FOR EXAMPLE: <code>"BDEC"</code>. See table <a href="../ffirn/2392-1.0.html"><b>2392</b></a> which is a composite</p></div></article>
+<article class="field" id="field-3"><header><span class="num">3</span><h3>VERIFIED NATIONALITY</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-3</span></header><div class="subfield" id="field-3a"><span class="sub-id">3A</span><span class="sub-name">VERIFIED NATIONALITY</span><p class="sub-desc">ENTER THE COUNTRY OF THE WORLD CODE OF THE UNIT FOLLOWED BY A VERIFICATION INDICATOR, FOR EXAMPLE: <code>"CJ?"</code>. See table <a href="../ffirn/2082-1.0.html"><b>2082</b></a> which is a composite</p></div></article>
+<article class="field" id="field-4"><header><span class="num">4</span><h3>VERIFIED UNIT ROLE INDICATOR CODE &#x27;A&#x27;</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-7</span></header><div class="subfield" id="field-4a"><span class="sub-id">4A</span><span class="sub-name">VERIFIED UNIT ROLE INDICATOR CODE &#x27;A&#x27;</span><p class="sub-desc">ENTER THE UNIT ROLE INDICATOR CODE OF THE UNIT. USE SUFFICIENT FIELDS (FIELD 4 THROUGH 7) TO DESCRIBE ADEQUATELY THE UNIT SYMBOLS, EACH FOLLOWED BY A VERIFICATION INDICATOR, FOR EXAMPLE: <code>"INF?/ARMDC/RECCE-/ABN-"</code>. See table <a href="../ffirn/2393-1.0.html"><b>2393</b></a> which is a composite</p></div></article>
+<article class="field" id="field-5"><header><span class="num">5</span><h3>VERIFIED UNIT ROLE INDICATOR CODE &#x27;B&#x27;</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-7</span></header><div class="subfield" id="field-5a"><span class="sub-id">5A</span><span class="sub-name">VERIFIED UNIT ROLE INDICATOR CODE &#x27;B&#x27;</span><p class="sub-desc">SEE FIELD 4 See table <a href="../ffirn/2394-1.0.html"><b>2394</b></a> which is a composite</p></div></article>
+<article class="field" id="field-6"><header><span class="num">6</span><h3>VERIFIED UNIT ROLE INDICATOR CODE &#x27;C&#x27;</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-7</span></header><div class="subfield" id="field-6a"><span class="sub-id">6A</span><span class="sub-name">VERIFIED UNIT ROLE INDICATOR CODE &#x27;C&#x27;</span><p class="sub-desc">SEE FIELD 4 See table <a href="../ffirn/2395-1.0.html"><b>2395</b></a> which is a composite</p></div></article>
+<article class="field" id="field-7"><header><span class="num">7</span><h3>VERIFIED UNIT ROLE INDICATOR CODE &#x27;D&#x27;</h3><span class="field-meta"><span class="chip chip-m">M</span> 3-7</span></header><div class="subfield" id="field-7a"><span class="sub-id">7A</span><span class="sub-name">VERIFIED UNIT ROLE INDICATOR CODE &#x27;D&#x27;</span><p class="sub-desc">SEE FIELD 4 See table <a href="../ffirn/2396-1.0.html"><b>2396</b></a> which is a composite</p></div></article>
+<article class="field" id="field-8"><header><span class="num">8</span><h3>VERIFIED HIGHER FORMATION NAME</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-16</span></header><div class="subfield" id="field-8a"><span class="sub-id">8A</span><span class="sub-name">VERIFIED HIGHER FORMATION NAME</span><p class="sub-desc">ENTER THE HIGHER FORMATION NAME FOLLOWED BY A VERIFICATION INDICATOR, FOR EXAMPLE: <code>"2DIV?"</code>. TO ACCOUNT FOR SEVERAL LEVELS OF HIGHER FORMATION, USE A PERIOD '.' TO SEPARATE THE LEVELS. See table <a href="../ffirn/2397-1.0.html"><b>2397</b></a> which is a composite</p></div></article>
+<article class="field" id="field-9"><header><span class="num">9</span><h3>VERIFIED ARMED SERVICE</h3><span class="field-meta"><span class="chip chip-m">M</span> 2-2</span></header><div class="subfield" id="field-9a"><span class="sub-id">9A</span><span class="sub-name">VERIFIED ARMED SERVICE</span><p class="sub-desc">ENTER THE ARMED SERVICE CODE FOLLOWED BY A VERIFICATION INDICATOR, FOR EXAMPLE: <code>"AC"</code>. See table <a href="../ffirn/2071-1.0.html"><b>2071</b></a> which is a composite</p></div></article>
+<article class="field" id="field-10"><header><span class="num">10</span><h3>UNIDENTIFIED OR UNKNOWN ENEMY UNITS</h3><span class="field-meta"><span class="chip chip-c">C</span> 5-7</span></header><p class="field-summary">ENTER AN ALPHANUMERIC CODE FOR UNIDENTIFIED OR UNKNOWN ENEMY UNITS IN ONE OF TWO WAYS:</p><div class="subfield" id="field-10a"><span class="sub-id">10A</span><span class="sub-name">UNIDENTIFIED ENEMY UNIT ADDRESSING NUMBER</span><p class="sub-desc">FOR UNIDENTIFIED UNITS ENTER THE PREFIX <code>"U"</code> FOLLOWED BY A FOUR DIGIT ADDRESSING NUMBER, FOR EXAMPLE: <code>"U1234"</code>. See table <a href="../ffirn/2150-1.0.html"><b>2150</b></a> which is a composite</p></div><div class="subfield" id="field-10b"><span class="sub-id">10B</span><span class="sub-name">UNKNOWN ENEMY UNIT ADDRESSING NUMBER</span><p class="sub-desc">FOR UNKNOWN UNITS ENTER THE PREFIX <code>"SU"</code> FOLLOWED BY A 5 DIGIT ADDRESSING NUMBER, FOR EXAMPLE: <code>"SU12345"</code>. See table <a href="../ffirn/2151-1.0.html"><b>2151</b></a> which is a composite</p></div></article>
+  </section>
+
+  <section id="notation"><h2>Structured notation</h2><div class="notation">[^]F10 RP ([^]F1 !@)</div></section>
+
+  <section id="details">
+    <h2>Details</h2>
+    <dl class="meta">
+      <dt>Structured language</dt><dd>FIELD 10 IN SET ^ (EORGID) IS REQUIRED IF FIELD 1 IN SET ^ (EORGID) DOES NOT OCCUR, OTHERWISE IT IS PROHIBITED.</dd>
+      <dt>Related documents</dt><dd><ul><li>None</li></ul></dd>
+      <dt>Sponsor</dt><dd>None</dd>
+      <dt>Notes</dt><dd>None</dd>
+      <dt>Remarks</dt><dd>None</dd>
+      <dt>Status</dt><dd>In Service</dd>
+      <dt>Set version</dt><dd>1.0</dd>
+    </dl>
+  </section>
+
+  
+  <section id="usage">
+    <h2>Used in messages</h2>
+    <table class="usage">
+      <thead><tr><th>Message</th><th>Number</th><th>Version</th><th>Status</th></tr></thead>
+      <tbody><tr><td>ENEMY CONTACT REP</td><td class="code">A023</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>ENSITREP</td><td class="code">A026</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EODINCREP</td><td class="code">J069</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EODTASKREP</td><td class="code">J067</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>EORTASKREP</td><td class="code">J068</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>FRAGO</td><td class="code">A080</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>OWNSITREP</td><td class="code">A031</td><td class="code">1.0</td><td>In Service</td></tr><tr><td>PTLREP</td><td class="code">A019</td><td class="code">1.0</td><td>In Service</td></tr></tbody>
+    </table>
+  </section>
+
+
+  <footer class="colophon">
+    <a class="orig" href="../miliconvert/format-docs/trunk/bl13/2_Sets/EORGID%201.0.html">View original</a>
+  </footer>
+</main>
+</body>
+</html>
